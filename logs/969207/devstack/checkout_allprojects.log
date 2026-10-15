@@ -1,63 +1,81 @@
 ~/devstack/requirements ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/requirements
  * branch              master     -> FETCH_HEAD
-HEAD is now at 9edc0428 Merge "update constraint for os_vif to new release 5.2.1"
-Checkout requirements master success 9edc0428 Merge "update constraint for os_vif to new release 5.2.1"
+   9edc0428..0082ada8  master     -> origin/master
+Previous HEAD position was 9edc0428 Merge "update constraint for os_vif to new release 5.2.1"
+HEAD is now at 0082ada8 Merge "ruff: Enable B, RUF rules"
+Checkout requirements master success 0082ada8 Merge "ruff: Enable B, RUF rules"
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/nova ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/nova
  * branch                  master     -> FETCH_HEAD
-HEAD is now at 1dc44b5988 Only load same-host instances when checking share usage
-Checkout nova master success 1dc44b5988 Only load same-host instances when checking share usage
+   1dc44b5988..0e2ac4f50f  master     -> origin/master
+Previous HEAD position was 1dc44b5988 Only load same-host instances when checking share usage
+HEAD is now at 0e2ac4f50f [Trivial] Add a notes for nova-tox-validate-backport being non-voting in check
+Checkout nova master success 0e2ac4f50f [Trivial] Add a notes for nova-tox-validate-backport being non-voting in check
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/cinder ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/cinder
  * branch                master     -> FETCH_HEAD
-HEAD is now at a4767351c Merge "[Hitachi] Update version for Hibiscus release / small doc updates"
-Checkout cinder master success a4767351c Merge "[Hitachi] Update version for Hibiscus release / small doc updates"
+   a4767351c..270ba9ea8  master     -> origin/master
+Previous HEAD position was a4767351c Merge "[Hitachi] Update version for Hibiscus release / small doc updates"
+HEAD is now at 270ba9ea8 Imported Translations from Zanata
+Checkout cinder master success 270ba9ea8 Imported Translations from Zanata
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/glance ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/glance
  * branch                master     -> FETCH_HEAD
-HEAD is now at d1c3ffc71 Merge "Block restricted hosts when adding HTTP image locations"
-Checkout glance master success d1c3ffc71 Merge "Block restricted hosts when adding HTTP image locations"
+   d1c3ffc71..2b987bfb3  master     -> origin/master
+Previous HEAD position was d1c3ffc71 Merge "Block restricted hosts when adding HTTP image locations"
+HEAD is now at 2b987bfb3 Imported Translations from Zanata
+Checkout glance master success 2b987bfb3 Imported Translations from Zanata
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/os-brick ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/os-brick
  * branch            master     -> FETCH_HEAD
-HEAD is now at 44c0199 Update master for stable/2026.2
-Checkout os-brick master success 44c0199 Update master for stable/2026.2
+   44c0199..7155bf9  master     -> origin/master
+Previous HEAD position was 44c0199 Update master for stable/2026.2
+HEAD is now at 7155bf9 Update inline code comment in multipath flush logic
+Checkout os-brick master success 7155bf9 Update inline code comment in multipath flush logic
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/keystone ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/keystone
  * branch                master     -> FETCH_HEAD
-HEAD is now at 5f1d13f38 Merge "Use a %% to escape the % sign"
-Checkout keystone master success 5f1d13f38 Merge "Use a %% to escape the % sign"
+   5f1d13f38..59f35dd2c  master     -> origin/master
+Previous HEAD position was 5f1d13f38 Merge "Use a %% to escape the % sign"
+HEAD is now at 59f35dd2c Merge "Fix IdP remote_ids schema maxLength to match SQL"
+Checkout keystone master success 59f35dd2c Merge "Fix IdP remote_ids schema maxLength to match SQL"
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/neutron ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/neutron
  * branch                  master     -> FETCH_HEAD
-HEAD is now at b593ae0a66 Merge "Add upstream EVPN multinode Zuul job"
-Checkout neutron master success b593ae0a66 Merge "Add upstream EVPN multinode Zuul job"
+   b593ae0a66..800aee9521  master     -> origin/master
+Previous HEAD position was b593ae0a66 Merge "Add upstream EVPN multinode Zuul job"
+HEAD is now at 800aee9521 Merge "Remove redundant "osprofiler" extra"
+Checkout neutron master success 800aee9521 Merge "Remove redundant "osprofiler" extra"
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/horizon ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/horizon
  * branch                master     -> FETCH_HEAD
-HEAD is now at df18361ca Merge "Build flavor test data with openstacksdk"
-Checkout horizon master success df18361ca Merge "Build flavor test data with openstacksdk"
+   df18361ca..891ae193d  master     -> origin/master
+Previous HEAD position was df18361ca Merge "Build flavor test data with openstacksdk"
+HEAD is now at 891ae193d Imported Translations from Zanata
+Checkout horizon master success 891ae193d Imported Translations from Zanata
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/tempest ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/tempest
  * branch                master     -> FETCH_HEAD
-HEAD is now at 6d858a41e Merge "Don't send immutable fields when updating a credential"
-Checkout tempest master success 6d858a41e Merge "Don't send immutable fields when updating a credential"
+   6d858a41e..b2b92fc8e  master     -> origin/master
+Previous HEAD position was 6d858a41e Merge "Don't send immutable fields when updating a credential"
+HEAD is now at b2b92fc8e Merge "Add test for BFV server rebuild with snapshot"
+Checkout tempest master success b2b92fc8e Merge "Add test for BFV server rebuild with snapshot"
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
