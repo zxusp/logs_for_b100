@@ -1,0 +1,1106 @@
+GERRIT_BRANCH: master
+CINDER_BRANCH: refs/changes/07/969207/62
+OS_BRICK_BRANCH: master
++ unset GREP_OPTIONS
++ unset LANG
++ unset LANGUAGE
++ LC_ALL=en_US.utf8
++ export LC_ALL
+++ env
+++ grep -E '^OS_'
+++ cut -d = -f 1
++ unset OS_BRICK_BRANCH
++ umask 022
++ PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/local/bin:/usr/local/sbin:/usr/sbin:/sbin
++++ dirname ./stack.sh
+++ cd .
+++ pwd
++ TOP_DIR=/home/slave/devstack
++ NOUNSET=
++ [[ -n '' ]]
+++ date +%s
++ DEVSTACK_START_TIME=1796261150
++ [[ -r /home/slave/devstack/.stackenv ]]
++ FILES=/home/slave/devstack/files
++ '[' '!' -d /home/slave/devstack/files ']'
++ '[' '!' -d /home/slave/devstack/inc ']'
++ '[' '!' -d /home/slave/devstack/lib ']'
++ [[ '' == \y ]]
++ [[ 1001 -eq 0 ]]
++ [[ -n '' ]]
++ [[ -e /home/slave/.no-devstack ]]
++ LAST_SPINNER_PID=
++ source /home/slave/devstack/functions
+++ [[ -z '' ]]
+++ declare -r -g _DEVSTACK_FUNCTIONS=1
+++++ dirname /home/slave/devstack/functions
++++ cd /home/slave/devstack
++++ pwd
+++ FUNC_DIR=/home/slave/devstack
+++ source /home/slave/devstack/functions-common
+++++ set +o
+++++ grep xtrace
++++ _XTRACE_FUNCTIONS_COMMON='set -o xtrace'
++++ set +o xtrace
+++ source /home/slave/devstack/inc/ini-config
+++++ set +o
+++++ grep xtrace
++++ INC_CONF_TRACE='set -o xtrace'
++++ set +o xtrace
+++ source /home/slave/devstack/inc/meta-config
+++++ set +o
+++++ grep xtrace
++++ _XTRACE_INC_META='set -o xtrace'
++++ set +o xtrace
+++ source /home/slave/devstack/inc/python
+++++ set +o
+++++ grep xtrace
++++ INC_PY_TRACE='set -o xtrace'
++++ set +o xtrace
+++ source /home/slave/devstack/inc/rootwrap
+++++ set +o
+++++ grep xtrace
++++ INC_ROOT_TRACE='set -o xtrace'
++++ set +o xtrace
+++ source /home/slave/devstack/inc/async
+++++ trueorfalse True DEVSTACK_PARALLEL
+++++ local xtrace
++++++ set +o
++++++ grep xtrace
+++++ xtrace='set -o xtrace'
+++++ set +o xtrace
++++ DEVSTACK_PARALLEL=True
++++ _ASYNC_BG_TIME=0
++++ set +o
++++ grep xtrace
+++ _XTRACE_FUNCTIONS='set -o xtrace'
+++ set +o xtrace
++ source /home/slave/devstack/lib/stack
++ GetDistro
++ GetOSVersion
++ source /etc/os-release
+++ PRETTY_NAME='Ubuntu 24.04.3 LTS'
+++ NAME=Ubuntu
+++ VERSION_ID=24.04
+++ VERSION='24.04.3 LTS (Noble Numbat)'
+++ VERSION_CODENAME=noble
+++ ID=ubuntu
+++ ID_LIKE=debian
+++ HOME_URL=https://www.ubuntu.com/
+++ SUPPORT_URL=https://help.ubuntu.com/
+++ BUG_REPORT_URL=https://bugs.launchpad.net/ubuntu/
+++ PRIVACY_POLICY_URL=https://www.ubuntu.com/legal/terms-and-policies/privacy-policy
+++ UBUNTU_CODENAME=noble
+++ LOGO=ubuntu-logo
++ [[ ubuntu =~ (almalinux|centos|rocky|rhel) ]]
++ _ensure_lsb_release
+++ command -v lsb_release
++ [[ -x /usr/bin/lsb_release ]]
++ return
+++ lsb_release -r -s
++ os_RELEASE=24.04
+++ lsb_release -c -s
++ os_CODENAME=noble
+++ lsb_release -i -s
++ os_VENDOR=Ubuntu
++ [[ Ubuntu =~ (Debian|Ubuntu) ]]
++ os_PACKAGE=deb
++ typeset -xr os_VENDOR
++ typeset -xr os_RELEASE
++ typeset -xr os_PACKAGE
++ typeset -xr os_CODENAME
++ [[ Ubuntu =~ (Ubuntu) ]]
++ DISTRO=noble
++ typeset -xr DISTRO
++ rm -f /home/slave/devstack/.localrc.auto
++ extract_localrc_section /home/slave/devstack/local.conf /home/slave/devstack/localrc /home/slave/devstack/.localrc.auto
++ local configfile=/home/slave/devstack/local.conf
++ local localrcfile=/home/slave/devstack/localrc
++ local localautofile=/home/slave/devstack/.localrc.auto
++ [[ -r /home/slave/devstack/local.conf ]]
+++ get_meta_section_files /home/slave/devstack/local.conf local
+++ local file=/home/slave/devstack/local.conf
+++ local matchgroup=local
+++ [[ -r /home/slave/devstack/local.conf ]]
+++ awk -v matchgroup=local '
+        /^\[\[.+\|.*\]\]/ {
+            gsub("[][]", "", $1);
+            split($1, a, "|");
+            if (a[1] == matchgroup)
+                print a[2]
+        }
+    ' /home/slave/devstack/local.conf
++ LRC=localrc
++ for lfile in $LRC
++ [[ localrc == \l\o\c\a\l\r\c ]]
++ [[ -r /home/slave/devstack/localrc ]]
++ echo '# Generated file, do not edit'
++ get_meta_section /home/slave/devstack/local.conf local localrc
++ local file=/home/slave/devstack/local.conf
++ local matchgroup=local
++ local configfile=localrc
++ [[ -r /home/slave/devstack/local.conf ]]
++ [[ -z localrc ]]
++ awk -v matchgroup=local -v configfile=localrc '
+        BEGIN { group = "" }
+        /^\[\[.+\|.*\]\]/ {
+            gsub("[][]", "", $1);
+            split($1, a, "|");
+            if (a[1] == matchgroup && a[2] == configfile) {
+                group=a[1]
+            } else {
+                group=""
+            }
+            next
+        }
+        {
+            if (group != "")
+                print $0
+        }
+    ' /home/slave/devstack/local.conf
++ [[ ! -r /home/slave/devstack/stackrc ]]
++ source /home/slave/devstack/stackrc
+++ [[ -z '' ]]
+++ declare -r -g _DEVSTACK_STACKRC=1
+++++ dirname /home/slave/devstack/stackrc
++++ cd /home/slave/devstack
++++ pwd
+++ RC_DIR=/home/slave/devstack
+++ source /home/slave/devstack/functions
++++ [[ -z 1 ]]
++++ return 0
+++ TARGET_BRANCH=master
+++ TRAILING_TARGET_BRANCH=master
+++ BRANCHLESS_TARGET_BRANCH=master
+++ DEST=/opt/stack
+++ DATA_DIR=/opt/stack/data
+++ SERVICE_DIR=/opt/stack/status
+++ SUBUNIT_OUTPUT=/opt/stack/devstack.subunit
+++ [[ 1001 -eq 0 ]]
++++ whoami
+++ STACK_USER=slave
+++ REGION_NAME=RegionOne
+++ KEYSTONE_REGION_NAME=RegionOne
+++ isset ENABLED_SERVICES
+++ [[ -v ENABLED_SERVICES ]]
+++ ENABLED_SERVICES=key
+++ ENABLED_SERVICES+=,n-api,n-cpu,n-cond,n-sch,n-novnc,n-api-meta
+++ ENABLED_SERVICES+=,placement-api,placement-client
+++ ENABLED_SERVICES+=,g-api
+++ ENABLED_SERVICES+=,c-sch,c-api,c-vol
+++ ENABLED_SERVICES+=,ovn-controller,ovn-northd,ovs-vswitchd,ovsdb-server
+++ ENABLED_SERVICES+=,q-svc,q-ovn-agent
+++ ENABLED_SERVICES+=,horizon
+++ ENABLED_SERVICES+=,rabbit,tempest,mysql,etcd3,dstat
+++ ENABLE_HTTPD_MOD_WSGI_SERVICES=True
+++ NOVA_ENABLED_APIS=osapi_compute,metadata
+++ [[ -f /home/slave/devstack/localrc ]]
+++ [[ -f /home/slave/devstack/.localrc.auto ]]
+++ source /home/slave/devstack/.localrc.auto
++++ SLAVE_PASSWD=ossdbg1stack
++++ ADMIN_PASSWORD=ossdbg1stack
++++ DATABASE_PASSWORD=ossdbg1stack
++++ RABBIT_PASSWORD=ossdbg1stack
++++ SERVICE_PASSWORD=ossdbg1stack
++++ LOGFILE=/opt/stack/logs/stack.sh.log
++++ LOGDAYS=2
++++ BRANCH=master
++++ CINDER_BRANCH=refs/changes/07/969207/62
++++ GLANCE_BRANCH=master
++++ HORIZON_BRANCH=master
++++ KEYSTONE_BRANCH=master
++++ KEYSTONECLIENT_BRANCH=master
++++ NOVA_BRANCH=master
++++ NOVACLIENT_BRANCH=master
++++ NEUTRON_BRANCH=master
++++ SWIFT_BRANCH=master
++++ LIBS_FROM_GIT=os-brick
++++ SWIFT_HASH=66a3d6b56c1f479c8b4e70ab5c2000f5
++++ SWIFT_REPLICAS=1
++++ SWIFT_DATA_DIR=/opt/stack/data
+++ CELLSV2_SETUP=superconductor
+++ HORIZON_APACHE_ROOT=/dashboard
++++ trueorfalse False USER_UNITS
++++ local xtrace
+++++ set +o
+++++ grep xtrace
++++ xtrace='set -o xtrace'
++++ set +o xtrace
+++ USER_UNITS=False
+++ [[ False == \T\r\u\e ]]
+++ SYSTEMD_DIR=/etc/systemd/system
+++ SYSTEMCTL='sudo systemctl'
+++ [[ -r /home/slave/devstack/.localrc.password ]]
++++ _get_python_version python3
++++ local interp=python3
++++ local version
+++++ which python3
++++ [[ -x /usr/bin/python3 ]]
+++++ python3 -c 'import sys; print("%s.%s" % sys.version_info[0:2])'
++++ version=3.12
++++ echo 3.12
+++ _DEFAULT_PYTHON3_VERSION=3.12
+++ export PYTHON3_VERSION=3.12
+++ PYTHON3_VERSION=3.12
+++ export 'VIRTUALENV_CMD=python3.12 -m venv'
+++ VIRTUALENV_CMD='python3.12 -m venv'
+++ '[' -t 1 ']'
+++ _LOG_COLOR_DEFAULT=False
++++ trueorfalse False LOG_COLOR
++++ local xtrace
+++++ set +o
+++++ grep xtrace
++++ xtrace='set -o xtrace'
++++ set +o xtrace
+++ LOG_COLOR=False
+++ [[ False == \T\r\u\e ]]
+++ export 'PS4=+ $(short_source):   '
+++ PS4='+ $(short_source):   '
++++ stackrc:source:168                       :   trueorfalse True ENFORCE_NEW_DEFAULTS
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:168                       :   ENFORCE_NEW_DEFAULTS=True
+++ stackrc:source:169                       :   [[ -n '' ]]
+++ stackrc:source:178                       :   DEVSTACK_VENV=/opt/stack/data/venv
+++ stackrc:source:184                       :   [[ Ubuntu =~ (CentOSStream|Rocky) ]]
++++ stackrc:source:187                       :   trueorfalse True GLOBAL_VENV
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:187                       :   GLOBAL_VENV=True
++++ stackrc:source:194                       :   trueorfalse False USE_VENV
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:194                       :   USE_VENV=False
+++ stackrc:source:199                       :   ADDITIONAL_VENV_PACKAGES=
++++ stackrc:source:203                       :   trueorfalse False DATABASE_QUERY_LOGGING
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:203                       :   DATABASE_QUERY_LOGGING=False
++++ stackrc:source:207                       :   trueorfalse True MYSQL_GATHER_PERFORMANCE
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:207                       :   MYSQL_GATHER_PERFORMANCE=True
++++ stackrc:source:212                       :   trueorfalse True MYSQL_REDUCE_MEMORY
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:212                       :   MYSQL_REDUCE_MEMORY=True
+++ stackrc:source:223                       :   GIT_TIMEOUT=0
+++ stackrc:source:229                       :   WSGI_MODE=uwsgi
+++ stackrc:source:230                       :   [[ uwsgi != \u\w\s\g\i ]]
+++ stackrc:source:238                       :   GIT_BASE=https://opendev.org
+++ stackrc:source:241                       :   REQUIREMENTS_DIR=/opt/stack/requirements
+++ stackrc:source:259                       :   DEVSTACK_SERIES=2027.1
+++ stackrc:source:268                       :   CINDER_REPO=https://opendev.org/openstack/cinder.git
+++ stackrc:source:269                       :   CINDER_BRANCH=refs/changes/07/969207/62
+++ stackrc:source:272                       :   GLANCE_REPO=https://opendev.org/openstack/glance.git
+++ stackrc:source:273                       :   GLANCE_BRANCH=master
+++ stackrc:source:276                       :   HORIZON_REPO=https://opendev.org/openstack/horizon.git
+++ stackrc:source:277                       :   HORIZON_BRANCH=master
+++ stackrc:source:280                       :   KEYSTONE_REPO=https://opendev.org/openstack/keystone.git
+++ stackrc:source:281                       :   KEYSTONE_BRANCH=master
+++ stackrc:source:284                       :   NEUTRON_REPO=https://opendev.org/openstack/neutron.git
+++ stackrc:source:285                       :   NEUTRON_BRANCH=master
+++ stackrc:source:288                       :   NOVA_REPO=https://opendev.org/openstack/nova.git
+++ stackrc:source:289                       :   NOVA_BRANCH=master
+++ stackrc:source:292                       :   SWIFT_REPO=https://opendev.org/openstack/swift.git
+++ stackrc:source:293                       :   SWIFT_BRANCH=master
+++ stackrc:source:296                       :   PLACEMENT_REPO=https://opendev.org/openstack/placement.git
+++ stackrc:source:297                       :   PLACEMENT_BRANCH=master
+++ stackrc:source:306                       :   REQUIREMENTS_REPO=https://opendev.org/openstack/requirements.git
+++ stackrc:source:307                       :   REQUIREMENTS_BRANCH=master
+++ stackrc:source:310                       :   TEMPEST_REPO=https://opendev.org/openstack/tempest.git
+++ stackrc:source:311                       :   TEMPEST_BRANCH=master
+++ stackrc:source:312                       :   TEMPEST_VENV_UPPER_CONSTRAINTS=master
+++ stackrc:source:314                       :   OSTESTIMAGES_REPO=https://opendev.org/openstack/os-test-images.git
+++ stackrc:source:315                       :   OSTESTIMAGES_BRANCH=master
+++ stackrc:source:316                       :   OSTESTIMAGES_DIR=/opt/stack/os-test-images
+++ stackrc:source:326                       :   GITREPO["python-cinderclient"]=https://opendev.org/openstack/python-cinderclient.git
+++ stackrc:source:327                       :   GITBRANCH["python-cinderclient"]=master
+++ stackrc:source:330                       :   GITREPO["python-brick-cinderclient-ext"]=https://opendev.org/openstack/python-brick-cinderclient-ext.git
+++ stackrc:source:331                       :   GITBRANCH["python-brick-cinderclient-ext"]=master
+++ stackrc:source:334                       :   GITREPO["python-barbicanclient"]=https://opendev.org/openstack/python-barbicanclient.git
+++ stackrc:source:335                       :   GITBRANCH["python-barbicanclient"]=master
+++ stackrc:source:336                       :   GITDIR["python-barbicanclient"]=/opt/stack/python-barbicanclient
+++ stackrc:source:339                       :   GITREPO["python-glanceclient"]=https://opendev.org/openstack/python-glanceclient.git
+++ stackrc:source:340                       :   GITBRANCH["python-glanceclient"]=master
+++ stackrc:source:343                       :   GITREPO["python-ironicclient"]=https://opendev.org/openstack/python-ironicclient.git
+++ stackrc:source:344                       :   GITBRANCH["python-ironicclient"]=master
+++ stackrc:source:346                       :   GITDIR["python-ironicclient"]=/opt/stack/python-ironicclient
+++ stackrc:source:349                       :   GITREPO["keystoneauth"]=https://opendev.org/openstack/keystoneauth.git
+++ stackrc:source:350                       :   GITBRANCH["keystoneauth"]=master
+++ stackrc:source:353                       :   GITREPO["python-keystoneclient"]=https://opendev.org/openstack/python-keystoneclient.git
+++ stackrc:source:354                       :   GITBRANCH["python-keystoneclient"]=master
+++ stackrc:source:357                       :   GITREPO["python-neutronclient"]=https://opendev.org/openstack/python-neutronclient.git
+++ stackrc:source:358                       :   GITBRANCH["python-neutronclient"]=master
+++ stackrc:source:361                       :   GITREPO["python-novaclient"]=https://opendev.org/openstack/python-novaclient.git
+++ stackrc:source:362                       :   GITBRANCH["python-novaclient"]=master
+++ stackrc:source:365                       :   GITREPO["python-swiftclient"]=https://opendev.org/openstack/python-swiftclient.git
+++ stackrc:source:366                       :   GITBRANCH["python-swiftclient"]=master
+++ stackrc:source:369                       :   GITREPO["python-openstackclient"]=https://opendev.org/openstack/python-openstackclient.git
+++ stackrc:source:370                       :   GITBRANCH["python-openstackclient"]=master
+++ stackrc:source:372                       :   GITDIR["python-openstackclient"]=/opt/stack/python-openstackclient
+++ stackrc:source:375                       :   GITREPO["osc-placement"]=https://opendev.org/openstack/osc-placement.git
+++ stackrc:source:376                       :   GITBRANCH["osc-placement"]=master
+++ stackrc:source:387                       :   GITREPO["castellan"]=https://opendev.org/openstack/castellan.git
+++ stackrc:source:388                       :   GITBRANCH["castellan"]=master
+++ stackrc:source:391                       :   GITREPO["cliff"]=https://opendev.org/openstack/cliff.git
+++ stackrc:source:392                       :   GITBRANCH["cliff"]=master
+++ stackrc:source:395                       :   GITREPO["futurist"]=https://opendev.org/openstack/futurist.git
+++ stackrc:source:396                       :   GITBRANCH["futurist"]=master
+++ stackrc:source:399                       :   GITREPO["debtcollector"]=https://opendev.org/openstack/debtcollector.git
+++ stackrc:source:400                       :   GITBRANCH["debtcollector"]=master
+++ stackrc:source:403                       :   GITREPO["etcd3gw"]=https://opendev.org/openstack/etcd3gw.git
+++ stackrc:source:404                       :   GITBRANCH["etcd3gw"]=master
+++ stackrc:source:407                       :   GITREPO["automaton"]=https://opendev.org/openstack/automaton.git
+++ stackrc:source:408                       :   GITBRANCH["automaton"]=master
+++ stackrc:source:411                       :   GITREPO["oslo.cache"]=https://opendev.org/openstack/oslo.cache.git
+++ stackrc:source:412                       :   GITBRANCH["oslo.cache"]=master
+++ stackrc:source:415                       :   GITREPO["oslo.concurrency"]=https://opendev.org/openstack/oslo.concurrency.git
+++ stackrc:source:416                       :   GITBRANCH["oslo.concurrency"]=master
+++ stackrc:source:419                       :   GITREPO["oslo.config"]=https://opendev.org/openstack/oslo.config.git
+++ stackrc:source:420                       :   GITBRANCH["oslo.config"]=master
+++ stackrc:source:423                       :   GITREPO["oslo.context"]=https://opendev.org/openstack/oslo.context.git
+++ stackrc:source:424                       :   GITBRANCH["oslo.context"]=master
+++ stackrc:source:427                       :   GITREPO["oslo.db"]=https://opendev.org/openstack/oslo.db.git
+++ stackrc:source:428                       :   GITBRANCH["oslo.db"]=master
+++ stackrc:source:431                       :   GITREPO["oslo.i18n"]=https://opendev.org/openstack/oslo.i18n.git
+++ stackrc:source:432                       :   GITBRANCH["oslo.i18n"]=master
+++ stackrc:source:435                       :   GITREPO["oslo.limit"]=https://opendev.org/openstack/oslo.limit.git
+++ stackrc:source:436                       :   GITBRANCH["oslo.limit"]=master
+++ stackrc:source:439                       :   GITREPO["oslo.log"]=https://opendev.org/openstack/oslo.log.git
+++ stackrc:source:440                       :   GITBRANCH["oslo.log"]=master
+++ stackrc:source:443                       :   GITREPO["oslo.messaging"]=https://opendev.org/openstack/oslo.messaging.git
+++ stackrc:source:444                       :   GITBRANCH["oslo.messaging"]=master
+++ stackrc:source:447                       :   GITREPO["oslo.middleware"]=https://opendev.org/openstack/oslo.middleware.git
+++ stackrc:source:448                       :   GITBRANCH["oslo.middleware"]=master
+++ stackrc:source:451                       :   GITREPO["oslo.policy"]=https://opendev.org/openstack/oslo.policy.git
+++ stackrc:source:452                       :   GITBRANCH["oslo.policy"]=master
+++ stackrc:source:455                       :   GITREPO["oslo.privsep"]=https://opendev.org/openstack/oslo.privsep.git
+++ stackrc:source:456                       :   GITBRANCH["oslo.privsep"]=master
+++ stackrc:source:459                       :   GITREPO["oslo.reports"]=https://opendev.org/openstack/oslo.reports.git
+++ stackrc:source:460                       :   GITBRANCH["oslo.reports"]=master
+++ stackrc:source:463                       :   GITREPO["oslo.rootwrap"]=https://opendev.org/openstack/oslo.rootwrap.git
+++ stackrc:source:464                       :   GITBRANCH["oslo.rootwrap"]=master
+++ stackrc:source:467                       :   GITREPO["oslo.serialization"]=https://opendev.org/openstack/oslo.serialization.git
+++ stackrc:source:468                       :   GITBRANCH["oslo.serialization"]=master
+++ stackrc:source:471                       :   GITREPO["oslo.service"]=https://opendev.org/openstack/oslo.service.git
+++ stackrc:source:472                       :   GITBRANCH["oslo.service"]=master
+++ stackrc:source:475                       :   GITREPO["oslo.utils"]=https://opendev.org/openstack/oslo.utils.git
+++ stackrc:source:476                       :   GITBRANCH["oslo.utils"]=master
+++ stackrc:source:479                       :   GITREPO["oslo.versionedobjects"]=https://opendev.org/openstack/oslo.versionedobjects.git
+++ stackrc:source:480                       :   GITBRANCH["oslo.versionedobjects"]=master
+++ stackrc:source:483                       :   GITREPO["oslo.vmware"]=https://opendev.org/openstack/oslo.vmware.git
+++ stackrc:source:484                       :   GITBRANCH["oslo.vmware"]=master
+++ stackrc:source:487                       :   GITREPO["osprofiler"]=https://opendev.org/openstack/osprofiler.git
+++ stackrc:source:488                       :   GITBRANCH["osprofiler"]=master
+++ stackrc:source:491                       :   GITREPO["pycadf"]=https://opendev.org/openstack/pycadf.git
+++ stackrc:source:492                       :   GITBRANCH["pycadf"]=master
+++ stackrc:source:495                       :   GITREPO["stevedore"]=https://opendev.org/openstack/stevedore.git
+++ stackrc:source:496                       :   GITBRANCH["stevedore"]=master
+++ stackrc:source:499                       :   GITREPO["taskflow"]=https://opendev.org/openstack/taskflow.git
+++ stackrc:source:500                       :   GITBRANCH["taskflow"]=master
+++ stackrc:source:503                       :   GITREPO["tooz"]=https://opendev.org/openstack/tooz.git
+++ stackrc:source:504                       :   GITBRANCH["tooz"]=master
+++ stackrc:source:507                       :   GITREPO["pbr"]=https://opendev.org/openstack/pbr.git
+++ stackrc:source:508                       :   GITBRANCH["pbr"]=master
+++ stackrc:source:518                       :   GITREPO["cursive"]=https://opendev.org/openstack/cursive.git
+++ stackrc:source:519                       :   GITBRANCH["cursive"]=master
+++ stackrc:source:522                       :   GITREPO["glance_store"]=https://opendev.org/openstack/glance_store.git
+++ stackrc:source:523                       :   GITBRANCH["glance_store"]=master
+++ stackrc:source:526                       :   GITREPO["keystonemiddleware"]=https://opendev.org/openstack/keystonemiddleware.git
+++ stackrc:source:527                       :   GITBRANCH["keystonemiddleware"]=master
+++ stackrc:source:530                       :   GITREPO["ceilometermiddleware"]=https://opendev.org/openstack/ceilometermiddleware.git
+++ stackrc:source:531                       :   GITBRANCH["ceilometermiddleware"]=master
+++ stackrc:source:532                       :   GITDIR["ceilometermiddleware"]=/opt/stack/ceilometermiddleware
+++ stackrc:source:535                       :   GITREPO["openstacksdk"]=https://opendev.org/openstack/openstacksdk.git
+++ stackrc:source:536                       :   GITBRANCH["openstacksdk"]=master
+++ stackrc:source:539                       :   GITREPO["os-brick"]=https://opendev.org/openstack/os-brick.git
+++ stackrc:source:540                       :   GITBRANCH["os-brick"]=master
+++ stackrc:source:543                       :   GITREPO["os-client-config"]=https://opendev.org/openstack/os-client-config.git
+++ stackrc:source:544                       :   GITBRANCH["os-client-config"]=master
+++ stackrc:source:545                       :   GITDIR["os-client-config"]=/opt/stack/os-client-config
+++ stackrc:source:548                       :   GITREPO["os-vif"]=https://opendev.org/openstack/os-vif.git
+++ stackrc:source:549                       :   GITBRANCH["os-vif"]=master
+++ stackrc:source:552                       :   GITREPO["osc-lib"]=https://opendev.org/openstack/osc-lib.git
+++ stackrc:source:553                       :   GITBRANCH["osc-lib"]=master
+++ stackrc:source:556                       :   GITREPO["diskimage-builder"]=https://opendev.org/openstack/diskimage-builder.git
+++ stackrc:source:557                       :   GITBRANCH["diskimage-builder"]=master
+++ stackrc:source:558                       :   GITDIR["diskimage-builder"]=/opt/stack/diskimage-builder
+++ stackrc:source:561                       :   GITREPO["neutron-lib"]=https://opendev.org/openstack/neutron-lib.git
+++ stackrc:source:562                       :   GITBRANCH["neutron-lib"]=master
+++ stackrc:source:563                       :   GITDIR["neutron-lib"]=/opt/stack/neutron-lib
+++ stackrc:source:566                       :   GITREPO["os-resource-classes"]=https://opendev.org/openstack/os-resource-classes.git
+++ stackrc:source:567                       :   GITBRANCH["os-resource-classes"]=master
+++ stackrc:source:570                       :   GITREPO["os-traits"]=https://opendev.org/openstack/os-traits.git
+++ stackrc:source:571                       :   GITBRANCH["os-traits"]=master
+++ stackrc:source:574                       :   GITREPO["ovsdbapp"]=https://opendev.org/openstack/ovsdbapp.git
+++ stackrc:source:575                       :   GITBRANCH["ovsdbapp"]=master
+++ stackrc:source:576                       :   GITDIR["ovsdbapp"]=/opt/stack/ovsdbapp
+++ stackrc:source:579                       :   GITREPO["os-ken"]=https://opendev.org/openstack/os-ken.git
+++ stackrc:source:580                       :   GITBRANCH["os-ken"]=master
+++ stackrc:source:581                       :   GITDIR["os-ken"]=/opt/stack/os-ken
+++ stackrc:source:593                       :   IRONIC_PYTHON_AGENT_REPO=https://opendev.org/openstack/ironic-python-agent.git
+++ stackrc:source:594                       :   IRONIC_PYTHON_AGENT_BRANCH=master
+++ stackrc:source:597                       :   NOVNC_REPO=https://github.com/novnc/novnc.git
+++ stackrc:source:598                       :   NOVNC_BRANCH=v1.3.0
+++ stackrc:source:601                       :   SPICE_REPO=http://anongit.freedesktop.org/git/spice/spice-html5.git
+++ stackrc:source:602                       :   SPICE_BRANCH=master
++++ stackrc:source:608                       :   trueorfalse False ENABLE_VOLUME_MULTIATTACH
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:608                       :   ENABLE_VOLUME_MULTIATTACH=False
+++ stackrc:source:613                       :   DEFAULT_VIRT_DRIVER=libvirt
+++ stackrc:source:614                       :   VIRT_DRIVER=libvirt
+++ stackrc:source:615                       :   case "$VIRT_DRIVER" in
+++ stackrc:source:617                       :   LIBVIRT_TYPE=kvm
+++ stackrc:source:618                       :   LIBVIRT_CPU_MODE=custom
+++ stackrc:source:619                       :   LIBVIRT_CPU_MODEL=Nehalem
+++ stackrc:source:621                       :   [[ -z Ubuntu ]]
+++ stackrc:source:625                       :   [[ Ubuntu =~ (Debian|Ubuntu) ]]
+++ stackrc:source:626                       :   LIBVIRT_GROUP=libvirt
+++ stackrc:source:665                       :   CIRROS_VERSION=0.6.3
++++ stackrc:source:666                       :   uname -m
+++ stackrc:source:666                       :   CIRROS_ARCH=x86_64
++++ stackrc:source:671                       :   trueorfalse True DOWNLOAD_DEFAULT_IMAGES
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:671                       :   DOWNLOAD_DEFAULT_IMAGES=True
+++ stackrc:source:672                       :   [[ True == \T\r\u\e ]]
+++ stackrc:source:673                       :   [[ -n '' ]]
+++ stackrc:source:676                       :   case "$VIRT_DRIVER" in
+++ stackrc:source:678                       :   case "$LIBVIRT_TYPE" in
+++ stackrc:source:684                       :   DEFAULT_IMAGE_NAME=cirros-0.6.3-x86_64-disk
+++ stackrc:source:685                       :   DEFAULT_IMAGE_FILE_NAME=cirros-0.6.3-x86_64-disk.img
+++ stackrc:source:686                       :   IMAGE_URLS+=https://github.com/cirros-dev/cirros/releases/download/0.6.3/cirros-0.6.3-x86_64-disk.img
+++ stackrc:source:699                       :   DOWNLOAD_DEFAULT_IMAGES=False
+++ stackrc:source:708                       :   EXTRA_CACHE_URLS=
+++ stackrc:source:711                       :   ETCD_VERSION=v3.5.21
+++ stackrc:source:712                       :   ETCD_SHA256_AMD64=adddda4b06718e68671ffabff2f8cee48488ba61ad82900e639d108f2148501c
+++ stackrc:source:713                       :   ETCD_SHA256_ARM64=95bf6918623a097c0385b96f139d90248614485e781ec9bee4768dbb6c79c53f
+++ stackrc:source:714                       :   ETCD_SHA256_PPC64=6fb6ecb3d1b331eb177dc610a8efad3aceb1f836d6aeb439ba0bfac5d5c2a38c
+++ stackrc:source:715                       :   ETCD_SHA256_S390X=a211a83961ba8a7e94f7d6343ad769e699db21a715ba4f3b68cf31ea28f9c951
+++ stackrc:source:717                       :   is_arch x86_64
++++ functions-common:is_arch:519             :   uname -m
+++ functions-common:is_arch:519             :   [[ x86_64 == \x\8\6\_\6\4 ]]
+++ stackrc:source:718                       :   ETCD_ARCH=amd64
+++ stackrc:source:719                       :   ETCD_SHA256=adddda4b06718e68671ffabff2f8cee48488ba61ad82900e639d108f2148501c
+++ stackrc:source:732                       :   ETCD_PORT=2379
+++ stackrc:source:733                       :   ETCD_PEER_PORT=2380
+++ stackrc:source:734                       :   ETCD_DOWNLOAD_URL=https://github.com/etcd-io/etcd/releases/download
+++ stackrc:source:735                       :   ETCD_NAME=etcd-v3.5.21-linux-amd64
+++ stackrc:source:736                       :   ETCD_DOWNLOAD_FILE=etcd-v3.5.21-linux-amd64.tar.gz
+++ stackrc:source:737                       :   ETCD_DOWNLOAD_LOCATION=https://github.com/etcd-io/etcd/releases/download/v3.5.21/etcd-v3.5.21-linux-amd64.tar.gz
+++ stackrc:source:739                       :   EXTRA_CACHE_URLS+=,https://github.com/etcd-io/etcd/releases/download/v3.5.21/etcd-v3.5.21-linux-amd64.tar.gz
+++ stackrc:source:742                       :   CACHE_BACKEND=dogpile.cache.memcached
+++ stackrc:source:743                       :   MEMCACHE_SERVERS=localhost:11211
+++ stackrc:source:746                       :   for image_url in ${IMAGE_URLS//,/ }
++++ stackrc:source:747                       :   echo https://github.com/cirros-dev/cirros/releases/download/0.6.3/cirros-0.6.3-x86_64-disk.img
++++ stackrc:source:747                       :   grep -o -F https://github.com/cirros-dev/cirros/releases/download/0.6.3/cirros-0.6.3-x86_64-disk.img
++++ stackrc:source:747                       :   wc -l
+++ stackrc:source:747                       :   '[' 1 -gt 1 ']'
+++ stackrc:source:753                       :   VOLUME_BACKING_FILE_SIZE=30G
+++ stackrc:source:756                       :   VOLUME_NAME_PREFIX=volume-
+++ stackrc:source:757                       :   INSTANCE_NAME_PREFIX=instance-
+++ stackrc:source:760                       :   S3_SERVICE_PORT=3333
+++ stackrc:source:763                       :   PRIVATE_NETWORK_NAME=private
+++ stackrc:source:764                       :   PUBLIC_NETWORK_NAME=public
+++ stackrc:source:766                       :   PUBLIC_INTERFACE=
+++ stackrc:source:769                       :   SERVICE_PROTOCOL=http
++++ stackrc:source:775                       :   nproc
++++ stackrc:source:775                       :   nproc
+++ stackrc:source:775                       :   API_WORKERS=10
+++ stackrc:source:778                       :   SERVICE_TIMEOUT=60
+++ stackrc:source:781                       :   NOVA_READY_TIMEOUT=60
+++ stackrc:source:784                       :   SERVICE_GRACEFUL_SHUTDOWN_TIMEOUT=5
+++ stackrc:source:787                       :   WORKER_TIMEOUT=80
++++ stackrc:source:795                       :   trueorfalse False OFFLINE
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:795                       :   OFFLINE=False
++++ stackrc:source:800                       :   trueorfalse False ERROR_ON_CLONE
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:800                       :   ERROR_ON_CLONE=False
++++ stackrc:source:803                       :   trueorfalse True ENABLE_DEBUG_LOG_LEVEL
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:803                       :   ENABLE_DEBUG_LOG_LEVEL=True
+++ stackrc:source:809                       :   FLOATING_RANGE=172.24.4.0/24
+++ stackrc:source:810                       :   IPV4_ADDRS_SAFE_TO_USE=10.0.0.0/22
+++ stackrc:source:811                       :   FIXED_RANGE=10.0.0.0/22
+++ stackrc:source:812                       :   HOST_IP_IFACE=
+++ stackrc:source:813                       :   HOST_IP=
+++ stackrc:source:814                       :   HOST_IPV6=
++++ stackrc:source:816                       :   get_default_host_ip 10.0.0.0/22 172.24.4.0/24 '' '' inet
++++ functions-common:get_default_host_ip:760 :   local fixed_range=10.0.0.0/22
++++ functions-common:get_default_host_ip:761 :   local floating_range=172.24.4.0/24
++++ functions-common:get_default_host_ip:762 :   local host_ip_iface=
++++ functions-common:get_default_host_ip:763 :   local host_ip=
++++ functions-common:get_default_host_ip:764 :   local af=inet
++++ functions-common:get_default_host_ip:767 :   '[' -z '' -o '' == dhcp ']'
++++ functions-common:get_default_host_ip:768 :   host_ip=
+++++ functions-common:get_default_host_ip:770 :   ip -f inet route list match default table all
+++++ functions-common:get_default_host_ip:770 :   grep via
+++++ functions-common:get_default_host_ip:770 :   awk '/default/ {print $5}'
+++++ functions-common:get_default_host_ip:770 :   head -1
++++ functions-common:get_default_host_ip:770 :   host_ip_iface=enp4s0f1
++++ functions-common:get_default_host_ip:771 :   local host_ips
+++++ functions-common:get_default_host_ip:772 :   LC_ALL=C
+++++ functions-common:get_default_host_ip:772 :   sed /temporary/d
+++++ functions-common:get_default_host_ip:772 :   awk '/inet/ {split($2,parts,"/");  print parts[1]}'
+++++ functions-common:get_default_host_ip:772 :   ip -f inet addr show enp4s0f1
++++ functions-common:get_default_host_ip:772 :   host_ips=172.21.16.48
++++ functions-common:get_default_host_ip:773 :   local ip
++++ functions-common:get_default_host_ip:774 :   for ip in $host_ips
++++ functions-common:get_default_host_ip:781 :   [[ inet == \i\n\e\t\6 ]]
++++ functions-common:get_default_host_ip:785 :   address_in_net 172.21.16.48 10.0.0.0/22
++++ functions-common:address_in_net:2176     :   local ip=172.21.16.48
++++ functions-common:address_in_net:2177     :   local range=10.0.0.0/22
++++ functions-common:address_in_net:2178     :   local masklen=22
++++ functions-common:address_in_net:2179     :   local network
++++++ functions-common:address_in_net:2180     :   cidr2netmask 22
++++++ functions-common:cidr2netmask:2198       :   local 'maskpat=255 255 255 255'
++++++ functions-common:cidr2netmask:2199       :   local 'maskdgt=254 252 248 240 224 192 128'
++++++ functions-common:cidr2netmask:2200       :   set -- 255 255 252
++++++ functions-common:cidr2netmask:2201       :   echo 255.255.252.0
+++++ functions-common:address_in_net:2180     :   maskip 10.0.0.0 255.255.252.0
+++++ functions-common:maskip:2260             :   local ip=10.0.0.0
+++++ functions-common:maskip:2261             :   local mask=255.255.252.0
+++++ functions-common:maskip:2262             :   local l=10.0.0
+++++ functions-common:maskip:2262             :   local r=0.0.0
+++++ functions-common:maskip:2262             :   local n=255.255.252
+++++ functions-common:maskip:2262             :   local m=255.252.0
+++++ functions-common:maskip:2263             :   local subnet
+++++ functions-common:maskip:2264             :   subnet=10.0.0.0
+++++ functions-common:maskip:2265             :   echo 10.0.0.0
++++ functions-common:address_in_net:2180     :   network=10.0.0.0
++++ functions-common:address_in_net:2181     :   local subnet
++++++ functions-common:address_in_net:2182     :   cidr2netmask 22
++++++ functions-common:cidr2netmask:2198       :   local 'maskpat=255 255 255 255'
++++++ functions-common:cidr2netmask:2199       :   local 'maskdgt=254 252 248 240 224 192 128'
++++++ functions-common:cidr2netmask:2200       :   set -- 255 255 252
++++++ functions-common:cidr2netmask:2201       :   echo 255.255.252.0
+++++ functions-common:address_in_net:2182     :   maskip 172.21.16.48 255.255.252.0
+++++ functions-common:maskip:2260             :   local ip=172.21.16.48
+++++ functions-common:maskip:2261             :   local mask=255.255.252.0
+++++ functions-common:maskip:2262             :   local l=172.21.16
+++++ functions-common:maskip:2262             :   local r=21.16.48
+++++ functions-common:maskip:2262             :   local n=255.255.252
+++++ functions-common:maskip:2262             :   local m=255.252.0
+++++ functions-common:maskip:2263             :   local subnet
+++++ functions-common:maskip:2264             :   subnet=172.21.16.0
+++++ functions-common:maskip:2265             :   echo 172.21.16.0
++++ functions-common:address_in_net:2182     :   subnet=172.21.16.0
++++ functions-common:address_in_net:2183     :   [[ 10.0.0.0 == 172.21.16.0 ]]
++++ functions-common:get_default_host_ip:785 :   address_in_net 172.21.16.48 172.24.4.0/24
++++ functions-common:address_in_net:2176     :   local ip=172.21.16.48
++++ functions-common:address_in_net:2177     :   local range=172.24.4.0/24
++++ functions-common:address_in_net:2178     :   local masklen=24
++++ functions-common:address_in_net:2179     :   local network
++++++ functions-common:address_in_net:2180     :   cidr2netmask 24
++++++ functions-common:cidr2netmask:2198       :   local 'maskpat=255 255 255 255'
++++++ functions-common:cidr2netmask:2199       :   local 'maskdgt=254 252 248 240 224 192 128'
++++++ functions-common:cidr2netmask:2200       :   set -- 255 255 255
++++++ functions-common:cidr2netmask:2201       :   echo 255.255.255.0
+++++ functions-common:address_in_net:2180     :   maskip 172.24.4.0 255.255.255.0
+++++ functions-common:maskip:2260             :   local ip=172.24.4.0
+++++ functions-common:maskip:2261             :   local mask=255.255.255.0
+++++ functions-common:maskip:2262             :   local l=172.24.4
+++++ functions-common:maskip:2262             :   local r=24.4.0
+++++ functions-common:maskip:2262             :   local n=255.255.255
+++++ functions-common:maskip:2262             :   local m=255.255.0
+++++ functions-common:maskip:2263             :   local subnet
+++++ functions-common:maskip:2264             :   subnet=172.24.4.0
+++++ functions-common:maskip:2265             :   echo 172.24.4.0
++++ functions-common:address_in_net:2180     :   network=172.24.4.0
++++ functions-common:address_in_net:2181     :   local subnet
++++++ functions-common:address_in_net:2182     :   cidr2netmask 24
++++++ functions-common:cidr2netmask:2198       :   local 'maskpat=255 255 255 255'
++++++ functions-common:cidr2netmask:2199       :   local 'maskdgt=254 252 248 240 224 192 128'
++++++ functions-common:cidr2netmask:2200       :   set -- 255 255 255
++++++ functions-common:cidr2netmask:2201       :   echo 255.255.255.0
+++++ functions-common:address_in_net:2182     :   maskip 172.21.16.48 255.255.255.0
+++++ functions-common:maskip:2260             :   local ip=172.21.16.48
+++++ functions-common:maskip:2261             :   local mask=255.255.255.0
+++++ functions-common:maskip:2262             :   local l=172.21.16
+++++ functions-common:maskip:2262             :   local r=21.16.48
+++++ functions-common:maskip:2262             :   local n=255.255.255
+++++ functions-common:maskip:2262             :   local m=255.255.0
+++++ functions-common:maskip:2263             :   local subnet
+++++ functions-common:maskip:2264             :   subnet=172.21.16.0
+++++ functions-common:maskip:2265             :   echo 172.21.16.0
++++ functions-common:address_in_net:2182     :   subnet=172.21.16.0
++++ functions-common:address_in_net:2183     :   [[ 172.24.4.0 == 172.21.16.0 ]]
++++ functions-common:get_default_host_ip:786 :   host_ip=172.21.16.48
++++ functions-common:get_default_host_ip:787 :   break
++++ functions-common:get_default_host_ip:791 :   echo 172.21.16.48
+++ stackrc:source:816                       :   HOST_IP=172.21.16.48
+++ stackrc:source:817                       :   '[' 172.21.16.48 == '' ']'
++++ stackrc:source:821                       :   get_default_host_ip '' '' '' '' inet6
++++ functions-common:get_default_host_ip:760 :   local fixed_range=
++++ functions-common:get_default_host_ip:761 :   local floating_range=
++++ functions-common:get_default_host_ip:762 :   local host_ip_iface=
++++ functions-common:get_default_host_ip:763 :   local host_ip=
++++ functions-common:get_default_host_ip:764 :   local af=inet6
++++ functions-common:get_default_host_ip:767 :   '[' -z '' -o '' == dhcp ']'
++++ functions-common:get_default_host_ip:768 :   host_ip=
+++++ functions-common:get_default_host_ip:770 :   ip -f inet6 route list match default table all
+++++ functions-common:get_default_host_ip:770 :   grep via
+++++ functions-common:get_default_host_ip:770 :   awk '/default/ {print $5}'
+++++ functions-common:get_default_host_ip:770 :   head -1
++++ functions-common:get_default_host_ip:770 :   host_ip_iface=
++++ functions-common:get_default_host_ip:771 :   local host_ips
+++++ functions-common:get_default_host_ip:772 :   LC_ALL=C
+++++ functions-common:get_default_host_ip:772 :   sed /temporary/d
+++++ functions-common:get_default_host_ip:772 :   awk '/inet6/ {split($2,parts,"/");  print parts[1]}'
+++++ functions-common:get_default_host_ip:772 :   ip -f inet6 addr show
++++ functions-common:get_default_host_ip:772 :   host_ips='::1
+fe80::2a7b:9ff:fec2:713c
+fe80::2a7b:9ff:fec2:713d
+fe80::e4e7:abff:fe78:8a2e
+fe80::4468:21ff:fe86:1285'
++++ functions-common:get_default_host_ip:773 :   local ip
++++ functions-common:get_default_host_ip:774 :   for ip in $host_ips
++++ functions-common:get_default_host_ip:781 :   [[ inet6 == \i\n\e\t\6 ]]
++++ functions-common:get_default_host_ip:782 :   host_ip=::1
++++ functions-common:get_default_host_ip:783 :   break
++++ functions-common:get_default_host_ip:791 :   echo ::1
+++ stackrc:source:821                       :   HOST_IPV6=::1
++++ stackrc:source:824                       :   trueorfalse True NEUTRON_PORT_SECURITY
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:824                       :   NEUTRON_PORT_SECURITY=True
+++ stackrc:source:829                       :   SERVICE_IP_VERSION=4
+++ stackrc:source:835                       :   [[ 4 != \4 ]]
+++ stackrc:source:839                       :   [[ 4 == 4 ]]
+++ stackrc:source:840                       :   DEF_SERVICE_HOST=172.21.16.48
+++ stackrc:source:841                       :   DEF_SERVICE_LOCAL_HOST=127.0.0.1
+++ stackrc:source:842                       :   DEF_SERVICE_LISTEN_ADDRESS=0.0.0.0
+++ stackrc:source:845                       :   [[ 4 == 6 ]]
+++ stackrc:source:856                       :   SERVICE_LISTEN_ADDRESS=0.0.0.0
+++ stackrc:source:860                       :   SERVICE_HOST=172.21.16.48
+++ stackrc:source:862                       :   SERVICE_LOCAL_HOST=127.0.0.1
+++ stackrc:source:866                       :   TUNNEL_IP_VERSION=4
+++ stackrc:source:869                       :   [[ 4 != \4 ]]
+++ stackrc:source:873                       :   [[ 4 == 4 ]]
+++ stackrc:source:874                       :   DEF_TUNNEL_ENDPOINT_IP=172.21.16.48
+++ stackrc:source:877                       :   [[ 4 == 6 ]]
+++ stackrc:source:888                       :   TUNNEL_ENDPOINT_IP=172.21.16.48
++++ stackrc:source:891                       :   trueorfalse False SYSLOG
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:891                       :   SYSLOG=False
+++ stackrc:source:892                       :   SYSLOG_HOST=172.21.16.48
+++ stackrc:source:893                       :   SYSLOG_PORT=516
+++ stackrc:source:897                       :   GIT_DEPTH=0
++++ stackrc:source:901                       :   trueorfalse True RECREATE_KEYSTONE_DB
++++ functions-common:trueorfalse:224         :   local xtrace
+++++ functions-common:trueorfalse:225         :   set +o
+++++ functions-common:trueorfalse:225         :   grep xtrace
++++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
++++ functions-common:trueorfalse:226         :   set +o xtrace
+++ stackrc:source:901                       :   RECREATE_KEYSTONE_DB=True
+++ stackrc:source:913                       :   [[ -z '' ]]
+++ stackrc:source:914                       :   default_logdir=/opt/stack/logs
+++ stackrc:source:915                       :   [[ -z /opt/stack/logs/stack.sh.log ]]
+++ stackrc:source:920                       :   LOGDIR=/opt/stack/logs
+++ stackrc:source:921                       :   logfile=stack.sh.log
+++ stackrc:source:922                       :   [[ -z /opt/stack/logs ]]
+++ stackrc:source:922                       :   [[ /opt/stack/logs == \s\t\a\c\k\.\s\h\.\l\o\g ]]
+++ stackrc:source:927                       :   unset default_logdir logfile
+++ stackrc:source:933                       :   ULIMIT_NOFILE=2048
++ ./stack.sh:main:228                      :   write_devstack_version
++ functions:write_devstack_version:876     :   cat -
++ functions:write_devstack_version:876     :   sudo tee /etc/devstack-version
+++ functions:write_devstack_version:876     :   git log '--format=%H %s %ci' -1
++ ./stack.sh:main:232                      :   SUPPORTED_DISTROS='trixie|bookworm|noble|resolute|rhel9|rhel10'
++ ./stack.sh:main:234                      :   [[ ! noble =~ trixie|bookworm|noble|resolute|rhel9|rhel10 ]]
++ ./stack.sh:main:245                      :   export_proxy_variables
++ functions-common:export_proxy_variables:2238 :   isset http_proxy
++ functions-common:isset:266               :   [[ -v http_proxy ]]
++ functions-common:export_proxy_variables:2241 :   isset https_proxy
++ functions-common:isset:266               :   [[ -v https_proxy ]]
++ functions-common:export_proxy_variables:2244 :   isset no_proxy
++ functions-common:isset:266               :   [[ -v no_proxy ]]
++ ./stack.sh:main:250                      :   disable_negated_services
++ functions-common:disable_negated_services:1943 :   local xtrace
+++ functions-common:disable_negated_services:1944 :   set +o
+++ functions-common:disable_negated_services:1944 :   grep xtrace
++ functions-common:disable_negated_services:1944 :   xtrace='set -o xtrace'
++ functions-common:disable_negated_services:1945 :   set +o xtrace
++ ./stack.sh:main:257                      :   is_package_installed sudo
++ functions-common:is_package_installed:1447 :   [[ -z sudo ]]
++ functions-common:is_package_installed:1451 :   [[ -z deb ]]
++ functions-common:is_package_installed:1455 :   [[ deb = \d\e\b ]]
++ functions-common:is_package_installed:1456 :   dpkg -s sudo
++ ./stack.sh:main:260                      :   sudo grep -q '^#includedir.*/etc/sudoers.d' /etc/sudoers
++ ./stack.sh:main:264                      :   [[ -n '' ]]
+++ ./stack.sh:main:273                      :   mktemp
++ ./stack.sh:main:273                      :   TEMPFILE=/tmp/tmp.osmH7DCv74
++ ./stack.sh:main:274                      :   echo 'slave ALL=(root) NOPASSWD:ALL'
++ ./stack.sh:main:277                      :   echo 'Defaults:slave secure_path=/sbin:/usr/sbin:/usr/bin:/bin:/usr/local/sbin:/usr/local/bin'
++ ./stack.sh:main:279                      :   is_sudo_rs
++ functions-common:is_sudo_rs:564          :   sudo --version
++ functions-common:is_sudo_rs:564          :   grep -q '^sudo-rs '
++ ./stack.sh:main:280                      :   echo 'Defaults:slave !requiretty'
++ ./stack.sh:main:282                      :   chmod 0440 /tmp/tmp.osmH7DCv74
++ ./stack.sh:main:283                      :   sudo chown root:root /tmp/tmp.osmH7DCv74
++ ./stack.sh:main:284                      :   sudo mv /tmp/tmp.osmH7DCv74 /etc/sudoers.d/50_stack_sh
++ ./stack.sh:main:290                      :   is_ubuntu
++ functions-common:is_ubuntu:546           :   [[ -z deb ]]
++ functions-common:is_ubuntu:549           :   '[' deb = deb ']'
++ ./stack.sh:main:291                      :   echo 'APT::Acquire::Retries "20";'
++ ./stack.sh:main:291                      :   sudo tee /etc/apt/apt.conf.d/80retry
++ ./stack.sh:main:332                      :   DEST=/opt/stack
++ ./stack.sh:main:337                      :   [[ ! -d /opt/stack ]]
++ ./stack.sh:main:344                      :   [[ -n /opt/stack/logs ]]
++ ./stack.sh:main:345                      :   sudo mkdir -p /opt/stack/logs
++ ./stack.sh:main:346                      :   safe_chown -R slave /opt/stack/logs
++ functions-common:safe_chown:2321         :   _safe_permission_operation chown -R slave /opt/stack/logs
++ functions-common:_safe_permission_operation:2146 :   local xtrace
+++ functions-common:_safe_permission_operation:2147 :   set +o
+++ functions-common:_safe_permission_operation:2147 :   grep xtrace
++ functions-common:_safe_permission_operation:2147 :   xtrace='set -o xtrace'
++ functions-common:_safe_permission_operation:2148 :   set +o xtrace
++ functions-common:_safe_permission_operation:2169 :   sudo chown -R slave /opt/stack/logs
++ ./stack.sh:main:347                      :   safe_chmod 0755 /opt/stack/logs
++ functions-common:safe_chmod:2315         :   _safe_permission_operation chmod 0755 /opt/stack/logs
++ functions-common:_safe_permission_operation:2146 :   local xtrace
+++ functions-common:_safe_permission_operation:2147 :   set +o
+++ functions-common:_safe_permission_operation:2147 :   grep xtrace
++ functions-common:_safe_permission_operation:2147 :   xtrace='set -o xtrace'
++ functions-common:_safe_permission_operation:2148 :   set +o xtrace
++ functions-common:_safe_permission_operation:2169 :   sudo chmod 0755 /opt/stack/logs
++ ./stack.sh:main:351                      :   DATA_DIR=/opt/stack/data
++ ./stack.sh:main:352                      :   [[ ! -d /opt/stack/data ]]
++ ./stack.sh:main:353                      :   sudo mkdir -p /opt/stack/data
++ ./stack.sh:main:354                      :   safe_chown -R slave /opt/stack/data
++ functions-common:safe_chown:2321         :   _safe_permission_operation chown -R slave /opt/stack/data
++ functions-common:_safe_permission_operation:2146 :   local xtrace
+++ functions-common:_safe_permission_operation:2147 :   set +o
+++ functions-common:_safe_permission_operation:2147 :   grep xtrace
++ functions-common:_safe_permission_operation:2147 :   xtrace='set -o xtrace'
++ functions-common:_safe_permission_operation:2148 :   set +o xtrace
++ functions-common:_safe_permission_operation:2169 :   sudo chown -R slave /opt/stack/data
++ ./stack.sh:main:355                      :   safe_chmod 0755 /opt/stack/data
++ functions-common:safe_chmod:2315         :   _safe_permission_operation chmod 0755 /opt/stack/data
++ functions-common:_safe_permission_operation:2146 :   local xtrace
+++ functions-common:_safe_permission_operation:2147 :   set +o
+++ functions-common:_safe_permission_operation:2147 :   grep xtrace
++ functions-common:_safe_permission_operation:2147 :   xtrace='set -o xtrace'
++ functions-common:_safe_permission_operation:2148 :   set +o xtrace
++ functions-common:_safe_permission_operation:2169 :   sudo chmod 0755 /opt/stack/data
++ ./stack.sh:main:359                      :   async_init
++ inc/async:async_init:217                 :   local async_dir=/opt/stack/async
++ inc/async:async_init:220                 :   rm -Rf /opt/stack/async
++ inc/async:async_init:223                 :   mkdir -p /opt/stack/async
+++ ./stack.sh:main:364                      :   hostname -s
++ ./stack.sh:main:364                      :   LOCAL_HOSTNAME=zteusr
++ ./stack.sh:main:365                      :   grep -Fqwe zteusr /etc/hosts
+++ ./stack.sh:main:372                      :   trueorfalse False SKIP_EPEL_INSTALL
+++ functions-common:trueorfalse:224         :   local xtrace
++++ functions-common:trueorfalse:225         :   set +o
++++ functions-common:trueorfalse:225         :   grep xtrace
+++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
+++ functions-common:trueorfalse:226         :   set +o xtrace
++ ./stack.sh:main:372                      :   SKIP_EPEL_INSTALL=False
++ ./stack.sh:main:374                      :   [[ noble == \r\h\e\l\9 ]]
++ ./stack.sh:main:388                      :   [[ noble == \r\h\e\l\1\0 ]]
++ ./stack.sh:main:393                      :   [[ noble == \o\p\e\n\E\u\l\e\r\-\2\2\.\0\3 ]]
++ ./stack.sh:main:410                      :   install_python
++ inc/python:install_python:487            :   install_python3
++ inc/python:install_python3:493           :   is_ubuntu
++ functions-common:is_ubuntu:546           :   [[ -z deb ]]
++ functions-common:is_ubuntu:549           :   '[' deb = deb ']'
++ inc/python:install_python3:494           :   apt_get install python3.12 python3.12-dev
++ functions-common:apt_get:1194            :   local xtrace result
+++ functions-common:apt_get:1195            :   set +o
+++ functions-common:apt_get:1195            :   grep xtrace
++ functions-common:apt_get:1195            :   xtrace='set -o xtrace'
++ functions-common:apt_get:1196            :   set +o xtrace
++ functions-common:apt_get:1207            :   sudo DEBIAN_FRONTEND=noninteractive http_proxy= https_proxy= no_proxy= apt-get --option Dpkg::Options::=--force-confold --assume-yes install python3.12 python3.12-dev
+E: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 218812 (unattended-upgr)
+E: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), is another process using it?
++ functions-common:apt_get:1211            :   result=100
++ functions-common:apt_get:1214            :   time_stop apt-get
++ functions-common:time_stop:2420          :   local name
++ functions-common:time_stop:2421          :   local end_time
++ functions-common:time_stop:2422          :   local elapsed_time
++ functions-common:time_stop:2423          :   local total
++ functions-common:time_stop:2424          :   local start_time
++ functions-common:time_stop:2426          :   name=apt-get
++ functions-common:time_stop:2427          :   start_time=1796261151532
++ functions-common:time_stop:2429          :   [[ -z 1796261151532 ]]
+++ functions-common:time_stop:2432          :   date +%s%3N
++ functions-common:time_stop:2432          :   end_time=1796261151568
++ functions-common:time_stop:2433          :   elapsed_time=36
++ functions-common:time_stop:2434          :   total=0
++ functions-common:time_stop:2436          :   _TIME_START[$name]=
++ functions-common:time_stop:2437          :   _TIME_TOTAL[$name]=36
++ functions-common:apt_get:1215            :   return 100
+++ inc/python:install_python:488            :   which python3.12
++ inc/python:install_python:488            :   export PYTHON=/usr/bin/python3.12
++ inc/python:install_python:488            :   PYTHON=/usr/bin/python3.12
+++ ./stack.sh:main:417                      :   trueorfalse True VERBOSE
+++ functions-common:trueorfalse:224         :   local xtrace
++++ functions-common:trueorfalse:225         :   set +o
++++ functions-common:trueorfalse:225         :   grep xtrace
+++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
+++ functions-common:trueorfalse:226         :   set +o xtrace
++ ./stack.sh:main:417                      :   VERBOSE=True
+++ ./stack.sh:main:418                      :   trueorfalse False VERBOSE
+++ functions-common:trueorfalse:224         :   local xtrace
++++ functions-common:trueorfalse:225         :   set +o
++++ functions-common:trueorfalse:225         :   grep xtrace
+++ functions-common:trueorfalse:225         :   xtrace='set -o xtrace'
+++ functions-common:trueorfalse:226         :   set +o xtrace
++ ./stack.sh:main:418                      :   VERBOSE_NO_TIMESTAMP=True
++ ./stack.sh:main:464                      :   TIMESTAMP_FORMAT=%F-%H%M%S
++ ./stack.sh:main:465                      :   LOGDAYS=2
+++ ./stack.sh:main:466                      :   date +%F-%H%M%S
++ ./stack.sh:main:466                      :   CURRENT_LOG_TIME=2026-12-03-092551
++ ./stack.sh:main:468                      :   [[ -n /opt/stack/logs/stack.sh.log ]]
++ ./stack.sh:main:471                      :   LOGFILE_DIR=/opt/stack/logs
++ ./stack.sh:main:472                      :   LOGFILE_NAME=stack.sh.log
++ ./stack.sh:main:473                      :   mkdir -p /opt/stack/logs
++ ./stack.sh:main:474                      :   find /opt/stack/logs -maxdepth 1 -name 'stack.sh.log.*' -mtime +2 -exec rm '{}' ';'
++ ./stack.sh:main:475                      :   LOGFILE=/opt/stack/logs/stack.sh.log.2026-12-03-092551
++ ./stack.sh:main:476                      :   SUMFILE=/opt/stack/logs/stack.sh.log.2026-12-03-092551.summary.2026-12-03-092551
++ ./stack.sh:main:482                      :   exec
++ ./stack.sh:main:483                      :   [[ True == \T\r\u\e ]]
++ ./stack.sh:main:484                      :   _of_args=-v
++ ./stack.sh:main:485                      :   [[ True == \T\r\u\e ]]
++ ./stack.sh:main:486                      :   _of_args='-v --no-timestamp'
++ ./stack.sh:main:489                      :   exec
+++ ./stack.sh:main:489                      :   /usr/bin/python3.12 /home/slave/devstack/tools/outfilter.py -v --no-timestamp -o /opt/stack/logs/stack.sh.log.2026-12-03-092551
++ ./stack.sh:main:491                      :   exec
++ ./stack.sh:main:499                      :   echo_summary 'stack.sh log /opt/stack/logs/stack.sh.log.2026-12-03-092551'
+++ ./stack.sh:main:491                      :   /usr/bin/python3.12 /home/slave/devstack/tools/outfilter.py -o /opt/stack/logs/stack.sh.log.2026-12-03-092551.summary.2026-12-03-092551
++ ./stack.sh:echo_summary:444              :   [[ -t 3 ]]
++ ./stack.sh:echo_summary:450              :   echo -e stack.sh log /opt/stack/logs/stack.sh.log.2026-12-03-092551
++ ./stack.sh:main:501                      :   ln -sf /opt/stack/logs/stack.sh.log.2026-12-03-092551 /opt/stack/logs/stack.sh.log
++ ./stack.sh:main:502                      :   ln -sf /opt/stack/logs/stack.sh.log.2026-12-03-092551.summary.2026-12-03-092551 /opt/stack/logs/stack.sh.log.summary
++ ./stack.sh:main:517                      :   check_path_perm_sanity /opt/stack
++ functions:check_path_perm_sanity:615     :   local real_path
+++ functions:check_path_perm_sanity:616     :   readlink -f /opt/stack
++ functions:check_path_perm_sanity:616     :   real_path=/opt/stack
++ functions:check_path_perm_sanity:617     :   local rebuilt_path=
+++ functions:check_path_perm_sanity:618     :   echo /opt/stack
+++ functions:check_path_perm_sanity:618     :   tr / ' '
++ functions:check_path_perm_sanity:618     :   for i in $(echo ${real_path} | tr "/" " ")
++ functions:check_path_perm_sanity:619     :   rebuilt_path=/opt
+++ functions:check_path_perm_sanity:621     :   stat -c %a /opt
++ functions:check_path_perm_sanity:621     :   [[ 755 = 700 ]]
++ functions:check_path_perm_sanity:618     :   for i in $(echo ${real_path} | tr "/" " ")
++ functions:check_path_perm_sanity:619     :   rebuilt_path=/opt/stack
+++ functions:check_path_perm_sanity:621     :   stat -c %a /opt/stack
++ functions:check_path_perm_sanity:621     :   [[ 755 = 700 ]]
++ ./stack.sh:main:523                      :   trap exit_trap EXIT
++ ./stack.sh:main:564                      :   trap err_trap ERR
++ ./stack.sh:main:577                      :   set -o errexit
++ ./stack.sh:main:580                      :   uname -a
+Linux zteusr 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:33:16 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
++ ./stack.sh:main:583                      :   SSL_BUNDLE_FILE=/opt/stack/data/ca-bundle.pem
++ ./stack.sh:main:584                      :   rm -f /opt/stack/data/ca-bundle.pem
++ ./stack.sh:main:587                      :   source /home/slave/devstack/lib/database
++ ./stack.sh:main:588                      :   source /home/slave/devstack/lib/rpc_backend
++ ./stack.sh:main:591                      :   source /home/slave/devstack/lib/host
++++ lib/host:source:12                       :   trueorfalse True ENABLE_KSM
+++ lib/host:source:12                       :   ENABLE_KSM=True
++++ lib/host:source:13                       :   trueorfalse True ENABLE_KSMTUNED
+++ lib/host:source:13                       :   ENABLE_KSMTUNED=True
++++ lib/host:source:56                       :   trueorfalse False ENABLE_ZSWAP
+++ lib/host:source:56                       :   ENABLE_ZSWAP=False
+++ lib/host:source:59                       :   ZSWAP_COMPRESSOR=lz4
+++ lib/host:source:60                       :   ZSWAP_ZPOOL=zsmalloc
++++ lib/host:source:82                       :   trueorfalse False ENABLE_SYSCTL_MEM_TUNING
+++ lib/host:source:82                       :   ENABLE_SYSCTL_MEM_TUNING=False
++++ lib/host:source:104                      :   trueorfalse False ENABLE_SYSCTL_NET_TUNING
+++ lib/host:source:104                      :   ENABLE_SYSCTL_NET_TUNING=False
++ ./stack.sh:main:594                      :   tune_host
++ lib/host:tune_host:125                   :   configure_host_mem
++ lib/host:configure_host_mem:99           :   configure_zswap
++ lib/host:configure_zswap:69              :   [[ False == \T\r\u\e ]]
++ lib/host:configure_host_mem:100          :   configure_ksm
++ lib/host:configure_ksm:39                :   [[ True == \T\r\u\e ]]
++ lib/host:configure_ksm:40                :   install_package ksmtuned
++ functions-common:install_package:1438    :   update_package_repo
++ functions-common:update_package_repo:1412 :   NO_UPDATE_REPOS=False
++ functions-common:update_package_repo:1413 :   REPOS_UPDATED=False
++ functions-common:update_package_repo:1414 :   RETRY_UPDATE=False
++ functions-common:update_package_repo:1416 :   [[ False = \T\r\u\e ]]
++ functions-common:update_package_repo:1420 :   is_ubuntu
++ functions-common:is_ubuntu:546           :   [[ -z deb ]]
++ functions-common:is_ubuntu:549           :   '[' deb = deb ']'
++ functions-common:update_package_repo:1421 :   apt_get_update
++ functions-common:apt_get_update:1166     :   [[ False == \T\r\u\e ]]
++ functions-common:apt_get_update:1171     :   [[ False = \T\r\u\e ]]
++ functions-common:apt_get_update:1173     :   local sudo=sudo
+++ functions-common:apt_get_update:1174     :   id -u
++ functions-common:apt_get_update:1174     :   [[ 1001 = \0 ]]
++ functions-common:apt_get_update:1177     :   time_start apt-get-update
++ functions-common:time_start:2406         :   local name=apt-get-update
++ functions-common:time_start:2407         :   local start_time=
++ functions-common:time_start:2408         :   [[ -n '' ]]
+++ functions-common:time_start:2411         :   date +%s%3N
++ functions-common:time_start:2411         :   _TIME_START[$name]=1796261151852
++ functions-common:apt_get_update:1179     :   local 'proxies=http_proxy= https_proxy= no_proxy= '
++ functions-common:apt_get_update:1180     :   local 'update_cmd=sudo http_proxy= https_proxy= no_proxy=  apt-get update'
++ functions-common:apt_get_update:1181     :   timeout 300 sh -c 'while ! sudo http_proxy= https_proxy= no_proxy=  apt-get update; do sleep 30; done'
+Hit:1 http://security.ubuntu.com/ubuntu noble-security InRelease
+Hit:2 http://archive.ubuntu.com/ubuntu noble InRelease
+Hit:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Reading package lists...
++ functions-common:apt_get_update:1185     :   REPOS_UPDATED=True
++ functions-common:apt_get_update:1187     :   time_stop apt-get-update
++ functions-common:time_stop:2420          :   local name
++ functions-common:time_stop:2421          :   local end_time
++ functions-common:time_stop:2422          :   local elapsed_time
++ functions-common:time_stop:2423          :   local total
++ functions-common:time_stop:2424          :   local start_time
++ functions-common:time_stop:2426          :   name=apt-get-update
++ functions-common:time_stop:2427          :   start_time=1796261151852
++ functions-common:time_stop:2429          :   [[ -z 1796261151852 ]]
+++ functions-common:time_stop:2432          :   date +%s%3N
++ functions-common:time_stop:2432          :   end_time=1796261157917
++ functions-common:time_stop:2433          :   elapsed_time=6065
++ functions-common:time_stop:2434          :   total=0
++ functions-common:time_stop:2436          :   _TIME_START[$name]=
++ functions-common:time_stop:2437          :   _TIME_TOTAL[$name]=6065
++ functions-common:install_package:1439    :   real_install_package ksmtuned
++ functions-common:real_install_package:1426 :   is_ubuntu
++ functions-common:is_ubuntu:546           :   [[ -z deb ]]
++ functions-common:is_ubuntu:549           :   '[' deb = deb ']'
++ functions-common:real_install_package:1427 :   apt_get install ksmtuned
++ functions-common:apt_get:1207            :   sudo DEBIAN_FRONTEND=noninteractive http_proxy= https_proxy= no_proxy= apt-get --option Dpkg::Options::=--force-confold --assume-yes install ksmtuned
+E: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 218812 (unattended-upgr)
+E: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), is another process using it?
++ functions-common:apt_get:1211            :   result=100
++ functions-common:apt_get:1214            :   time_stop apt-get
++ functions-common:time_stop:2420          :   local name
++ functions-common:time_stop:2421          :   local end_time
++ functions-common:time_stop:2422          :   local elapsed_time
++ functions-common:time_stop:2423          :   local total
++ functions-common:time_stop:2424          :   local start_time
++ functions-common:time_stop:2426          :   name=apt-get
++ functions-common:time_stop:2427          :   start_time=1796261157945
++ functions-common:time_stop:2429          :   [[ -z 1796261157945 ]]
+++ functions-common:time_stop:2432          :   date +%s%3N
++ functions-common:time_stop:2432          :   end_time=1796261157984
++ functions-common:time_stop:2433          :   elapsed_time=39
++ functions-common:time_stop:2434          :   total=36
++ functions-common:time_stop:2436          :   _TIME_START[$name]=
++ functions-common:time_stop:2437          :   _TIME_TOTAL[$name]=75
++ functions-common:apt_get:1215            :   return 100
++ functions-common:install_package:1440    :   RETRY_UPDATE=True
++ functions-common:install_package:1440    :   update_package_repo
++ functions-common:update_package_repo:1412 :   NO_UPDATE_REPOS=False
++ functions-common:update_package_repo:1413 :   REPOS_UPDATED=True
++ functions-common:update_package_repo:1414 :   RETRY_UPDATE=True
++ functions-common:update_package_repo:1416 :   [[ False = \T\r\u\e ]]
++ functions-common:update_package_repo:1420 :   is_ubuntu
++ functions-common:is_ubuntu:546           :   [[ -z deb ]]
++ functions-common:is_ubuntu:549           :   '[' deb = deb ']'
++ functions-common:update_package_repo:1421 :   apt_get_update
++ functions-common:apt_get_update:1166     :   [[ True == \T\r\u\e ]]
++ functions-common:apt_get_update:1166     :   [[ True != \T\r\u\e ]]
++ functions-common:apt_get_update:1171     :   [[ False = \T\r\u\e ]]
++ functions-common:apt_get_update:1173     :   local sudo=sudo
+++ functions-common:apt_get_update:1174     :   id -u
++ functions-common:apt_get_update:1174     :   [[ 1001 = \0 ]]
++ functions-common:apt_get_update:1177     :   time_start apt-get-update
++ functions-common:time_start:2406         :   local name=apt-get-update
++ functions-common:time_start:2407         :   local start_time=
++ functions-common:time_start:2408         :   [[ -n '' ]]
+++ functions-common:time_start:2411         :   date +%s%3N
++ functions-common:time_start:2411         :   _TIME_START[$name]=1796261158029
++ functions-common:apt_get_update:1179     :   local 'proxies=http_proxy= https_proxy= no_proxy= '
++ functions-common:apt_get_update:1180     :   local 'update_cmd=sudo http_proxy= https_proxy= no_proxy=  apt-get update'
++ functions-common:apt_get_update:1181     :   timeout 300 sh -c 'while ! sudo http_proxy= https_proxy= no_proxy=  apt-get update; do sleep 30; done'
+Hit:1 http://security.ubuntu.com/ubuntu noble-security InRelease
+Hit:2 http://archive.ubuntu.com/ubuntu noble InRelease
+Hit:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:4 http://archive.ubuntu.com/ubuntu noble-backports InRelease
+Reading package lists...
++ functions-common:apt_get_update:1185     :   REPOS_UPDATED=True
++ functions-common:apt_get_update:1187     :   time_stop apt-get-update
++ functions-common:time_stop:2420          :   local name
++ functions-common:time_stop:2421          :   local end_time
++ functions-common:time_stop:2422          :   local elapsed_time
++ functions-common:time_stop:2423          :   local total
++ functions-common:time_stop:2424          :   local start_time
++ functions-common:time_stop:2426          :   name=apt-get-update
++ functions-common:time_stop:2427          :   start_time=1796261158029
++ functions-common:time_stop:2429          :   [[ -z 1796261158029 ]]
+++ functions-common:time_stop:2432          :   date +%s%3N
++ functions-common:time_stop:2432          :   end_time=1796261160741
++ functions-common:time_stop:2433          :   elapsed_time=2712
++ functions-common:time_stop:2434          :   total=6065
++ functions-common:time_stop:2436          :   _TIME_START[$name]=
++ functions-common:time_stop:2437          :   _TIME_TOTAL[$name]=8777
++ functions-common:install_package:1440    :   real_install_package ksmtuned
++ functions-common:real_install_package:1426 :   is_ubuntu
++ functions-common:is_ubuntu:546           :   [[ -z deb ]]
++ functions-common:is_ubuntu:549           :   '[' deb = deb ']'
++ functions-common:real_install_package:1427 :   apt_get install ksmtuned
++ functions-common:apt_get:1207            :   sudo DEBIAN_FRONTEND=noninteractive http_proxy= https_proxy= no_proxy= apt-get --option Dpkg::Options::=--force-confold --assume-yes install ksmtuned
+E: Could not get lock /var/lib/dpkg/lock-frontend. It is held by process 218812 (unattended-upgr)
+E: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-frontend), is another process using it?
++ functions-common:apt_get:1               :   exit_trap
++ ./stack.sh:exit_trap:525                 :   local r=100
+++ ./stack.sh:exit_trap:526                 :   jobs -p
++ ./stack.sh:exit_trap:526                 :   jobs=
++ ./stack.sh:exit_trap:529                 :   [[ -n '' ]]
++ ./stack.sh:exit_trap:535                 :   '[' -f '' ']'
++ ./stack.sh:exit_trap:540                 :   kill_spinner
++ ./stack.sh:kill_spinner:435              :   '[' '!' -z '' ']'
++ ./stack.sh:exit_trap:542                 :   [[ 100 -ne 0 ]]
++ ./stack.sh:exit_trap:543                 :   echo 'Error on exit'
+Error on exit
++ ./stack.sh:exit_trap:545                 :   type -p generate-subunit
++ ./stack.sh:exit_trap:546                 :   generate-subunit 1796261150 10 fail
++ ./stack.sh:exit_trap:548                 :   [[ -z /opt/stack/logs ]]
++ ./stack.sh:exit_trap:551                 :   /usr/bin/python3.12 /home/slave/devstack/tools/worlddump.py -d /opt/stack/logs
+ovs-vsctl: unix:/var/run/openvswitch/db.sock: database connection failed (No such file or directory)
+ovs-vsctl: unix:/var/run/openvswitch/db.sock: database connection failed (No such file or directory)
++ ./stack.sh:exit_trap:560                 :   exit 100

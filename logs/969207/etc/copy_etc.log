@@ -1,0 +1,4 @@
+skip: /etc/cinder not exists
+skip: /etc/glance not exists
+skip: /etc/keystone not exists
+skip: /etc/neutron not exists
