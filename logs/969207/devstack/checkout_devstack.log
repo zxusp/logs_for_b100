@@ -1,6 +1,6 @@
-Total 19 (delta 9), reused 16 (delta 9)
+Total 114 (delta 70), reused 108 (delta 70)
 From ssh://review.opendev.org:29418/openstack/devstack
  * branch              master     -> FETCH_HEAD
-   9b0a0086..1d2fc21b  master     -> origin/master
-Previous HEAD position was 9b0a0086 ovs: Fix OVS path mismatch when building from source with OVN
-HEAD is now at 1d2fc21b Add and enable rebuild_preserves_volume_snapshots tempest flag
+   1d2fc21b..42fbe375  master     -> origin/master
+Previous HEAD position was 1d2fc21b Add and enable rebuild_preserves_volume_snapshots tempest flag
+HEAD is now at 42fbe375 Always discover hosts by service

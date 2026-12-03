@@ -1,6 +1,0 @@
-/opt/stack/cinder-tempest-plugin ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
-Total 1 (delta 0), reused 1 (delta 0)
-From ssh://review.opendev.org:29418/openstack/cinder-tempest-plugin
- * [new tag]         1.23.0     -> 1.23.0
-HEAD is now at d4894b4 Merge "Drop python 3.10 support"
-~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
