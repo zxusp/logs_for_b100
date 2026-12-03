@@ -1,0 +1,8 @@
+/opt/stack/cinder-tempest-plugin ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
+Total 7 (delta 0), reused 4 (delta 0)
+From ssh://review.opendev.org:29418/openstack/cinder-tempest-plugin
+   d4894b4..3a7cdf4  master      -> origin/master
+ * [new tag]         2025.1-last -> 2025.1-last
+Previous HEAD position was d4894b4 Merge "Drop python 3.10 support"
+HEAD is now at 3a7cdf4 Add stable/2026.2 job
+~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100

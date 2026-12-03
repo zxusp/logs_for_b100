@@ -1,8 +1,6 @@
 ~/devstack/requirements ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/requirements
  * branch              master     -> FETCH_HEAD
-   0082ada8..9df5a54e  master     -> origin/master
-Previous HEAD position was 0082ada8 Merge "ruff: Enable B, RUF rules"
 HEAD is now at 9df5a54e update constraint for os-brick to new release 7.2.0
 Checkout requirements master success 9df5a54e update constraint for os-brick to new release 7.2.0
 
@@ -10,8 +8,6 @@ Checkout requirements master success 9df5a54e update constraint for os-brick to 
 ~/devstack/nova ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/nova
  * branch                  master     -> FETCH_HEAD
-   0e2ac4f50f..20e4cd8ba5  master     -> origin/master
-Previous HEAD position was 0e2ac4f50f [Trivial] Add a notes for nova-tox-validate-backport being non-voting in check
 HEAD is now at 20e4cd8ba5 Merge "cinder: Use discover_version for microversion negotiation"
 Checkout nova master success 20e4cd8ba5 Merge "cinder: Use discover_version for microversion negotiation"
 
@@ -19,8 +15,6 @@ Checkout nova master success 20e4cd8ba5 Merge "cinder: Use discover_version for 
 ~/devstack/cinder ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/cinder
  * branch                master     -> FETCH_HEAD
-   270ba9ea8..e44a02bac  master     -> origin/master
-Previous HEAD position was 270ba9ea8 Imported Translations from Zanata
 HEAD is now at e44a02bac Merge "[Hitachi] Filter/sorting during group searches"
 Checkout cinder master success e44a02bac Merge "[Hitachi] Filter/sorting during group searches"
 
@@ -28,8 +22,6 @@ Checkout cinder master success e44a02bac Merge "[Hitachi] Filter/sorting during 
 ~/devstack/glance ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/glance
  * branch                master     -> FETCH_HEAD
-   2b987bfb3..3db7567fd  master     -> origin/master
-Previous HEAD position was 2b987bfb3 Imported Translations from Zanata
 HEAD is now at 3db7567fd Exclude service roles from property rules
 Checkout glance master success 3db7567fd Exclude service roles from property rules
 
@@ -37,8 +29,6 @@ Checkout glance master success 3db7567fd Exclude service roles from property rul
 ~/devstack/os-brick ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/os-brick
  * branch            master     -> FETCH_HEAD
-   7155bf9..0a540c0  master     -> origin/master
-Previous HEAD position was 7155bf9 Update inline code comment in multipath flush logic
 HEAD is now at 0a540c0 Add eventlet oslo.service extra
 Checkout os-brick master success 0a540c0 Add eventlet oslo.service extra
 
@@ -46,8 +36,6 @@ Checkout os-brick master success 0a540c0 Add eventlet oslo.service extra
 ~/devstack/keystone ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/keystone
  * branch                master     -> FETCH_HEAD
-   59f35dd2c..f6ee80e15  master     -> origin/master
-Previous HEAD position was 59f35dd2c Merge "Fix IdP remote_ids schema maxLength to match SQL"
 HEAD is now at f6ee80e15 Merge "Fix nullable enabled column security vulnerabilities for user and project"
 Checkout keystone master success f6ee80e15 Merge "Fix nullable enabled column security vulnerabilities for user and project"
 
@@ -55,8 +43,6 @@ Checkout keystone master success f6ee80e15 Merge "Fix nullable enabled column se
 ~/devstack/neutron ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/neutron
  * branch                  master     -> FETCH_HEAD
-   800aee9521..d1f42cc3c0  master     -> origin/master
-Previous HEAD position was 800aee9521 Merge "Remove redundant "osprofiler" extra"
 HEAD is now at d1f42cc3c0 Merge "Enable ruff "LOG" warnings"
 Checkout neutron master success d1f42cc3c0 Merge "Enable ruff "LOG" warnings"
 
@@ -64,8 +50,6 @@ Checkout neutron master success d1f42cc3c0 Merge "Enable ruff "LOG" warnings"
 ~/devstack/horizon ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/horizon
  * branch                master     -> FETCH_HEAD
-   891ae193d..6df1116db  master     -> origin/master
-Previous HEAD position was 891ae193d Imported Translations from Zanata
 HEAD is now at 6df1116db Merge "SDK for Interface Attachments"
 Checkout horizon master success 6df1116db Merge "SDK for Interface Attachments"
 
@@ -73,8 +57,6 @@ Checkout horizon master success 6df1116db Merge "SDK for Interface Attachments"
 ~/devstack/tempest ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/tempest
  * branch                master     -> FETCH_HEAD
-   b2b92fc8e..1bf0f9161  master     -> origin/master
-Previous HEAD position was b2b92fc8e Merge "Add test for BFV server rebuild with snapshot"
 HEAD is now at 1bf0f9161 Merge "Pin stable constraints for unmaintained/2025.1"
 Checkout tempest master success 1bf0f9161 Merge "Pin stable constraints for unmaintained/2025.1"
 

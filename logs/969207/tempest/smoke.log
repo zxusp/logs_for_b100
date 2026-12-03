@@ -1,0 +1,162 @@
+smoke create: /opt/stack/tempest/.tox/tempest
+smoke installdeps: -chttps://releases.openstack.org/constraints/upper/master, -r/opt/stack/tempest/requirements.txt
+smoke develop-inst: /opt/stack/tempest
+smoke installed: WARNING: Ignoring invalid distribution ~empest (/opt/stack/tempest/.tox/tempest/lib/python3.12/site-packages),attrs==26.1.0,autopage==0.6.0,bcrypt==5.0.0,certifi==2026.11.20,cffi==2.1.1,charset-normalizer==3.5.3,cliff==4.17.0,cmd2==4.4.3,cryptography==50.0.2,debtcollector==3.2.0,defusedxml==0.7.1,fasteners==0.20,fixtures==4.3.2,idna==3.20,invoke==3.0.3,iso8601==2.1.0,jsonschema==4.26.0,jsonschema-specifications==2025.9.1,markdown-it-py==4.3.0,mdurl==0.1.2,msgpack==1.2.4,netaddr==1.3.0,oslo.concurrency==7.7.0,oslo.config==10.8.1,oslo.context==6.6.0,oslo.i18n==6.9.0,oslo.log==8.4.0,oslo.serialization==5.11.0,oslo.utils==10.3.0,packaging==26.4,paramiko==5.1.0,pbr==7.1.3,prettytable==3.19.0,prompt_toolkit==3.0.53,psutil==7.2.2,pycparser==3.12,Pygments==2.21.0,PyNaCl==1.6.2,pyparsing==3.3.2,pyperclip==1.11.0,python-dateutil==2.9.0.post0,python-subunit==1.4.6,PyYAML==6.0.4,referencing==0.37.0,requests==2.34.2,rfc3986==2.0.0,rich==15.0.0,rich-argparse==1.8.0,rpds-py==2026.9.1,setuptools==84.2.1,six==1.17.0,stestr==4.2.1,stevedore==5.10.0,-e git+https://opendev.org/openstack/tempest.git@513114212cebb19e8898b520bc811cd7ffd573f6#egg=tempest,testscenarios==0.7.0,testtools==2.9.2,tomlkit==0.15.3,typing_extensions==4.16.0,urllib3==2.8.0,voluptuous==0.16.0,wcwidth==0.9.5,wrapt==2.5.2
+smoke run-test-pre: PYTHONHASHSEED='3428691855'
+smoke run-test: commands[0] | find . -type f -name '*.pyc' -delete
+smoke run-test: commands[1] | tempest run --regex '\[.*\bsmoke\b.*\]'
+{1} setUpClass (tempest.api.object_storage.test_container_services.ContainerTest) ... SKIPPED: ContainerTest skipped as swift is not available
+{0} setUpClass (tempest.api.object_storage.test_account_services.AccountTest) ... SKIPPED: AccountTest skipped as swift is not available
+{28} tempest.api.identity.v3.test_api_discovery.TestApiDiscovery.test_api_media_types [0.198549s] ... ok
+{36} tempest.api.identity.v3.test_domains.DefaultDomainTestJSON.test_default_domain_exists [0.217570s] ... ok
+{28} tempest.api.identity.v3.test_api_discovery.TestApiDiscovery.test_api_version_resources [0.297300s] ... ok
+{28} tempest.api.identity.v3.test_api_discovery.TestApiDiscovery.test_api_version_statuses [0.217993s] ... ok
+{28} tempest.api.identity.v3.test_api_discovery.TestApiDiscovery.test_list_api_versions [0.105466s] ... ok
+{32} tempest.api.compute.flavors.test_flavors.FlavorsV2TestJSON.test_get_flavor [0.391839s] ... ok
+{32} tempest.api.compute.flavors.test_flavors.FlavorsV2TestJSON.test_list_flavors [0.097983s] ... ok
+{20} tempest.api.network.test_versions.NetworksApiDiscovery.test_api_version_resources [1.079335s] ... ok
+{33} tempest.api.identity.admin.v3.test_regions.RegionsTestJSON.test_create_region_with_specific_id [0.243706s] ... ok
+{31} tempest.api.identity.admin.v3.test_credentials.CredentialsTestJSON.test_credentials_create_get_update_delete [0.376371s] ... ok
+{23} tempest.api.image.v2.test_images.BasicOperationsImagesTest.test_delete_image [1.329678s] ... ok
+{34} tempest.api.identity.admin.v3.test_policies.PoliciesTestJSON.test_create_update_delete_policy [0.452553s] ... ok
+{30} tempest.api.identity.admin.v3.test_services.ServicesTestJSON.test_create_update_get_service [1.058380s] ... ok
+{27} tempest.api.identity.admin.v3.test_domains.DomainsTestJSON.test_create_update_delete_domain [1.101687s] ... ok
+{26} tempest.api.identity.admin.v3.test_endpoints.EndPointsTestJSON.test_update_endpoint [1.005250s] ... ok
+{29} tempest.api.identity.admin.v3.test_roles.RolesV3TestJSON.test_role_create_update_show_list [0.536054s] ... ok
+{20} tempest.api.network.test_versions.NetworksApiDiscovery.test_show_api_v2_details [1.764138s] ... ok
+{22} tempest.api.identity.admin.v3.test_trusts.TrustsV3TestJSON.test_get_trusts_all [2.807348s] ... ok
+{21} tempest.api.identity.admin.v3.test_groups.GroupsV3TestJSON.test_group_users_add_list_delete [2.640838s] ... ok
+{23} tempest.api.image.v2.test_images.BasicOperationsImagesTest.test_register_upload_get_image_file [2.108612s] ... ok
+{23} tempest.api.image.v2.test_images.BasicOperationsImagesTest.test_update_image [0.742510s] ... ok
+{9} tempest.api.network.test_networks.BulkNetworkOpsTest.test_bulk_create_delete_network [10.694093s] ... ok
+{17} tempest.api.network.test_subnetpools_extensions.SubnetPoolsTestJSON.test_create_list_show_update_delete_subnetpools [10.624811s] ... ok
+{10} tempest.api.network.test_networks.BulkNetworkOpsIpV6Test.test_bulk_create_delete_network [11.647819s] ... ok
+{11} tempest.api.network.test_security_groups.SecGroupTest.test_create_list_update_show_delete_security_group [12.344124s] ... ok
+{6} tempest.api.volume.test_volumes_get.VolumesGetTest.test_volume_create_get_update_delete [13.583557s] ... ok
+{12} tempest.api.network.test_security_groups.SecGroupIPv6Test.test_create_list_update_show_delete_security_group [12.306540s] ... ok
+{16} tempest.api.network.test_networks.NetworksTest.test_create_update_delete_network_subnet [10.128233s] ... ok
+{15} tempest.api.network.test_networks.NetworksIpV6Test.test_create_update_delete_network_subnet [10.770496s] ... ok
+{14} tempest.api.network.test_ports.PortsIpV6TestJSON.test_create_port_in_allowed_allocation_pools [11.524307s] ... ok
+{16} tempest.api.network.test_networks.NetworksTest.test_external_network_visibility [1.614678s] ... ok
+{15} tempest.api.network.test_networks.NetworksIpV6Test.test_external_network_visibility [1.215823s] ... ok
+{25} tempest.api.compute.security_groups.test_security_group_rules.SecurityGroupRulesTestJSON.test_security_group_rules_create [2.128152s] ... ok
+{13} tempest.api.network.test_ports.PortsTestJSON.test_create_port_in_allowed_allocation_pools [11.657998s] ... ok
+{16} tempest.api.network.test_networks.NetworksTest.test_list_networks [0.385238s] ... ok
+{15} tempest.api.network.test_networks.NetworksIpV6Test.test_list_networks [0.228497s] ... ok
+{16} tempest.api.network.test_networks.NetworksTest.test_list_subnets [0.233928s] ... ok
+{16} tempest.api.network.test_networks.NetworksTest.test_show_network [0.256234s] ... ok
+{15} tempest.api.network.test_networks.NetworksIpV6Test.test_list_subnets [0.341443s] ... ok
+{9} tempest.api.network.test_networks.BulkNetworkOpsTest.test_bulk_create_delete_port [6.353571s] ... ok
+{16} tempest.api.network.test_networks.NetworksTest.test_show_subnet [0.199314s] ... ok
+{15} tempest.api.network.test_networks.NetworksIpV6Test.test_show_network [0.243521s] ... ok
+{15} tempest.api.network.test_networks.NetworksIpV6Test.test_show_subnet [0.202411s] ... ok
+{10} tempest.api.network.test_networks.BulkNetworkOpsIpV6Test.test_bulk_create_delete_port [6.302113s] ... ok
+{14} tempest.api.network.test_ports.PortsIpV6TestJSON.test_create_port_with_no_securitygroups [3.150368s] ... ok
+{25} tempest.api.compute.security_groups.test_security_group_rules.SecurityGroupRulesTestJSON.test_security_group_rules_list [2.724470s] ... ok
+{18} tempest.api.network.test_floating_ips.FloatingIPTestJSON.test_create_floating_ip_specifying_a_fixed_ip_address [3.398551s] ... ok
+{12} tempest.api.network.test_security_groups.SecGroupIPv6Test.test_create_show_delete_security_group_rule [7.007829s] ... ok
+{24} tempest.api.compute.security_groups.test_security_groups.SecurityGroupsTestJSON.test_security_groups_create_list_delete [8.521983s] ... ok
+{12} tempest.api.network.test_security_groups.SecGroupIPv6Test.test_list_security_groups [0.233868s] ... ok
+{13} tempest.api.network.test_ports.PortsTestJSON.test_create_port_with_no_securitygroups [3.578882s] ... ok
+{11} tempest.api.network.test_security_groups.SecGroupTest.test_create_show_delete_security_group_rule [7.728720s] ... ok
+{11} tempest.api.network.test_security_groups.SecGroupTest.test_list_security_groups [0.157017s] ... ok
+{14} tempest.api.network.test_ports.PortsIpV6TestJSON.test_create_update_delete_port [2.201085s] ... ok
+{14} tempest.api.network.test_ports.PortsIpV6TestJSON.test_list_ports [0.349442s] ... ok
+{14} tempest.api.network.test_ports.PortsIpV6TestJSON.test_show_port [0.221606s] ... ok
+{13} tempest.api.network.test_ports.PortsTestJSON.test_create_update_delete_port [1.765112s] ... ok
+{10} tempest.api.network.test_networks.BulkNetworkOpsIpV6Test.test_bulk_create_delete_subnet [3.973021s] ... ok
+{9} tempest.api.network.test_networks.BulkNetworkOpsTest.test_bulk_create_delete_subnet [4.730880s] ... ok
+{13} tempest.api.network.test_ports.PortsTestJSON.test_list_ports [0.157213s] ... ok
+{3} tempest.api.network.test_routers.RoutersTest.test_add_multiple_router_interfaces [22.208890s] ... ok
+{13} tempest.api.network.test_ports.PortsTestJSON.test_show_port [0.221631s] ... ok
+{4} tempest.api.network.test_routers.RoutersIpV6Test.test_add_multiple_router_interfaces [22.616922s] ... ok
+{19} tempest.scenario.test_dashboard_basic_ops.TestDashboardBasicOps.test_basic_scenario [24.728103s] ... ok
+{7} tempest.api.network.test_extensions.ExtensionsTestJSON.test_list_show_extensions [23.827548s] ... ok
+{18} tempest.api.network.test_floating_ips.FloatingIPTestJSON.test_create_list_show_update_delete_floating_ip [4.847460s] ... ok
+{4} tempest.api.network.test_routers.RoutersIpV6Test.test_add_remove_router_interface_with_port_id [4.594092s] ... ok
+{3} tempest.api.network.test_routers.RoutersTest.test_add_remove_router_interface_with_port_id [5.817999s] ... ok
+{4} tempest.api.network.test_routers.RoutersIpV6Test.test_add_remove_router_interface_with_subnet_id [3.771423s] ... ok
+{39} tempest.api.compute.servers.test_create_server.ServersTestJSON.test_list_servers [0.188861s] ... ok
+{39} tempest.api.compute.servers.test_create_server.ServersTestJSON.test_verify_server_details [0.000986s] ... ok
+{6} tempest.api.volume.test_volumes_get.VolumesGetTest.test_volume_create_get_update_delete_from_image [20.212063s] ... ok
+{38} tempest.api.compute.servers.test_create_server.ServersTestManualDisk.test_list_servers [0.239879s] ... ok
+{38} tempest.api.compute.servers.test_create_server.ServersTestManualDisk.test_verify_server_details [0.001051s] ... ok
+{35} tempest.api.compute.servers.test_server_addresses.ServerAddressesTestJSON.test_list_server_addresses [0.183789s] ... ok
+{35} tempest.api.compute.servers.test_server_addresses.ServerAddressesTestJSON.test_list_server_addresses_by_network [0.085499s] ... ok
+{3} tempest.api.network.test_routers.RoutersTest.test_add_remove_router_interface_with_subnet_id [6.303387s] ... ok
+{1} tempest.api.volume.test_volumes_actions.VolumesActionsTest.test_attach_detach_volume_to_instance [20.449896s] ... ok
+{4} tempest.api.network.test_routers.RoutersIpV6Test.test_create_show_list_update_delete_router [3.700850s] ... ok
+{4} setUpClass (tempest.scenario.test_server_multinode.TestServerMultinode) ... SKIPPED: Less than 2 compute nodes, skipping multinode tests.
+{3} tempest.api.network.test_routers.RoutersTest.test_create_show_list_update_delete_router [3.520137s] ... ok
+{3} setUpClass (tempest.api.object_storage.test_account_quotas.AccountQuotasTest) ... SKIPPED: AccountQuotasTest skipped as swift is not available
+{37} tempest.api.compute.servers.test_create_server.ServersTestBootFromVolume.test_list_servers [0.156883s] ... ok
+{37} tempest.api.compute.servers.test_create_server.ServersTestBootFromVolume.test_verify_server_details [0.000579s] ... ok
+{39} tempest.api.compute.test_versions.TestVersions.test_get_version_details [0.027037s] ... ok
+{39} tempest.api.compute.test_versions.TestVersions.test_list_api_versions [0.009435s] ... ok
+{38} tempest.api.volume.test_versions.VersionsTest.test_list_versions [0.007742s] ... ok
+{39} tempest.api.image.v2.test_versions.VersionsTest.test_list_versions [0.004358s] ... ok
+{38} tempest.api.volume.test_volumes_list.VolumesListTestJSON.test_volume_list [0.049247s] ... ok
+{2} tempest.api.compute.servers.test_attach_interfaces.AttachInterfacesUnderV243Test.test_add_remove_fixed_ip [37.131088s] ... ok
+{2} setUpClass (tempest.api.object_storage.test_object_services.ObjectTest) ... SKIPPED: ObjectTest skipped as swift is not available
+{8} tempest.scenario.test_server_basic_ops.TestServerBasicOps.test_server_basic_ops [35.260223s] ... ok
+{5} tempest.api.compute.servers.test_server_actions.ServerActionsTestJSON.test_reboot_server_hard [15.631873s] ... ok
+{5} setUpClass (tempest.api.object_storage.test_container_quotas.ContainerQuotasTest) ... SKIPPED: ContainerQuotasTest skipped as swift is not available
+{0} tempest.scenario.test_network_basic_ops.TestNetworkBasicOps.test_network_basic_ops [72.480400s] ... ok
+
+======
+Totals
+======
+Ran: 97 tests in 75.7741 sec.
+ - Passed: 91
+ - Skipped: 6
+ - Expected Fail: 0
+ - Unexpected Success: 0
+ - Failed: 0
+Sum of execute time for each test: 531.9394 sec.
+
+==============
+Worker Balance
+==============
+ - Worker 0 (2 tests) => 0:01:15.774092
+ - Worker 1 (2 tests) => 0:00:37.254104
+ - Worker 2 (2 tests) => 0:00:40.073200
+ - Worker 3 (5 tests) => 0:00:38.689341
+ - Worker 4 (5 tests) => 0:00:35.575738
+ - Worker 5 (2 tests) => 0:00:20.036836
+ - Worker 6 (2 tests) => 0:00:33.810166
+ - Worker 7 (1 tests) => 0:00:23.827548
+ - Worker 8 (1 tests) => 0:00:35.260223
+ - Worker 9 (3 tests) => 0:00:21.785009
+ - Worker 10 (3 tests) => 0:00:21.930978
+ - Worker 11 (3 tests) => 0:00:20.238176
+ - Worker 12 (3 tests) => 0:00:19.555889
+ - Worker 13 (5 tests) => 0:00:17.390289
+ - Worker 14 (5 tests) => 0:00:17.455224
+ - Worker 15 (6 tests) => 0:00:13.011050
+ - Worker 16 (6 tests) => 0:00:12.828720
+ - Worker 17 (1 tests) => 0:00:10.624811
+ - Worker 18 (2 tests) => 0:00:08.252814
+ - Worker 19 (1 tests) => 0:00:24.728103
+ - Worker 20 (2 tests) => 0:00:02.849827
+ - Worker 21 (1 tests) => 0:00:02.640838
+ - Worker 22 (1 tests) => 0:00:02.807348
+ - Worker 23 (3 tests) => 0:00:04.190009
+ - Worker 24 (1 tests) => 0:00:08.521983
+ - Worker 25 (2 tests) => 0:00:04.861516
+ - Worker 26 (1 tests) => 0:00:01.005250
+ - Worker 27 (1 tests) => 0:00:01.101687
+ - Worker 28 (4 tests) => 0:00:00.829621
+ - Worker 29 (1 tests) => 0:00:00.536054
+ - Worker 30 (1 tests) => 0:00:01.058380
+ - Worker 31 (1 tests) => 0:00:00.376371
+ - Worker 32 (2 tests) => 0:00:00.496259
+ - Worker 33 (1 tests) => 0:00:00.243706
+ - Worker 34 (1 tests) => 0:00:00.452553
+ - Worker 35 (2 tests) => 0:00:00.276825
+ - Worker 36 (1 tests) => 0:00:00.217570
+ - Worker 37 (2 tests) => 0:00:00.164595
+ - Worker 38 (4 tests) => 0:00:15.057338
+ - Worker 39 (5 tests) => 0:00:08.904367
+___________________________________ summary ____________________________________
+  smoke: commands succeeded
+  congratulations :)
