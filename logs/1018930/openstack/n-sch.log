@@ -1,0 +1,46 @@
+Dec 04 10:02:00 zteusr nova-scheduler[726577]: DEBUG oslo.service.backend._threading.loopingcall [None req-de1f1ed1-7568-4838-9051-8678950ff11d None None] Dynamic interval looping call 'nova.service.Service.periodic_tasks' sleeping for 60.00 seconds {{(pid=726577) _run_loop /opt/stack/data/venv/lib/python3.12/site-packages/oslo_service/backend/_threading/loopingcall.py:125}}
+Dec 04 10:02:02 zteusr nova-scheduler[726569]: DEBUG oslo.service.backend._threading.loopingcall [None req-e07ec887-5500-4d74-b11b-7c5f073bb596 None None] Dynamic interval looping call 'nova.service.Service.periodic_tasks' sleeping for 60.00 seconds {{(pid=726569) _run_loop /opt/stack/data/venv/lib/python3.12/site-packages/oslo_service/backend/_threading/loopingcall.py:125}}
+Dec 04 10:02:09 zteusr nova-scheduler[725899]: INFO cotyledon._service_manager [None req-d864477b-2e2d-45d3-8008-e289e92ddfa4 None None] Caught SIGTERM signal, graceful exiting of master process
+Dec 04 10:02:09 zteusr nova-scheduler[725899]: DEBUG cotyledon._service_manager [None req-d864477b-2e2d-45d3-8008-e289e92ddfa4 None None] Killing services with signal SIGTERM {{(pid=725899) _shutdown /opt/stack/data/venv/lib/python3.12/site-packages/cotyledon/_service_manager.py:432}}
+Dec 04 10:02:09 zteusr nova-scheduler[725899]: DEBUG cotyledon._service_manager [None req-d864477b-2e2d-45d3-8008-e289e92ddfa4 None None] Waiting services to terminate {{(pid=725899) _shutdown /opt/stack/data/venv/lib/python3.12/site-packages/cotyledon/_service_manager.py:441}}
+Dec 04 10:02:09 zteusr nova-scheduler[726572]: INFO cotyledon._service_worker [-] Caught SIGTERM signal, graceful exiting of service ServiceWrapper(7) [726572]
+Dec 04 10:02:09 zteusr nova-scheduler[726562]: INFO cotyledon._service_worker [-] Caught SIGTERM signal, graceful exiting of service ServiceWrapper(3) [726562]
+Dec 04 10:02:09 zteusr nova-scheduler[726569]: INFO cotyledon._service_worker [-] Caught SIGTERM signal, graceful exiting of service ServiceWrapper(6) [726569]
+Dec 04 10:02:09 zteusr nova-scheduler[726556]: INFO cotyledon._service_worker [-] Caught SIGTERM signal, graceful exiting of service ServiceWrapper(0) [726556]
+Dec 04 10:02:09 zteusr nova-scheduler[726558]: INFO cotyledon._service_worker [-] Caught SIGTERM signal, graceful exiting of service ServiceWrapper(1) [726558]
+Dec 04 10:02:09 zteusr nova-scheduler[726575]: INFO cotyledon._service_worker [-] Caught SIGTERM signal, graceful exiting of service ServiceWrapper(8) [726575]
+Dec 04 10:02:09 zteusr nova-scheduler[726566]: INFO cotyledon._service_worker [-] Caught SIGTERM signal, graceful exiting of service ServiceWrapper(5) [726566]
+Dec 04 10:02:09 zteusr nova-scheduler[726577]: INFO cotyledon._service_worker [-] Caught SIGTERM signal, graceful exiting of service ServiceWrapper(9) [726577]
+Dec 04 10:02:09 zteusr nova-scheduler[726564]: INFO cotyledon._service_worker [-] Caught SIGTERM signal, graceful exiting of service ServiceWrapper(4) [726564]
+Dec 04 10:02:09 zteusr nova-scheduler[726560]: INFO cotyledon._service_worker [-] Caught SIGTERM signal, graceful exiting of service ServiceWrapper(2) [726560]
+Dec 04 10:02:09 zteusr nova-scheduler[726558]: INFO nova.service [-] nova-scheduler service graceful shutdown started.
+Dec 04 10:02:09 zteusr nova-scheduler[726572]: INFO nova.service [-] nova-scheduler service graceful shutdown started.
+Dec 04 10:02:09 zteusr nova-scheduler[726562]: INFO nova.service [-] nova-scheduler service graceful shutdown started.
+Dec 04 10:02:09 zteusr nova-scheduler[726556]: INFO nova.service [-] nova-scheduler service graceful shutdown started.
+Dec 04 10:02:09 zteusr nova-scheduler[726564]: INFO nova.service [-] nova-scheduler service graceful shutdown started.
+Dec 04 10:02:09 zteusr nova-scheduler[726558]: DEBUG nova.service [-] nova-scheduler service stopping RPC server on topic: scheduler {{(pid=726558) _stop_rpc_server /opt/stack/nova/nova/service.py:381}}
+Dec 04 10:02:09 zteusr nova-scheduler[726577]: INFO nova.service [-] nova-scheduler service graceful shutdown started.
+Dec 04 10:02:09 zteusr nova-scheduler[726572]: DEBUG nova.service [-] nova-scheduler service stopping RPC server on topic: scheduler {{(pid=726572) _stop_rpc_server /opt/stack/nova/nova/service.py:381}}
+Dec 04 10:02:09 zteusr nova-scheduler[726556]: DEBUG nova.service [-] nova-scheduler service stopping RPC server on topic: scheduler {{(pid=726556) _stop_rpc_server /opt/stack/nova/nova/service.py:381}}
+Dec 04 10:02:09 zteusr nova-scheduler[726564]: DEBUG nova.service [-] nova-scheduler service stopping RPC server on topic: scheduler {{(pid=726564) _stop_rpc_server /opt/stack/nova/nova/service.py:381}}
+Dec 04 10:02:09 zteusr nova-scheduler[726560]: INFO nova.service [-] nova-scheduler service graceful shutdown started.
+Dec 04 10:02:09 zteusr nova-scheduler[726562]: DEBUG nova.service [-] nova-scheduler service stopping RPC server on topic: scheduler {{(pid=726562) _stop_rpc_server /opt/stack/nova/nova/service.py:381}}
+Dec 04 10:02:09 zteusr nova-scheduler[726577]: DEBUG nova.service [-] nova-scheduler service stopping RPC server on topic: scheduler {{(pid=726577) _stop_rpc_server /opt/stack/nova/nova/service.py:381}}
+Dec 04 10:02:09 zteusr nova-scheduler[726569]: INFO nova.service [-] nova-scheduler service graceful shutdown started.
+Dec 04 10:02:09 zteusr nova-scheduler[726566]: INFO nova.service [-] nova-scheduler service graceful shutdown started.
+Dec 04 10:02:09 zteusr nova-scheduler[726560]: DEBUG nova.service [-] nova-scheduler service stopping RPC server on topic: scheduler {{(pid=726560) _stop_rpc_server /opt/stack/nova/nova/service.py:381}}
+Dec 04 10:02:09 zteusr nova-scheduler[726569]: DEBUG nova.service [-] nova-scheduler service stopping RPC server on topic: scheduler {{(pid=726569) _stop_rpc_server /opt/stack/nova/nova/service.py:381}}
+Dec 04 10:02:09 zteusr nova-scheduler[726566]: DEBUG nova.service [-] nova-scheduler service stopping RPC server on topic: scheduler {{(pid=726566) _stop_rpc_server /opt/stack/nova/nova/service.py:381}}
+Dec 04 10:02:09 zteusr nova-scheduler[726575]: INFO nova.service [-] nova-scheduler service graceful shutdown started.
+Dec 04 10:02:09 zteusr nova-scheduler[726575]: DEBUG nova.service [-] nova-scheduler service stopping RPC server on topic: scheduler {{(pid=726575) _stop_rpc_server /opt/stack/nova/nova/service.py:381}}
+Dec 04 10:02:14 zteusr nova-scheduler[726572]: INFO cotyledon._service_worker [-] Graceful shutdown timeout (5) exceeded, exiting ServiceWrapper(7) [726572] now.
+Dec 04 10:02:14 zteusr nova-scheduler[726562]: INFO cotyledon._service_worker [-] Graceful shutdown timeout (5) exceeded, exiting ServiceWrapper(3) [726562] now.
+Dec 04 10:02:14 zteusr nova-scheduler[726569]: INFO cotyledon._service_worker [-] Graceful shutdown timeout (5) exceeded, exiting ServiceWrapper(6) [726569] now.
+Dec 04 10:02:14 zteusr nova-scheduler[726556]: INFO cotyledon._service_worker [-] Graceful shutdown timeout (5) exceeded, exiting ServiceWrapper(0) [726556] now.
+Dec 04 10:02:14 zteusr nova-scheduler[726558]: INFO cotyledon._service_worker [-] Graceful shutdown timeout (5) exceeded, exiting ServiceWrapper(1) [726558] now.
+Dec 04 10:02:14 zteusr nova-scheduler[726564]: INFO cotyledon._service_worker [-] Graceful shutdown timeout (5) exceeded, exiting ServiceWrapper(4) [726564] now.
+Dec 04 10:02:14 zteusr nova-scheduler[726577]: INFO cotyledon._service_worker [-] Graceful shutdown timeout (5) exceeded, exiting ServiceWrapper(9) [726577] now.
+Dec 04 10:02:14 zteusr nova-scheduler[726566]: INFO cotyledon._service_worker [-] Graceful shutdown timeout (5) exceeded, exiting ServiceWrapper(5) [726566] now.
+Dec 04 10:02:14 zteusr nova-scheduler[726575]: INFO cotyledon._service_worker [-] Graceful shutdown timeout (5) exceeded, exiting ServiceWrapper(8) [726575] now.
+Dec 04 10:02:14 zteusr nova-scheduler[726560]: INFO cotyledon._service_worker [-] Graceful shutdown timeout (5) exceeded, exiting ServiceWrapper(2) [726560] now.
+Dec 04 10:02:14 zteusr nova-scheduler[725899]: DEBUG cotyledon._service_manager [None req-d864477b-2e2d-45d3-8008-e289e92ddfa4 None None] Shutdown finish {{(pid=725899) _shutdown /opt/stack/data/venv/lib/python3.12/site-packages/cotyledon/_service_manager.py:446}}
