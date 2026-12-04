@@ -1,8 +1,6 @@
 ~/devstack/requirements ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/requirements
  * branch              master     -> FETCH_HEAD
-   9df5a54e..5f6b132b  master     -> origin/master
-Previous HEAD position was 9df5a54e update constraint for os-brick to new release 7.2.0
 HEAD is now at 5f6b132b update constraint for python-observabilityclient to new release 1.5.0
 Checkout requirements master success 5f6b132b update constraint for python-observabilityclient to new release 1.5.0
 
@@ -10,8 +8,6 @@ Checkout requirements master success 5f6b132b update constraint for python-obser
 ~/devstack/nova ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/nova
  * branch                  master     -> FETCH_HEAD
-   20e4cd8ba5..8729ea5bf8  master     -> origin/master
-Previous HEAD position was 20e4cd8ba5 Merge "cinder: Use discover_version for microversion negotiation"
 HEAD is now at 8729ea5bf8 Merge "Reproduce Ironic flavor capability validation failure"
 Checkout nova master success 8729ea5bf8 Merge "Reproduce Ironic flavor capability validation failure"
 
@@ -26,8 +22,6 @@ Checkout cinder master success e44a02bac Merge "[Hitachi] Filter/sorting during 
 ~/devstack/glance ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/glance
  * branch                master     -> FETCH_HEAD
-   3db7567fd..2aa53c3b4  master     -> origin/master
-Previous HEAD position was 3db7567fd Exclude service roles from property rules
 HEAD is now at 2aa53c3b4 Merge "Enforce stage quota on downloads"
 Checkout glance master success 2aa53c3b4 Merge "Enforce stage quota on downloads"
 
@@ -49,8 +43,6 @@ Checkout keystone master success f6ee80e15 Merge "Fix nullable enabled column se
 ~/devstack/neutron ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/neutron
  * branch                  master     -> FETCH_HEAD
-   d1f42cc3c0..d55693cd67  master     -> origin/master
-Previous HEAD position was d1f42cc3c0 Merge "Enable ruff "LOG" warnings"
 HEAD is now at d55693cd67 Merge "docs: document security of long-lived agent processes"
 Checkout neutron master success d55693cd67 Merge "docs: document security of long-lived agent processes"
 
@@ -58,8 +50,6 @@ Checkout neutron master success d55693cd67 Merge "docs: document security of lon
 ~/devstack/horizon ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/horizon
  * branch                master     -> FETCH_HEAD
-   6df1116db..6dc9c5a17  master     -> origin/master
-Previous HEAD position was 6df1116db Merge "SDK for Interface Attachments"
 HEAD is now at 6dc9c5a17 Merge "[Deangularize] Switch the Roles panel to the Python implementation by default"
 Checkout horizon master success 6dc9c5a17 Merge "[Deangularize] Switch the Roles panel to the Python implementation by default"
 
@@ -67,8 +57,6 @@ Checkout horizon master success 6dc9c5a17 Merge "[Deangularize] Switch the Roles
 ~/devstack/tempest ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/tempest
  * branch                master     -> FETCH_HEAD
-   1bf0f9161..edfd545fd  master     -> origin/master
-Previous HEAD position was 1bf0f9161 Merge "Pin stable constraints for unmaintained/2025.1"
 HEAD is now at edfd545fd Always include a lowercase letter in rand_password
 Checkout tempest master success edfd545fd Always include a lowercase letter in rand_password
 
