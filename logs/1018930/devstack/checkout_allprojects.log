@@ -1,63 +1,81 @@
 ~/devstack/requirements ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/requirements
  * branch              master     -> FETCH_HEAD
-HEAD is now at 5f6b132b update constraint for python-observabilityclient to new release 1.5.0
-Checkout requirements master success 5f6b132b update constraint for python-observabilityclient to new release 1.5.0
+   5f6b132b..b3fc3490  master     -> origin/master
+Previous HEAD position was 5f6b132b update constraint for python-observabilityclient to new release 1.5.0
+HEAD is now at b3fc3490 update constraint for networking-generic-switch to new release 10.3.0
+Checkout requirements master success b3fc3490 update constraint for networking-generic-switch to new release 10.3.0
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/nova ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/nova
  * branch                  master     -> FETCH_HEAD
-HEAD is now at 8729ea5bf8 Merge "Reproduce Ironic flavor capability validation failure"
-Checkout nova master success 8729ea5bf8 Merge "Reproduce Ironic flavor capability validation failure"
+   8729ea5bf8..9c79ecae6f  master     -> origin/master
+Previous HEAD position was 8729ea5bf8 Merge "Reproduce Ironic flavor capability validation failure"
+HEAD is now at 9c79ecae6f Document endpoint lookup options for unified limits
+Checkout nova master success 9c79ecae6f Document endpoint lookup options for unified limits
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/cinder ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/cinder
  * branch                master     -> FETCH_HEAD
-HEAD is now at e44a02bac Merge "[Hitachi] Filter/sorting during group searches"
-Checkout cinder master success e44a02bac Merge "[Hitachi] Filter/sorting during group searches"
+   e44a02bac..3bee7f143  master     -> origin/master
+Previous HEAD position was e44a02bac Merge "[Hitachi] Filter/sorting during group searches"
+HEAD is now at 3bee7f143 Merge "Accept both "system uuid" and "system_uuid" connector keys"
+Checkout cinder master success 3bee7f143 Merge "Accept both "system uuid" and "system_uuid" connector keys"
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/glance ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/glance
  * branch                master     -> FETCH_HEAD
-HEAD is now at 2aa53c3b4 Merge "Enforce stage quota on downloads"
-Checkout glance master success 2aa53c3b4 Merge "Enforce stage quota on downloads"
+   2aa53c3b4..a5e540f5f  master     -> origin/master
+Previous HEAD position was 2aa53c3b4 Merge "Enforce stage quota on downloads"
+HEAD is now at a5e540f5f Merge "migrate cinder_encryption* to os_encrypt* in db for Image Encryption"
+Checkout glance master success a5e540f5f Merge "migrate cinder_encryption* to os_encrypt* in db for Image Encryption"
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/os-brick ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/os-brick
  * branch            master     -> FETCH_HEAD
-HEAD is now at 0a540c0 Add eventlet oslo.service extra
-Checkout os-brick master success 0a540c0 Add eventlet oslo.service extra
+   0a540c0..64b98bb  master     -> origin/master
+Previous HEAD position was 0a540c0 Add eventlet oslo.service extra
+HEAD is now at 64b98bb Merge "Add InfoScale connector"
+Checkout os-brick master success 64b98bb Merge "Add InfoScale connector"
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/keystone ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/keystone
  * branch                master     -> FETCH_HEAD
-HEAD is now at f6ee80e15 Merge "Fix nullable enabled column security vulnerabilities for user and project"
-Checkout keystone master success f6ee80e15 Merge "Fix nullable enabled column security vulnerabilities for user and project"
+   f6ee80e15..d8fca9649  master     -> origin/master
+Previous HEAD position was f6ee80e15 Merge "Fix nullable enabled column security vulnerabilities for user and project"
+HEAD is now at d8fca9649 Merge "Fix missing decoding"
+Checkout keystone master success d8fca9649 Merge "Fix missing decoding"
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/neutron ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/neutron
  * branch                  master     -> FETCH_HEAD
-HEAD is now at d55693cd67 Merge "docs: document security of long-lived agent processes"
-Checkout neutron master success d55693cd67 Merge "docs: document security of long-lived agent processes"
+   d55693cd67..93b49a8faa  master     -> origin/master
+Previous HEAD position was d55693cd67 Merge "docs: document security of long-lived agent processes"
+HEAD is now at 93b49a8faa Merge "segments: reuse the subnet list when updating host routes"
+Checkout neutron master success 93b49a8faa Merge "segments: reuse the subnet list when updating host routes"
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/horizon ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/horizon
  * branch                master     -> FETCH_HEAD
-HEAD is now at 6dc9c5a17 Merge "[Deangularize] Switch the Roles panel to the Python implementation by default"
-Checkout horizon master success 6dc9c5a17 Merge "[Deangularize] Switch the Roles panel to the Python implementation by default"
+   6dc9c5a17..b27f441a0  master     -> origin/master
+Previous HEAD position was 6dc9c5a17 Merge "[Deangularize] Switch the Roles panel to the Python implementation by default"
+HEAD is now at b27f441a0 Merge "Gate the identity create URLs on their policy rules"
+Checkout horizon master success b27f441a0 Merge "Gate the identity create URLs on their policy rules"
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/tempest ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/tempest
  * branch                master     -> FETCH_HEAD
-HEAD is now at edfd545fd Always include a lowercase letter in rand_password
-Checkout tempest master success edfd545fd Always include a lowercase letter in rand_password
+   edfd545fd..38e5a65a4  master     -> origin/master
+Previous HEAD position was edfd545fd Always include a lowercase letter in rand_password
+HEAD is now at 38e5a65a4 Merge "Allow NetDowntimeMeter to ping through an interface"
+Checkout tempest master success 38e5a65a4 Merge "Allow NetDowntimeMeter to ping through an interface"
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
