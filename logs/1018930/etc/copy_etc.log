@@ -1,2 +1,3 @@
+skip: /etc/nova not exists
 skip: /etc/cinder not exists
 skip: /etc/neutron not exists
