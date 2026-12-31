@@ -75,7 +75,7 @@
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@n-api.service
-not-found
+disabled
 + lib/nova:stop_nova_rest:1196             :   for serv in n-api n-api-meta n-sch
 + lib/nova:stop_nova_rest:1197             :   stop_process n-api-meta
 + functions-common:stop_process:1696       :   local service=n-api-meta
@@ -88,7 +88,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@n-api-meta.service
-not-found
+disabled
 + lib/nova:stop_nova_rest:1196             :   for serv in n-api n-api-meta n-sch
 + lib/nova:stop_nova_rest:1197             :   stop_process n-sch
 + functions-common:stop_process:1696       :   local service=n-sch
@@ -101,7 +101,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@n-sch.service
-not-found
+disabled
 + lib/nova:stop_nova:1233                  :   stop_nova_console_proxies
 + lib/nova:stop_nova_console_proxies:1202  :   [[ superconductor == \s\i\n\g\l\e\c\o\n\d\u\c\t\o\r ]]
 + lib/nova:stop_nova_console_proxies:1207  :   enable_nova_console_proxies
@@ -151,7 +151,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@n-novnc-cell1.service
-not-found
+disabled
 + lib/nova:stop_nova_console_proxies:1209  :   for srv in n-novnc n-spice n-sproxy
 + lib/nova:stop_nova_console_proxies:1210  :   stop_process n-spice-cell1
 + functions-common:stop_process:1696       :   local service=n-spice-cell1
@@ -218,7 +218,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@n-super-cond.service
-not-found
+disabled
 + lib/nova:stop_nova_conductor:1223        :   for srv in n-super-cond $(seq -f n-cond-cell%0.f 1 $NOVA_NUM_CELLS)
 + lib/nova:stop_nova_conductor:1224        :   is_service_enabled n-cond-cell1
 + functions-common:is_service_enabled:2047 :   local xtrace
@@ -238,7 +238,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@n-cond-cell1.service
-not-found
+disabled
 + lib/nova:stop_nova:1235                  :   stop_nova_compute
 + lib/nova:stop_nova_compute:1181          :   '[' libvirt == fake ']'
 + lib/nova:stop_nova_compute:1187          :   stop_process n-cpu
@@ -252,7 +252,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@n-cpu.service
-not-found
+disabled
 + lib/nova:stop_nova_compute:1189          :   is_service_enabled n-cpu
 + functions-common:is_service_enabled:2047 :   local xtrace
 ++ functions-common:is_service_enabled:2048 :   set +o
@@ -296,8 +296,8 @@ not-found
 + lib/nova:clean_iptables:205              :   sudo iptables -S -v -t nat
 + lib/nova:clean_iptables:205              :   sed 's/-c [0-9]* [0-9]* //g'
 + lib/nova:clean_iptables:205              :   grep nova
-+ lib/nova:clean_iptables:205              :   sed s/-N/-X/g
 + lib/nova:clean_iptables:205              :   grep '\-N'
++ lib/nova:clean_iptables:205              :   sed s/-N/-X/g
 + lib/nova:clean_iptables:205              :   awk '{print "sudo iptables -t nat",$0}'
 + lib/nova:clean_iptables:205              :   bash
 + lib/nova:cleanup_nova:216                :   local instances
@@ -332,7 +332,7 @@ sudo: nvme: command not found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@n-api.service
-not-found
+disabled
 + lib/nova:cleanup_nova:252                :   stop_process n-api-meta
 + functions-common:stop_process:1696       :   local service=n-api-meta
 + functions-common:stop_process:1698       :   SERVICE_DIR=/opt/stack/status
@@ -344,7 +344,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@n-api-meta.service
-not-found
+disabled
 + lib/nova:cleanup_nova:253                :   remove_uwsgi_config /etc/nova/nova-api-uwsgi.ini nova-api
 + lib/apache:remove_uwsgi_config:411       :   local conf=/etc/nova/nova-api-uwsgi.ini
 + lib/apache:remove_uwsgi_config:412       :   local wsgi=nova-api
@@ -396,7 +396,7 @@ ERROR: Site nova-metadata does not exist!
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@placement-api.service
-not-found
+disabled
 + unstack.sh:main:116                      :   is_service_enabled glance
 + functions-common:is_service_enabled:2047 :   local xtrace
 ++ functions-common:is_service_enabled:2048 :   set +o
@@ -416,7 +416,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@g-api.service
-not-found
+disabled
 + lib/glance:stop_glance:672               :   stop_process g-api-r
 + functions-common:stop_process:1696       :   local service=g-api-r
 + functions-common:stop_process:1698       :   SERVICE_DIR=/opt/stack/status
@@ -446,7 +446,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@keystone.service
-not-found
+disabled
 + unstack.sh:main:125                      :   is_service_enabled s-proxy
 + functions-common:is_service_enabled:2047 :   local xtrace
 ++ functions-common:is_service_enabled:2048 :   set +o
@@ -494,7 +494,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@c-api.service
-not-found
+disabled
 + lib/cinder:stop_cinder:668               :   stop_process c-bak
 + functions-common:stop_process:1696       :   local service=c-bak
 + functions-common:stop_process:1698       :   SERVICE_DIR=/opt/stack/status
@@ -516,7 +516,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@c-sch.service
-not-found
+disabled
 + lib/cinder:stop_cinder:670               :   stop_process c-vol
 + functions-common:stop_process:1696       :   local service=c-vol
 + functions-common:stop_process:1698       :   SERVICE_DIR=/opt/stack/status
@@ -528,13 +528,21 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@c-vol.service
-not-found
+disabled
 + unstack.sh:main:149                      :   cleanup_cinder
 + lib/cinder:cleanup_cinder:236            :   '[' lioadm = tgtadm ']'
 + lib/cinder:cleanup_cinder:264            :   '[' lioadm = lioadm ']'
 + lib/cinder:cleanup_cinder:265            :   sudo cinder-rtstool get-targets
 + lib/cinder:cleanup_cinder:265            :   sudo xargs -rn 1 cinder-rtstool delete
-sudo: cinder-rtstool: command not found
+/opt/stack/cinder/cinder/__init__.py:21: EventletDeprecationWarning: 
+Eventlet is deprecated. It is currently being maintained in bugfix mode, and
+we strongly recommend against using it for new projects.
+
+If you are already using Eventlet, we recommend migrating to a different
+framework.  For more detail see
+https://eventlet.readthedocs.io/en/latest/asyncio/migration.html
+
+  import eventlet  # noqa
 + lib/cinder:cleanup_cinder:274            :   is_service_enabled c-vol
 + functions-common:is_service_enabled:2047 :   local xtrace
 ++ functions-common:is_service_enabled:2048 :   set +o
@@ -589,7 +597,7 @@ sudo: cinder-rtstool: command not found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@c-api.service
-not-found
+disabled
 + lib/cinder:cleanup_cinder:292            :   remove_uwsgi_config /etc/cinder/cinder-api-uwsgi.ini cinder-wsgi
 + lib/apache:remove_uwsgi_config:411       :   local conf=/etc/cinder/cinder-api-uwsgi.ini
 + lib/apache:remove_uwsgi_config:412       :   local wsgi=cinder-wsgi
@@ -668,7 +676,7 @@ ERROR: Site cinder-wsgi does not exist!
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@neutron-rpc-server.service
-not-found
+disabled
 + lib/neutron:stop_other:714               :   stop_process neutron-periodic-workers
 + functions-common:stop_process:1696       :   local service=neutron-periodic-workers
 + functions-common:stop_process:1698       :   SERVICE_DIR=/opt/stack/status
@@ -680,7 +688,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@neutron-periodic-workers.service
-not-found
+disabled
 + lib/neutron:stop_other:715               :   stop_process neutron-api
 + functions-common:stop_process:1696       :   local service=neutron-api
 + functions-common:stop_process:1698       :   SERVICE_DIR=/opt/stack/status
@@ -692,7 +700,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@neutron-api.service
-not-found
+disabled
 + lib/neutron:stop_other:716               :   _stop_ovn_maintenance
 + lib/neutron:_stop_ovn_maintenance:359    :   [[ ovn == \o\v\n ]]
 + lib/neutron:_stop_ovn_maintenance:360    :   stop_process neutron-ovn-maintenance-worker
@@ -706,7 +714,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@neutron-ovn-maintenance-worker.service
-not-found
+disabled
 + lib/neutron:stop_other:718               :   is_service_enabled q-l3 neutron-l3
 + functions-common:is_service_enabled:2047 :   local xtrace
 ++ functions-common:is_service_enabled:2048 :   set +o
@@ -775,7 +783,7 @@ Stopping process devstack@q-ovn-agent.service
 + lib/neutron_plugins/ovn_agent:_stop_process:824 :   sudo systemctl is-active devstack@q-ovn-agent.service
 inactive
 + lib/neutron_plugins/ovn_agent:_stop_process:827 :   sudo systemctl is-enabled devstack@q-ovn-agent.service
-not-found
+disabled
 + lib/neutron_plugins/ovn_agent:stop_ovn:849 :   is_service_enabled ovn-controller-vtep
 + functions-common:is_service_enabled:2047 :   local xtrace
 ++ functions-common:is_service_enabled:2048 :   set +o
@@ -901,7 +909,7 @@ ovs-dpctl: 'del-dp' command requires at least 1 arguments
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@neutron-api.service
-not-found
+disabled
 + lib/neutron:cleanup_neutron:828          :   stop_process neutron-rpc-server
 + functions-common:stop_process:1696       :   local service=neutron-rpc-server
 + functions-common:stop_process:1698       :   SERVICE_DIR=/opt/stack/status
@@ -913,7 +921,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@neutron-rpc-server.service
-not-found
+disabled
 + lib/neutron:cleanup_neutron:829          :   stop_process neutron-periodic-workers
 + functions-common:stop_process:1696       :   local service=neutron-periodic-workers
 + functions-common:stop_process:1698       :   SERVICE_DIR=/opt/stack/status
@@ -925,7 +933,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@neutron-periodic-workers.service
-not-found
+disabled
 + lib/neutron:cleanup_neutron:830          :   _stop_ovn_maintenance
 + lib/neutron:_stop_ovn_maintenance:359    :   [[ ovn == \o\v\n ]]
 + lib/neutron:_stop_ovn_maintenance:360    :   stop_process neutron-ovn-maintenance-worker
@@ -939,7 +947,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@neutron-ovn-maintenance-worker.service
-not-found
+disabled
 + lib/neutron:cleanup_neutron:831          :   remove_uwsgi_config /etc/neutron/neutron-api-uwsgi.ini neutron-api
 + lib/apache:remove_uwsgi_config:411       :   local conf=/etc/neutron/neutron-api-uwsgi.ini
 + lib/apache:remove_uwsgi_config:412       :   local wsgi=neutron-api
@@ -1017,7 +1025,6 @@ Failed to disable unit: Unit file devstack@etcd.service does not exist.
 + lib/etcd3:cleanup_etcd3:94               :   sudo systemctl daemon-reload
 + lib/etcd3:cleanup_etcd3:96               :   [[ True == \T\r\u\e ]]
 + lib/etcd3:cleanup_etcd3:97               :   sudo umount /opt/stack/data/etcd
-umount: /opt/stack/data/etcd: no mount point specified.
 + lib/etcd3:cleanup_etcd3:99               :   sudo rm -rf /opt/stack/data/etcd
 + unstack.sh:main:183                      :   is_service_enabled openstack-cli-server
 + functions-common:is_service_enabled:2047 :   local xtrace
@@ -1045,7 +1052,7 @@ umount: /opt/stack/data/etcd: no mount point specified.
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@dstat.service
-not-found
+disabled
 + lib/dstat:stop_dstat:53                  :   stop_process memory_tracker
 + functions-common:stop_process:1696       :   local service=memory_tracker
 + functions-common:stop_process:1698       :   SERVICE_DIR=/opt/stack/status
@@ -1159,7 +1166,15 @@ not-found
 + lib/cinder:cleanup_cinder:264            :   '[' lioadm = lioadm ']'
 + lib/cinder:cleanup_cinder:265            :   sudo cinder-rtstool get-targets
 + lib/cinder:cleanup_cinder:265            :   sudo xargs -rn 1 cinder-rtstool delete
-sudo: cinder-rtstool: command not found
+/opt/stack/cinder/cinder/__init__.py:21: EventletDeprecationWarning: 
+Eventlet is deprecated. It is currently being maintained in bugfix mode, and
+we strongly recommend against using it for new projects.
+
+If you are already using Eventlet, we recommend migrating to a different
+framework.  For more detail see
+https://eventlet.readthedocs.io/en/latest/asyncio/migration.html
+
+  import eventlet  # noqa
 + lib/cinder:cleanup_cinder:274            :   is_service_enabled c-vol
 + functions-common:is_service_enabled:2047 :   local xtrace
 ++ functions-common:is_service_enabled:2048 :   set +o
@@ -1214,7 +1229,7 @@ sudo: cinder-rtstool: command not found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@c-api.service
-not-found
+disabled
 + lib/cinder:cleanup_cinder:292            :   remove_uwsgi_config /etc/cinder/cinder-api-uwsgi.ini cinder-wsgi
 + lib/apache:remove_uwsgi_config:411       :   local conf=/etc/cinder/cinder-api-uwsgi.ini
 + lib/apache:remove_uwsgi_config:412       :   local wsgi=cinder-wsgi
@@ -1262,7 +1277,7 @@ ERROR: Site glance-wsgi-api does not exist!
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@keystone.service
-not-found
+disabled
 + lib/keystone:cleanup_keystone:139        :   remove_uwsgi_config /etc/keystone/keystone-uwsgi-public.ini keystone-wsgi-public
 + lib/apache:remove_uwsgi_config:411       :   local conf=/etc/keystone/keystone-uwsgi-public.ini
 + lib/apache:remove_uwsgi_config:412       :   local wsgi=keystone-wsgi-public
@@ -1355,7 +1370,7 @@ sudo: nvme: command not found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@n-api.service
-not-found
+disabled
 + lib/nova:cleanup_nova:252                :   stop_process n-api-meta
 + functions-common:stop_process:1696       :   local service=n-api-meta
 + functions-common:stop_process:1698       :   SERVICE_DIR=/opt/stack/status
@@ -1367,7 +1382,7 @@ not-found
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 0
 + functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@n-api-meta.service
-not-found
+disabled
 + lib/nova:cleanup_nova:253                :   remove_uwsgi_config /etc/nova/nova-api-uwsgi.ini nova-api
 + lib/apache:remove_uwsgi_config:411       :   local conf=/etc/nova/nova-api-uwsgi.ini
 + lib/apache:remove_uwsgi_config:412       :   local wsgi=nova-api
@@ -1422,8 +1437,7 @@ ERROR: Site nova-metadata does not exist!
 + functions-common:is_ubuntu:546           :   [[ -z deb ]]
 + functions-common:is_ubuntu:549           :   '[' deb = deb ']'
 + lib/apache:disable_apache_site:209       :   sudo a2dissite placement-api
-ERROR: Site placement-api does not exist!
-+ lib/apache:disable_apache_site:209       :   true
+removing dangling symlink /etc/apache2/sites-enabled/placement-api.conf
 + ./clean.sh:main:91                       :   cleanup_neutron
 + lib/neutron:cleanup_neutron:827          :   stop_process neutron-api
 + functions-common:stop_process:1696       :   local service=neutron-api
@@ -1434,7 +1448,9 @@ ERROR: Site placement-api does not exist!
 ++ functions-common:is_service_enabled:2048 :   grep xtrace
 + functions-common:is_service_enabled:2048 :   xtrace='set -o xtrace'
 + functions-common:is_service_enabled:2049 :   set +o xtrace
-+ functions-common:is_service_enabled:2076 :   return 1
++ functions-common:is_service_enabled:2076 :   return 0
++ functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@neutron-api.service
+disabled
 + lib/neutron:cleanup_neutron:828          :   stop_process neutron-rpc-server
 + functions-common:stop_process:1696       :   local service=neutron-rpc-server
 + functions-common:stop_process:1698       :   SERVICE_DIR=/opt/stack/status
@@ -1444,7 +1460,9 @@ ERROR: Site placement-api does not exist!
 ++ functions-common:is_service_enabled:2048 :   grep xtrace
 + functions-common:is_service_enabled:2048 :   xtrace='set -o xtrace'
 + functions-common:is_service_enabled:2049 :   set +o xtrace
-+ functions-common:is_service_enabled:2076 :   return 1
++ functions-common:is_service_enabled:2076 :   return 0
++ functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@neutron-rpc-server.service
+disabled
 + lib/neutron:cleanup_neutron:829          :   stop_process neutron-periodic-workers
 + functions-common:stop_process:1696       :   local service=neutron-periodic-workers
 + functions-common:stop_process:1698       :   SERVICE_DIR=/opt/stack/status
@@ -1454,7 +1472,9 @@ ERROR: Site placement-api does not exist!
 ++ functions-common:is_service_enabled:2048 :   grep xtrace
 + functions-common:is_service_enabled:2048 :   xtrace='set -o xtrace'
 + functions-common:is_service_enabled:2049 :   set +o xtrace
-+ functions-common:is_service_enabled:2076 :   return 1
++ functions-common:is_service_enabled:2076 :   return 0
++ functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@neutron-periodic-workers.service
+disabled
 + lib/neutron:cleanup_neutron:830          :   _stop_ovn_maintenance
 + lib/neutron:_stop_ovn_maintenance:359    :   [[ ovn == \o\v\n ]]
 + lib/neutron:_stop_ovn_maintenance:360    :   stop_process neutron-ovn-maintenance-worker
@@ -1466,7 +1486,9 @@ ERROR: Site placement-api does not exist!
 ++ functions-common:is_service_enabled:2048 :   grep xtrace
 + functions-common:is_service_enabled:2048 :   xtrace='set -o xtrace'
 + functions-common:is_service_enabled:2049 :   set +o xtrace
-+ functions-common:is_service_enabled:2076 :   return 1
++ functions-common:is_service_enabled:2076 :   return 0
++ functions-common:stop_process:1704       :   sudo systemctl is-enabled devstack@neutron-ovn-maintenance-worker.service
+disabled
 + lib/neutron:cleanup_neutron:831          :   remove_uwsgi_config /etc/neutron/neutron-api-uwsgi.ini neutron-api
 + lib/apache:remove_uwsgi_config:411       :   local conf=/etc/neutron/neutron-api-uwsgi.ini
 + lib/apache:remove_uwsgi_config:412       :   local wsgi=neutron-api
@@ -1546,8 +1568,9 @@ ovs-vsctl: unix:/var/run/openvswitch/db.sock: database connection failed (No suc
 + functions-common:is_ubuntu:546           :   [[ -z deb ]]
 + functions-common:is_ubuntu:549           :   '[' deb = deb ']'
 + lib/apache:disable_apache_site:209       :   sudo a2dissite horizon
-ERROR: Site horizon does not exist!
-+ lib/apache:disable_apache_site:209       :   true
+Site horizon disabled.
+To activate the new configuration, you need to run:
+  systemctl reload apache2
 ++ lib/horizon:cleanup_horizon:70           :   apache_site_config_for horizon
 ++ lib/apache:apache_site_config_for:174    :   local site=horizon
 ++ lib/apache:apache_site_config_for:175    :   is_ubuntu
@@ -1640,14 +1663,14 @@ dpkg: warning: while removing rabbitmq-server, directory '/usr/lib/ocf/resource.
 + functions-common:time_stop:2423          :   local total
 + functions-common:time_stop:2424          :   local start_time
 + functions-common:time_stop:2426          :   name=apt-get
-+ functions-common:time_stop:2427          :   start_time=1798697461503
-+ functions-common:time_stop:2429          :   [[ -z 1798697461503 ]]
++ functions-common:time_stop:2427          :   start_time=1798699283887
++ functions-common:time_stop:2429          :   [[ -z 1798699283887 ]]
 ++ functions-common:time_stop:2432          :   date +%s%3N
-+ functions-common:time_stop:2432          :   end_time=1798697466129
-+ functions-common:time_stop:2433          :   elapsed_time=4626
++ functions-common:time_stop:2432          :   end_time=1798699288499
++ functions-common:time_stop:2433          :   elapsed_time=4612
 + functions-common:time_stop:2434          :   total=0
 + functions-common:time_stop:2436          :   _TIME_START[$name]=
-+ functions-common:time_stop:2437          :   _TIME_TOTAL[$name]=4626
++ functions-common:time_stop:2437          :   _TIME_TOTAL[$name]=4612
 + functions-common:apt_get:1215            :   return 0
 + lib/rpc_backend:cleanup_rpc_backend:42   :   sudo killall epmd
 + lib/rpc_backend:cleanup_rpc_backend:43   :   is_ubuntu
@@ -1815,14 +1838,14 @@ Purging configuration files for erlang-base (1:25.3.2.8+dfsg-1ubuntu4.8) ...
 + functions-common:time_stop:2423          :   local total
 + functions-common:time_stop:2424          :   local start_time
 + functions-common:time_stop:2426          :   name=apt-get
-+ functions-common:time_stop:2427          :   start_time=1798697466191
-+ functions-common:time_stop:2429          :   [[ -z 1798697466191 ]]
++ functions-common:time_stop:2427          :   start_time=1798699288561
++ functions-common:time_stop:2429          :   [[ -z 1798699288561 ]]
 ++ functions-common:time_stop:2432          :   date +%s%3N
-+ functions-common:time_stop:2432          :   end_time=1798697473623
-+ functions-common:time_stop:2433          :   elapsed_time=7432
-+ functions-common:time_stop:2434          :   total=4626
++ functions-common:time_stop:2432          :   end_time=1798699297354
++ functions-common:time_stop:2433          :   elapsed_time=8793
++ functions-common:time_stop:2434          :   total=4612
 + functions-common:time_stop:2436          :   _TIME_START[$name]=
-+ functions-common:time_stop:2437          :   _TIME_TOTAL[$name]=12058
++ functions-common:time_stop:2437          :   _TIME_TOTAL[$name]=13405
 + functions-common:apt_get:1215            :   return 0
 + ./clean.sh:main:112                      :   cleanup_database
 + lib/database:cleanup_database:60         :   cleanup_database_mysql
@@ -1989,6 +2012,7 @@ Removing libmysqlclient21:amd64 (8.0.46-0ubuntu0.24.04.6) ...
 Removing mysql-server (8.0.46-0ubuntu0.24.04.6) ...
 Removing mysql-server-8.0 (8.0.46-0ubuntu0.24.04.6) ...
 update-alternatives: using /etc/mysql/my.cnf.fallback to provide /etc/mysql/my.cnf (my.cnf) in auto mode
+update-alternatives: warning: not replacing /etc/mysql/my.cnf with a link
 Removing mysql-client-8.0 (8.0.46-0ubuntu0.24.04.6) ...
 Removing mysql-client-core-8.0 (8.0.46-0ubuntu0.24.04.6) ...
 Removing mysql-common (5.8+1.1.0build1) ...
@@ -2007,21 +2031,21 @@ dpkg: warning: while removing mysql-common, directory '/etc/mysql' not empty so 
 + functions-common:time_stop:2423          :   local total
 + functions-common:time_stop:2424          :   local start_time
 + functions-common:time_stop:2426          :   name=apt-get
-+ functions-common:time_stop:2427          :   start_time=1798697473687
-+ functions-common:time_stop:2429          :   [[ -z 1798697473687 ]]
++ functions-common:time_stop:2427          :   start_time=1798699297418
++ functions-common:time_stop:2429          :   [[ -z 1798699297418 ]]
 ++ functions-common:time_stop:2432          :   date +%s%3N
-+ functions-common:time_stop:2432          :   end_time=1798697479753
-+ functions-common:time_stop:2433          :   elapsed_time=6066
-+ functions-common:time_stop:2434          :   total=12058
++ functions-common:time_stop:2432          :   end_time=1798699303567
++ functions-common:time_stop:2433          :   elapsed_time=6149
++ functions-common:time_stop:2434          :   total=13405
 + functions-common:time_stop:2436          :   _TIME_START[$name]=
-+ functions-common:time_stop:2437          :   _TIME_TOTAL[$name]=18124
++ functions-common:time_stop:2437          :   _TIME_TOTAL[$name]=19554
 + functions-common:apt_get:1215            :   return 0
 + lib/databases/mysql:cleanup_database_mysql:45 :   sudo rm -rf /var/lib/mysql
 + lib/databases/mysql:cleanup_database_mysql:46 :   sudo rm -rf /etc/mysql
 + ./clean.sh:main:115                      :   sudo rm -rf /opt/stack/data /opt/stack/status /opt/stack/async
-+ ./clean.sh:main:118                      :   [[ -n /opt/stack/logs/stack.sh.log.2026-12-31-135101 ]]
-+ ./clean.sh:main:118                      :   [[ -f /opt/stack/logs/stack.sh.log.2026-12-31-135101 ]]
-+ ./clean.sh:main:119                      :   sudo rm -f /opt/stack/logs/stack.sh.log.2026-12-31-135101
++ ./clean.sh:main:118                      :   [[ -n /opt/stack/logs/stack.sh.log.2026-12-31-142541 ]]
++ ./clean.sh:main:118                      :   [[ -f /opt/stack/logs/stack.sh.log.2026-12-31-142541 ]]
++ ./clean.sh:main:119                      :   sudo rm -f /opt/stack/logs/stack.sh.log.2026-12-31-142541
 + ./clean.sh:main:121                      :   [[ -n /opt/stack/logs ]]
 + ./clean.sh:main:121                      :   [[ -d /opt/stack/logs ]]
 + ./clean.sh:main:122                      :   sudo rm -rf /opt/stack/logs

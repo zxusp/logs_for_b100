@@ -43,8 +43,10 @@ Checkout keystone master success bd7019c1d Merge "Add OpenTelemetry tracing midd
 ~/devstack/neutron ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/neutron
  * branch                  master     -> FETCH_HEAD
-HEAD is now at 4380ff5020 Merge "metering: Count iptables transactions on enter"
-Checkout neutron master success 4380ff5020 Merge "metering: Count iptables transactions on enter"
+   4380ff5020..72b6c1c35d  master     -> origin/master
+Previous HEAD position was 4380ff5020 Merge "metering: Count iptables transactions on enter"
+HEAD is now at 72b6c1c35d Merge "Create a prefix constant for chassis-redirect ports"
+Checkout neutron master success 72b6c1c35d Merge "Create a prefix constant for chassis-redirect ports"
 
 ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 ~/devstack/horizon ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
