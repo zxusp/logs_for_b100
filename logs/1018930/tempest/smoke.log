@@ -2,33 +2,33 @@ smoke create: /opt/stack/tempest/.tox/tempest
 smoke installdeps: -chttps://releases.openstack.org/constraints/upper/master, -r/opt/stack/tempest/requirements.txt
 smoke develop-inst: /opt/stack/tempest
 smoke installed: WARNING: Ignoring incompletely removed distribution ~empest-46.3.1.dev44.dist-info (/opt/stack/tempest/.tox/tempest/lib/python3.12/site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted,attrs==26.1.0,autopage==0.6.0,bcrypt==5.1.0,certifi==2026.11.20,cffi==2.1.1,charset-normalizer==3.5.3,cliff==4.17.0,cmd2==4.4.5,cryptography==51.0.1,debtcollector==3.2.0,defusedxml==0.7.1,fasteners==0.20,fixtures==4.3.2,idna==3.22,invoke==3.0.3,iso8601==2.1.0,jsonschema==4.26.0,jsonschema-specifications==2025.9.1,markdown-it-py==4.3.0,mdurl==0.1.2,msgpack==1.2.4,netaddr==1.3.0,oslo.concurrency==7.7.0,oslo.config==10.8.1,oslo.context==6.6.0,oslo.i18n==6.9.0,oslo.log==8.4.0,oslo.serialization==5.11.0,oslo.utils==10.3.0,packaging==26.4,paramiko==5.1.0,pbr==7.1.3,prettytable==3.19.0,prompt_toolkit==3.0.53,psutil==7.2.2,pycparser==3.12,Pygments==2.21.0,PyNaCl==1.6.2,pyparsing==3.3.2,pyperclip==1.11.0,python-dateutil==2.9.0.post0,python-subunit==1.4.6,PyYAML==6.0.4,referencing==0.37.0,requests==2.34.2,rfc3986==2.0.0,rich==15.0.0,rich-argparse==1.8.0,rpds-py==2026.9.1,setuptools==84.2.1,six==1.17.0,stestr==4.2.1,stevedore==5.10.0,-e git+https://opendev.org/openstack/tempest.git@513114212cebb19e8898b520bc811cd7ffd573f6#egg=tempest,testscenarios==0.7.0,testtools==2.9.2,tomlkit==0.15.3,typing_extensions==4.16.0,urllib3==2.8.0,voluptuous==0.16.0,wcwidth==0.9.6,wrapt==2.5.2
-smoke run-test-pre: PYTHONHASHSEED='1019315133'
+smoke run-test-pre: PYTHONHASHSEED='3362812439'
 smoke run-test: commands[0] | find . -type f -name '*.pyc' -delete
 smoke run-test: commands[1] | tempest run --regex '\[.*\bsmoke\b.*\]'
-{1} setUpClass (tempest.api.object_storage.test_object_services.ObjectTest) ... SKIPPED: ObjectTest skipped as swift is not available
-{2} setUpClass (tempest.api.object_storage.test_container_services.ContainerTest) ... SKIPPED: ContainerTest skipped as swift is not available
-{34} tempest.api.identity.v3.test_domains.DefaultDomainTestJSON.test_default_domain_exists [0.296852s] ... ok
-{28} tempest.api.identity.v3.test_api_discovery.TestApiDiscovery.test_api_media_types [0.270923s] ... ok
-{28} tempest.api.identity.v3.test_api_discovery.TestApiDiscovery.test_api_version_resources [0.220802s] ... ok
-{28} tempest.api.identity.v3.test_api_discovery.TestApiDiscovery.test_api_version_statuses [0.320021s] ... ok
-{28} tempest.api.identity.v3.test_api_discovery.TestApiDiscovery.test_list_api_versions [0.147669s] ... ok
-{33} tempest.api.compute.flavors.test_flavors.FlavorsV2TestJSON.test_get_flavor [0.385957s] ... ok
-{33} tempest.api.compute.flavors.test_flavors.FlavorsV2TestJSON.test_list_flavors [0.117018s] ... ok
-{20} tempest.api.network.test_versions.NetworksApiDiscovery.test_api_version_resources [0.882550s] ... ok
-{31} tempest.api.identity.admin.v3.test_credentials.CredentialsTestJSON.test_credentials_create_get_update_delete [0.529421s] ... ok
-{30} tempest.api.identity.admin.v3.test_policies.PoliciesTestJSON.test_create_update_delete_policy [0.505955s] ... ok
-{35} tempest.api.identity.admin.v3.test_regions.RegionsTestJSON.test_create_region_with_specific_id [0.247751s] ... ok
-{23} tempest.api.image.v2.test_images.BasicOperationsImagesTest.test_delete_image [1.227185s] ... ok
-{29} tempest.api.identity.admin.v3.test_services.ServicesTestJSON.test_create_update_get_service [0.986457s] ... ok
-{32} tempest.api.identity.admin.v3.test_roles.RolesV3TestJSON.test_role_create_update_show_list [0.519786s] ... ok
-{27} tempest.api.identity.admin.v3.test_domains.DomainsTestJSON.test_create_update_delete_domain [0.958781s] ... ok
-{20} tempest.api.network.test_versions.NetworksApiDiscovery.test_show_api_v2_details [1.853705s] ... ok
-{26} tempest.api.identity.admin.v3.test_endpoints.EndPointsTestJSON.test_update_endpoint [1.004131s] ... ok
-{22} tempest.api.identity.admin.v3.test_trusts.TrustsV3TestJSON.test_get_trusts_all [2.667236s] ... ok
-{23} tempest.api.image.v2.test_images.BasicOperationsImagesTest.test_register_upload_get_image_file [1.979699s] ... ok
-{21} tempest.api.identity.admin.v3.test_groups.GroupsV3TestJSON.test_group_users_add_list_delete [2.742893s] ... ok
-{23} tempest.api.image.v2.test_images.BasicOperationsImagesTest.test_update_image [0.769002s] ... ok
-{6} tempest.api.volume.test_volumes_get.VolumesGetTest.test_volume_create_get_update_delete [6.800966s] ... FAILED
+{0} setUpClass (tempest.api.object_storage.test_object_services.ObjectTest) ... SKIPPED: ObjectTest skipped as swift is not available
+{5} setUpClass (tempest.api.object_storage.test_account_services.AccountTest) ... SKIPPED: AccountTest skipped as swift is not available
+{28} tempest.api.identity.v3.test_api_discovery.TestApiDiscovery.test_api_media_types [0.295342s] ... ok
+{35} tempest.api.identity.v3.test_domains.DefaultDomainTestJSON.test_default_domain_exists [0.258760s] ... ok
+{28} tempest.api.identity.v3.test_api_discovery.TestApiDiscovery.test_api_version_resources [0.244638s] ... ok
+{28} tempest.api.identity.v3.test_api_discovery.TestApiDiscovery.test_api_version_statuses [0.275396s] ... ok
+{28} tempest.api.identity.v3.test_api_discovery.TestApiDiscovery.test_list_api_versions [0.087895s] ... ok
+{33} tempest.api.compute.flavors.test_flavors.FlavorsV2TestJSON.test_get_flavor [0.443825s] ... ok
+{33} tempest.api.compute.flavors.test_flavors.FlavorsV2TestJSON.test_list_flavors [0.122964s] ... ok
+{30} tempest.api.identity.admin.v3.test_credentials.CredentialsTestJSON.test_credentials_create_get_update_delete [0.431792s] ... ok
+{36} tempest.api.identity.admin.v3.test_regions.RegionsTestJSON.test_create_region_with_specific_id [0.205665s] ... ok
+{24} tempest.api.network.test_versions.NetworksApiDiscovery.test_api_version_resources [1.308695s] ... ok
+{27} tempest.api.identity.admin.v3.test_services.ServicesTestJSON.test_create_update_get_service [0.580167s] ... ok
+{32} tempest.api.identity.admin.v3.test_policies.PoliciesTestJSON.test_create_update_delete_policy [0.500924s] ... ok
+{22} tempest.api.image.v2.test_images.BasicOperationsImagesTest.test_delete_image [1.505991s] ... ok
+{29} tempest.api.identity.admin.v3.test_domains.DomainsTestJSON.test_create_update_delete_domain [1.104577s] ... ok
+{31} tempest.api.identity.admin.v3.test_roles.RolesV3TestJSON.test_role_create_update_show_list [0.452665s] ... ok
+{24} tempest.api.network.test_versions.NetworksApiDiscovery.test_show_api_v2_details [1.552864s] ... ok
+{26} tempest.api.identity.admin.v3.test_endpoints.EndPointsTestJSON.test_update_endpoint [0.992483s] ... ok
+{23} tempest.api.identity.admin.v3.test_groups.GroupsV3TestJSON.test_group_users_add_list_delete [2.492776s] ... ok
+{25} tempest.api.identity.admin.v3.test_trusts.TrustsV3TestJSON.test_get_trusts_all [2.558025s] ... ok
+{22} tempest.api.image.v2.test_images.BasicOperationsImagesTest.test_register_upload_get_image_file [2.205597s] ... ok
+{22} tempest.api.image.v2.test_images.BasicOperationsImagesTest.test_update_image [0.741221s] ... ok
+{18} tempest.api.volume.test_volumes_get.VolumesGetTest.test_volume_create_get_update_delete [6.736353s] ... FAILED
 
 Captured traceback:
 ~~~~~~~~~~~~~~~~~~~
@@ -47,45 +47,45 @@ Captured traceback:
       File "/opt/stack/tempest/tempest/common/waiters.py", line 379, in wait_for_volume_resource_status
     raise exceptions.VolumeResourceBuildErrorException(
 
-    tempest.exceptions.VolumeResourceBuildErrorException: volume f73878c5-a2ea-4e4e-96d5-fcb4f5be725c failed to build and is in ERROR status
+    tempest.exceptions.VolumeResourceBuildErrorException: volume 9b3879b0-52d0-4031-b62d-51b8571a897a failed to build and is in ERROR status
 
 
 Captured pythonlogging:
 ~~~~~~~~~~~~~~~~~~~~~~~
-    2026-12-31 14:53:32,678 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete): 202 POST http://172.21.16.48/volume/v3/volumes 1.959s
-2026-12-31 14:53:32,678 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
-        Body: {"volume": {"size": 1, "name": "tempest-VolumesGetTest-Volume-11166703", "metadata": {"Type": "Test"}}}
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:30 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-c79af9f1-b261-4849-ab91-44719bf102b2', 'content-length': '762', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-c79af9f1-b261-4849-ab91-44719bf102b2', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes'}
-        Body: b'{"volume": {"id": "f73878c5-a2ea-4e4e-96d5-fcb4f5be725c", "status": "creating", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:32.505034", "updated_at": null, "name": "tempest-VolumesGetTest-Volume-11166703", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": []}}'
-2026-12-31 14:53:33,570 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete): 200 GET http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c 0.882s
-2026-12-31 14:53:33,571 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    2026-12-31 16:10:08,892 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete): 202 POST http://172.21.16.48/volume/v3/volumes 1.913s
+2026-12-31 16:10:08,892 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+        Body: {"volume": {"size": 1, "name": "tempest-VolumesGetTest-Volume-1884168675", "metadata": {"Type": "Test"}}}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:06 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-b2a8dedc-a0e4-42ff-a361-1fca44af72cd', 'content-length': '764', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-b2a8dedc-a0e4-42ff-a361-1fca44af72cd', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes'}
+        Body: b'{"volume": {"id": "9b3879b0-52d0-4031-b62d-51b8571a897a", "status": "creating", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:08.726308", "updated_at": null, "name": "tempest-VolumesGetTest-Volume-1884168675", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": []}}'
+2026-12-31 16:10:09,674 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete): 200 GET http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a 0.769s
+2026-12-31 16:10:09,674 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:32 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-f0c6b4a5-b0c7-41ea-a926-7da0b1652c01', 'content-length': '851', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-f0c6b4a5-b0c7-41ea-a926-7da0b1652c01', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c'}
-        Body: b'{"volume": {"id": "f73878c5-a2ea-4e4e-96d5-fcb4f5be725c", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:33.000000", "updated_at": "2026-12-31T06:53:33.000000", "name": "tempest-VolumesGetTest-Volume-11166703", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "709df7a2d3324a10b52634cce062e427"}}'
-2026-12-31 14:53:35,282 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete): 200 GET http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c 0.703s
-2026-12-31 14:53:35,283 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:08 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-9102fa37-9865-4571-ab9f-056cc76ee527', 'content-length': '853', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-9102fa37-9865-4571-ab9f-056cc76ee527', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a'}
+        Body: b'{"volume": {"id": "9b3879b0-52d0-4031-b62d-51b8571a897a", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:09.000000", "updated_at": "2026-12-31T08:10:09.000000", "name": "tempest-VolumesGetTest-Volume-1884168675", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "302d7a93f23d4a27bd0759bbd1a6e99c"}}'
+2026-12-31 16:10:11,389 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete): 200 GET http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a 0.707s
+2026-12-31 16:10:11,390 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:34 GMT', 'server': 'Apache/2.4.58 (Ubuntu)'
-    , 'content-type': 'application/json', 'x-compute-request-id': 'req-e2ebe16d-bbbf-4435-916a-2b4eac0dc0d5', 'content-length': '851', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-e2ebe16d-bbbf-4435-916a-2b4eac0dc0d5', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c'}
-        Body: b'{"volume": {"id": "f73878c5-a2ea-4e4e-96d5-fcb4f5be725c", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:33.000000", "updated_at": "2026-12-31T06:53:33.000000", "name": "tempest-VolumesGetTest-Volume-11166703", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "709df7a2d3324a10b52634cce062e427"}}'
-2026-12-31 14:53:36,075 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 200 GET http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c 0.778s
-2026-12-31 14:53:36,075 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:10 GMT', 'server': 'Apache/2.4.58 (Ub
+    untu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-b1cb48d6-47b1-414e-82b0-f214134e10d1', 'content-length': '853', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-b1cb48d6-47b1-414e-82b0-f214134e10d1', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a'}
+        Body: b'{"volume": {"id": "9b3879b0-52d0-4031-b62d-51b8571a897a", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:09.000000", "updated_at": "2026-12-31T08:10:09.000000", "name": "tempest-VolumesGetTest-Volume-1884168675", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "302d7a93f23d4a27bd0759bbd1a6e99c"}}'
+2026-12-31 16:10:12,105 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 200 GET http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a 0.703s
+2026-12-31 16:10:12,106 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:35 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-6494c892-29b8-4ea6-9c28-7f362f1d6149', 'content-length': '851', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-6494c892-29b8-4ea6-9c28-7f362f1d6149', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c'}
-        Body: b'{"volume": {"id": "f73878c5-a2ea-4e4e-96d5-fcb4f5be725c", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:33.000000", "updated_at": "2026-12-31T06:53:33.000000", "name": "tempest-VolumesGetTest-Volume-11166703", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "709df7a2d3324a10b52634cce062e427"}}'
-2026-12-31 14:53:36,855 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 202 DELETE http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c 0.765s
-2026-12-31 14:53:36,855 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:11 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-b93fa9ac-8788-4528-a42a-b067999113ea', 'content-length': '853', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-b93fa9ac-8788-4528-a42a-b067999113ea', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a'}
+        Body: b'{"volume": {"id": "9b3879b0-52d0-4031-b62d-51b8571a897a", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:09.000000", "updated_at": "2026-12-31T08:10:09.000000", "name": "tempest-VolumesGetTest-Volume-1884168675", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "302d7a93f23d4a27bd0759bbd1a6e99c"}}'
+2026-12-31 16:10:13,026 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 202 DELETE http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a 0.906s
+2026-12-31 16:10:13,026 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:36 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '0', 'content-type': 'text/html; charset=UTF-8', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-ffc6299c-a79c-458d-af57-bb2641b66726', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:12 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '0', 'content-type': 'text/html; charset=UTF-8', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-7f4c1403-aeb5-4ba6-a7e1-8e910ccd477b', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a'}
         Body: b''
-2026-12-31 14:53:37,518 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 404 GET http://172.21.16.48/volum
-    e/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c 0.662s
-2026-12-31 14:53:37,518 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+2026-12-31 16:10:13,713 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 404 GET http://172.21.1
+    6.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a 0.686s
+2026-12-31 16:10:13,713 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:36 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'content-length': '109', 'content-type': 'application/json', 'x-compute-request-id': 'req-167808c1-cb54-40a8-bbd6-dc4749439c11', 'x-openstack-request-id': 'req-167808c1-cb54-40a8-bbd6-dc4749439c11', 'connection': 'close', 'status': '404', 'content-location': 'http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c'}
-        Body: b'{"itemNotFound": {"code": 404, "message": "Volume f73878c5-a2ea-4e4e-96d5-fcb4f5be725c could not be found."}}'
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:13 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'content-length': '109', 'content-type': 'application/json', 'x-compute-request-id': 'req-b9c605f9-0687-41f9-9bbd-1274bcbc4b9f', 'x-openstack-request-id': 'req-b9c605f9-0687-41f9-9bbd-1274bcbc4b9f', 'connection': 'close', 'status': '404', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a'}
+        Body: b'{"itemNotFound": {"code": 404, "message": "Volume 9b3879b0-52d0-4031-b62d-51b8571a897a could not be found."}}'
 
-{6} tempest.api.volume.test_volumes_get.VolumesGetTest.test_volume_create_get_update_delete_from_image [2.710803s] ... FAILED
+{18} tempest.api.volume.test_volumes_get.VolumesGetTest.test_volume_create_get_update_delete_from_image [2.735143s] ... FAILED
 
 Captured traceback:
 ~~~~~~~~~~~~~~~~~~~
@@ -108,78 +108,74 @@ Captured traceback:
       File "/opt/stack/tempest/tempest/common/waiters.py", line 379, in wait_for_volume_resource_status
     raise exceptions.VolumeResourceBuildErrorException(
 
-    tempest.exceptions.VolumeResourceBuildErrorException: volume 9a2b87c1-c794-429b-88c2-31d3dd4f7740 failed to build and is in ERROR status
+    tempest.exceptions.VolumeResourceBuildErrorException: volume 0791bfb5-76e4-45d1-ba8e-05023e11f7c5 failed to build and is in ERROR status
 
 
 Captured pythonlogging:
 ~~~~~~~~~~~~~~~~~~~~~~~
-    2026-12-31 14:53:37,542 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/image/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b 0.015s
-2026-12-31 14:53:37,542 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    2026-12-31 16:10:13,738 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/image/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2 0.015s
+2026-12-31 16:10:13,738 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:37 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '976', 'content-type': 'application/json', 'x-openstack-request-id': 'req-b70ea831-93fa-4d53-9a44-25720a2f1c2a', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/image/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b'}
-        Body: b'{"hw_rng_model": "virtio", "owner_specified.openstack.md5": "", "owner_specified.openstack.object": "images/cirros-0.6.3-x86_64-disk", "owner_specified.openstack.sha256": "", "name": "cirros-0.6.3-x86_64-disk", "disk_format": "qcow2", "container_format": "bare", "visibility": "public", "size": 21692416, "virtual_size": 117440512, "status": "active", "checksum": "87617e24a5e30cb3b87fda8c0764838f", "protected": false, "min_ram": 0, "min_disk": 0, "owner": "1521f0f3f8e4473e8c052056e9109878", "os_hidden": false, "os_hash_algo": "sha512", "os_hash_value": "9a9bce0083a00939ec17c11febbfc767aa211aaa54f51e75c5a8b271a9b5637c77205a518b7a2007cb391d23cceb01e0e4e8d64832317151bc85b734b92a7be0", "id": "57c8405f-4932-4ff6-bf1e-1970b9dd2c8b", "created_at": "2026-12-31T06:50:50Z", "updated_at": "2026-12-31T06:50:51Z", "tags": [], "self": "/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b", "file": "/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b/file", "schema": "/v2/schemas/image"}'
-2026-12-31 14:53:37,559 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/image/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b 0.016s
-2026-12-31 14:53:37,559 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:13 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '976', 'content-type': 'application/json', 'x-openstack-request-id': 'req-f0f7ef17-bddc-4648-8b0a-389dc0ab6f69', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/image/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2'}
+        Body: b'{"hw_rng_model": "virtio", "owner_specified.openstack.md5": "", "owner_specified.openstack.object": "images/cirros-0.6.3-x86_64-disk", "owner_specified.openstack.sha256": "", "name": "cirros-0.6.3-x86_64-disk", "disk_format": "qcow2", "container_format": "bare", "visibility": "public", "size": 21692416, "virtual_size": 117440512, "status": "active", "checksum": "87617e24a5e30cb3b87fda8c0764838f", "protected": false, "min_ram": 0, "min_disk": 0, "owner": "be2b7ccfbc3144178a923237398b2923", "os_hidden": false, "os_hash_algo": "sha512", "os_hash_value": "9a9bce0083a00939ec17c11febbfc767aa211aaa54f51e75c5a8b271a9b5637c77205a518b7a2007cb391d23cceb01e0e4e8d64832317151bc85b734b92a7be0", "id": "28c92d8f-d412-4b8e-9b1c-4285c61f2fe2", "created_at": "2026-12-31T08:07:27Z", "updated_at": "2026-12-31T08:07:28Z", "tags": [], "self": "/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2", "file": "/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2/file", "schema": "/v2/schemas/image"}'
+2026-12-31 16:10:13,753 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/image/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2 0.015s
+2026-12-31 16:10:13,754 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:37 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '976', 'content-type': 'application/json', 'x-openstack-request-id': 'req-47c7b3ce-5ddb-436e-b80d-745430163e3c', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/image/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b'}
-        Body: b'{"hw_rng_model": "virtio", "owner_specified.openstack.md5": "", "owner_specified.openstack.object": "images/cirros-0.6.3-x86_64-disk", "owner_specified.openstack.sha256": "", "name": "cirros-0.6.3-x86_64-disk", "disk_format": "qcow2", "container_format": "bare", "visibility": "public", "size": 21692416, "virtual_size": 117440512, "status": "active", "checksum": "87617e24a5e30cb3b87fda8c0764838f", "protected": false, "min_ram": 0, "min_disk": 0, "owner": "1521f0f3f8e4473e8c052056e9109878", "os_hidden": false, "os_hash_algo": "sha512", "os_hash_value": "9a9bce0083a00939ec17c11febbfc767aa211aaa54f51e75c5a8b271a9b5637c77205a518b7a2007cb391d23cceb01e0e4e8d64832317151bc85b734b92a7be0", "id": "57c8405f-4932-4ff6-bf1e-1970b9dd2c8b", "created_at": "2026-12-31T06:50:50Z", "updated_at": "2026-12-31T06:50:51Z", "tags": [], "self": "/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b", "file": "/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b/file", "schema": "/v2/schemas/image"}'
-2026-12-31 14:53:38,194 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 202 POST http://172.21.16.48/volume/v3/volumes 0.634s
-2026-12-31 14:53:38,195 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
-        Body: {"volume": {"imageRef": "57c8405f-4932-4ff6-bf1e-1970b9dd2c8b", "size": 1, "name": 
-    "tempest-VolumesGetTest-Volume-1492983207", "metadata": {"Type": "Test"}}}
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:37 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-2b704f34-fa35-4076-98f8-904ae2a13e88', 'content-length': '764', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-2b704f34-fa35-4076-98f8-904ae2a13e88', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes'}
-        Body: b'{"volume": {"id": "9a2b87c1-c794-429b-88c2-31d3dd4f7740", "status": "creating", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:38.072806", "updated_at": null, "name": "tempest-VolumesGetTest-Volume-1492983207", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": []}}'
-2026-12-31 14:53:38,277 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740 0.074s
-2026-12-31 14:53:38,278 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:13 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '976', 'content-type': 'application/json', 'x-openstack-request-id': 'req-83d798da-e099-439d-a904-5ad5c626c80a', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/image/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2'}
+        Body: b'{"hw_rng_model": "virtio", "owner_specified.openstack.md5": "", "owner_specified.openstack.object": "images/cirros-0.6.3-x86_64-disk", "owner_specified.openstack.sha256": "", "name": "cirros-0.6.3-x86_64-disk", "disk_format": "qcow2", "container_format": "bare", "visibility": "public", "size": 21692416, "virtual_size": 117440512, "status": "active", "checksum": "87617e24a5e30cb3b87fda8c0764838f", "protected": false, "min_ram": 0, "min_disk": 0, "owner": "be2b7ccfbc3144178a923237398b2923", "os_hidden": false, "os_hash_algo": "sha512", "os_hash_value": "9a9bce0083a00939ec17c11febbfc767aa211aaa54f51e75c5a8b271a9b5637c77205a518b7a2007cb391d23cceb01e0e4e8d64832317151bc85b734b92a7be0", "id": "28c92d8f-d412-4b8e-9b1c-4285c61f2fe2", "created_at": "2026-12-31T08:07:27Z", "updated_at": "2026-12-31T08:07:28Z", "tags": [], "self": "/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2", "file": "/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2/file", "schema": "/v2/schemas/image"}'
+2026-12-31 16:10:14,472 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 202 POST http://172.21.16.48/volume/v3/volumes 0.717s
+2026-12-31 16:10:14,472 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+        Body: {"volume": {"imageRef": "28c92d8f-d412-4b8e-9b1c-4285c61f2fe2", "size": 1, "name": 
+    "tempest-VolumesGetTest-Volume-921094416", "metadata": {"Type": "Test"}}}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:13 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-070b8454-35bd-4f98-bedd-68396c004d25', 'content-length': '763', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-070b8454-35bd-4f98-bedd-68396c004d25', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes'}
+        Body: b'{"volume": {"id": "0791bfb5-76e4-45d1-ba8e-05023e11f7c5", "status": "creating", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:14.308735", "updated_at": null, "name": "tempest-VolumesGetTest-Volume-921094416", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": []}}'
+2026-12-31 16:10:14,552 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5 0.072s
+2026-12-31 16:10:14,552 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:38 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-fbe2075e-4209-456a-ba6e-35be84e4a6c7', 'content-length': '832', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-fbe2075e-4209-456a-ba6e-35be84e4a6c7', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740'}
-        Body: b'{"volume": {"id": "9a2b87c1-c794-429b-88c2-31d3dd4f7740", "status": "creating", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:38.000000", "updated_at": null, "name": "tempest-VolumesGetTest-Volume-1492983207", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "709df7a2d3324a10b52634cce062e427"}}'
-2026-12-31 14:53:39,948 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740 0.658s
-2026-12-31 14:53:39,948 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:14 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-93ffa042-4449-48cc-82c8-4d7317092453', 'content-length': '831', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-93ffa042-4449-48cc-82c8-4d7317092453', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5'}
+        Body: b'{"volume": {"id": "0791bfb5-76e4-45d1-ba8e-05023e11f7c5", "status": "creating", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:14.000000", "updated_at": null, "name": "tempest-VolumesGetTest-Volume-921094416", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "302d7a93f23d4a27bd0759bbd1a6e99c"}}'
+2026-12-31 16:10:16,237 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5 0.675s
+2026-12-31 16:10:16,237 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:39 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-1fbe3de3-59c6-43e2-b583-67e3608f5d50', 'content-length': '853', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-1fbe3de3-59c6-43e2-b583-67e3608f5d50', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740'}
-     
-       Body: b'{"volume": {"id": "9a2b87c1-c794-429b-88c2-31d3dd4f7740", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:38.000000", "updated_at": "2026-12-31T06:53:38.000000", "name": "tempest-VolumesGetTest-Volume-1492983207", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "709df7a2d3324a10b52634cce062e427"}}'
-2026-12-31 14:53:40,090 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 200 GET http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740 0.133s
-2026-12-31 14:53:40,091 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:15 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-cc66292b-ba46-4d8b-b04c-1312badbf022', 'content-length': '852', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-cc66292b-ba46-4d8b-b04c-1312badbf022', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5'}
+        
+    Body: b'{"volume": {"id": "0791bfb5-76e4-45d1-ba8e-05023e11f7c5", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:14.000000", "updated_at": "2026-12-31T08:10:15.000000", "name": "tempest-VolumesGetTest-Volume-921094416", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "302d7a93f23d4a27bd0759bbd1a6e99c"}}'
+2026-12-31 16:10:16,287 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 200 GET http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5 0.041s
+2026-12-31 16:10:16,287 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:39 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-bd328397-e3dd-49b1-8416-4c77f9cbe256', 'content-length': '853', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-bd328397-e3dd-49b1-8416-4c77f9cbe256', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740'}
-        Body: b'{"volume": {"id": "9a2b87c1-c794-429b-88c2-31d3dd4f7740", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:38.000000", "updated_at": "2026-12-31T06:53:38.000000", "name": "tempest-VolumesGetTest-Volume-1492983207", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "709df7a2d3324a10b52634cce062e427"}}'
-2026-12-31 14:53:40,202 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 202 DELETE http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740 0.090s
-2026-12-31 14:53:40,202 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:16 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-9f49e5ad-4051-4cb8-a819-f88a71191c08', 'content-length': '852', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-9f49e5ad-4051-4cb8-a819-f88a71191c08', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5'}
+        Body: b'{"volume": {"id": "0791bfb5-76e4-45d1-ba8e-05023e11f7c5", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:14.000000", "updated_at": "2026-12-31T08:10:15.000000", "name": "tempest-VolumesGetTest-Volume-921094416", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "302d7a93f23d4a27bd0759bbd1a6e99c"}}'
+2026-12-31 16:10:16,440 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 202 DELETE http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5 0.144s
+2026-12-31 16:10:16,440 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:40 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '0', 'content-type': 'text/html; charset=UTF-8', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-c4a7d7f9-6a8a-4149-9921-d11eceb8637b', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:16 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '0', 'content-type': 'text/html; charset=UTF-8', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-55683535-37a3-49fc-9f75-89ef4d1db468', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5'}
         Body: b''
-2026-12-31 14:53:40,236 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 404 GET http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740 0.032s
-2026-12-31 14:53:40,236 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+2026-12-31 16:10:16,457 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 404 GET http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5 0.016s
+2026-12-31 16:10:16,457 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:40 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'openstack-api-version': 'volume 3.0', 'vary':
-     'OpenStack-API-Version', 'content-length': '109', 'content-type': 'application/json', 'x-compute-request-id': 'req-b6f8f468-db8e-468a-a884-3ed1bb9dd954', 'x-openstack-request-id': 'req-b6f8f468-db8e-468a-a884-3ed1bb9dd954', 'connection': 'close', 'status': '404', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740'}
-        Body: b'{"itemNotFound": {"code": 404, "message": "Volume 9a2b87c1-c794-429b-88c2-31d3dd4f7740 could not be found."}}'
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:16 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'openstack-api-version': 'volume 3.0', 'vary': 'Ope
+    nStack-API-Version', 'content-length': '109', 'content-type': 'application/json', 'x-compute-request-id': 'req-c4335a8a-899c-40df-96d7-a4da7d942fcf', 'x-openstack-request-id': 'req-c4335a8a-899c-40df-96d7-a4da7d942fcf', 'connection': 'close', 'status': '404', 'content-location': 'http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5'}
+        Body: b'{"itemNotFound": {"code": 404, "message": "Volume 0791bfb5-76e4-45d1-ba8e-05023e11f7c5 could not be found."}}'
 
-{9} tempest.api.network.test_networks.BulkNetworkOpsTest.test_bulk_create_delete_network [9.718916s] ... ok
-{10} tempest.api.network.test_networks.BulkNetworkOpsIpV6Test.test_bulk_create_delete_network [9.660894s] ... ok
-{17} tempest.api.network.test_subnetpools_extensions.SubnetPoolsTestJSON.test_create_list_show_update_delete_subnetpools [9.600412s] ... ok
-{11} tempest.api.network.test_security_groups.SecGroupIPv6Test.test_create_list_update_show_delete_security_group [10.560047s] ... ok
-{12} tempest.api.network.test_security_groups.SecGroupTest.test_create_list_update_show_delete_security_group [10.571764s] ... ok
-{15} tempest.api.network.test_networks.NetworksTest.test_create_update_delete_network_subnet [9.587127s] ... ok
-{25} tempest.api.compute.security_groups.test_security_group_rules.SecurityGroupRulesTestJSON.test_security_group_rules_create [2.047943s] ... ok
-{16} tempest.api.network.test_networks.NetworksIpV6Test.test_create_update_delete_network_subnet [9.351167s] ... ok
-{14} tempest.api.network.test_ports.PortsIpV6TestJSON.test_create_port_in_allowed_allocation_pools [10.103063s] ... ok
-{15} tempest.api.network.test_networks.NetworksTest.test_external_network_visibility [1.574443s] ... ok
-{13} tempest.api.network.test_ports.PortsTestJSON.test_create_port_in_allowed_allocation_pools [11.721700s] ... ok
-{16} tempest.api.network.test_networks.NetworksIpV6Test.test_external_network_visibility [1.506873s] ... ok
-{15} tempest.api.network.test_networks.NetworksTest.test_list_networks [0.395716s] ... ok
-{10} tempest.api.network.test_networks.BulkNetworkOpsIpV6Test.test_bulk_create_delete_port [5.644255s] ... ok
-{16} tempest.api.network.test_networks.NetworksIpV6Test.test_list_networks [0.202912s] ... ok
-{15} tempest.api.network.test_networks.NetworksTest.test_list_subnets [0.188127s] ... ok
-{9} tempest.api.network.test_networks.BulkNetworkOpsTest.test_bulk_create_delete_port [5.868201s] ... ok
-{16} tempest.api.network.test_networks.NetworksIpV6Test.test_list_subnets [0.207449s] ... ok
-{15} tempest.api.network.test_networks.NetworksTest.test_show_network [0.212211s] ... ok
-{15} tempest.api.network.test_networks.NetworksTest.test_show_subnet [0.245138s] ... ok
-{16} tempest.api.network.test_networks.NetworksIpV6Test.test_show_network [0.316041s] ... ok
-{16} tempest.api.network.test_networks.NetworksIpV6Test.test_show_subnet [0.193488s] ... ok
-{1} setUpClass (tempest.api.volume.test_volumes_actions.VolumesActionsTest) [0.000000s] ... FAILED
+{8} tempest.api.network.test_networks.BulkNetworkOpsTest.test_bulk_create_delete_network [9.298708s] ... ok
+{17} tempest.api.network.test_subnetpools_extensions.SubnetPoolsTestJSON.test_create_list_show_update_delete_subnetpools [9.115969s] ... ok
+{9} tempest.api.network.test_networks.BulkNetworkOpsIpV6Test.test_bulk_create_delete_network [9.533297s] ... ok
+{10} tempest.api.network.test_security_groups.SecGroupIPv6Test.test_create_list_update_show_delete_security_group [10.032149s] ... ok
+{11} tempest.api.network.test_security_groups.SecGroupTest.test_create_list_update_show_delete_security_group [10.099286s] ... ok
+{21} tempest.api.compute.security_groups.test_security_group_rules.SecurityGroupRulesTestJSON.test_security_group_rules_create [3.139865s] ... ok
+{16} tempest.api.network.test_networks.NetworksIpV6Test.test_create_update_delete_network_subnet [9.466727s] ... ok
+{15} tempest.api.network.test_networks.NetworksTest.test_create_update_delete_network_subnet [8.128103s] ... ok
+{16} tempest.api.network.test_networks.NetworksIpV6Test.test_external_network_visibility [1.300815s] ... ok
+{15} tempest.api.network.test_networks.NetworksTest.test_external_network_visibility [1.129393s] ... ok
+{12} tempest.api.network.test_ports.PortsTestJSON.test_create_port_in_allowed_allocation_pools [11.655016s] ... ok
+{16} tempest.api.network.test_networks.NetworksIpV6Test.test_list_networks [0.460400s] ... ok
+{15} tempest.api.network.test_networks.NetworksTest.test_list_networks [0.468757s] ... ok
+{16} tempest.api.network.test_networks.NetworksIpV6Test.test_list_subnets [0.277833s] ... ok
+{9} tempest.api.network.test_networks.BulkNetworkOpsIpV6Test.test_bulk_create_delete_port [5.845076s] ... ok
+{15} tempest.api.network.test_networks.NetworksTest.test_list_subnets [0.276129s] ... ok
+{8} tempest.api.network.test_networks.BulkNetworkOpsTest.test_bulk_create_delete_port [6.323048s] ... ok
+{16} tempest.api.network.test_networks.NetworksIpV6Test.test_show_network [0.197782s] ... ok
+{0} setUpClass (tempest.api.volume.test_volumes_actions.VolumesActionsTest) [0.000000s] ... FAILED
 
 Captured traceback:
 ~~~~~~~~~~~~~~~~~~~
@@ -201,29 +197,33 @@ Captured traceback:
       File "/opt/stack/tempest/tempest/common/waiters.py", line 379, in wait_for_volume_resource_status
     raise exceptions.VolumeResourceBuildErrorException(
 
-    tempest.exceptions.VolumeResourceBuildErrorException: volume 09f46d9e-dc51-4fa4-bfef-481917a21fd3 failed to build and is in ERROR status
+    tempest.exceptions.VolumeResourceBuildErrorException: volume 14671dc9-ce22-44a9-bbbb-9da84030d6d7 failed to build and is in ERROR status
 
-{25} tempest.api.compute.security_groups.test_security_group_rules.SecurityGroupRulesTestJSON.test_security_group_rules_list [3.404726s] ... ok
-{18} tempest.api.network.test_floating_ips.FloatingIPTestJSON.test_create_floating_ip_specifying_a_fixed_ip_address [3.747274s] ... ok
-{14} tempest.api.network.test_ports.PortsIpV6TestJSON.test_create_port_with_no_securitygroups [4.272636s] ... ok
-{12} tempest.api.network.test_security_groups.SecGroupTest.test_create_show_delete_security_group_rule [7.571334s] ... ok
-{12} tempest.api.network.test_security_groups.SecGroupTest.test_list_security_groups [0.188640s] ... ok
-{11} tempest.api.network.test_security_groups.SecGroupIPv6Test.test_create_show_delete_security_group_rule [7.922638s] ... ok
-{11} tempest.api.network.test_security_groups.SecGroupIPv6Test.test_list_security_groups [0.232491s] ... ok
-{24} tempest.api.compute.security_groups.test_security_groups.SecurityGroupsTestJSON.test_security_groups_create_list_delete [6.411684s] ... ok
-{13} tempest.api.network.test_ports.PortsTestJSON.test_create_port_with_no_securitygroups [3.944759s] ... ok
-{10} tempest.api.network.test_networks.BulkNetworkOpsIpV6Test.test_bulk_create_delete_subnet [3.832754s] ... ok
-{9} tempest.api.network.test_networks.BulkNetworkOpsTest.test_bulk_create_delete_subnet [3.806992s] ... ok
-{14} tempest.api.network.test_ports.PortsIpV6TestJSON.test_create_update_delete_port [1.874232s] ... ok
-{3} tempest.api.network.test_routers.RoutersIpV6Test.test_add_multiple_router_interfaces [19.968257s] ... ok
-{14} tempest.api.network.test_ports.PortsIpV6TestJSON.test_list_ports [0.358916s] ... ok
-{4} tempest.api.network.test_routers.RoutersTest.test_add_multiple_router_interfaces [20.370975s] ... ok
-{14} tempest.api.network.test_ports.PortsIpV6TestJSON.test_show_port [0.134263s] ... ok
-{13} tempest.api.network.test_ports.PortsTestJSON.test_create_update_delete_port [1.742252s] ... ok
-{13} tempest.api.network.test_ports.PortsTestJSON.test_list_ports [0.243216s] ... ok
-{13} tempest.api.network.test_ports.PortsTestJSON.test_show_port [0.146093s] ... ok
-{18} tempest.api.network.test_floating_ips.FloatingIPTestJSON.test_create_list_show_update_delete_floating_ip [4.299952s] ... ok
-{38} setUpClass (tempest.api.compute.servers.test_create_server.ServersTestBootFromVolume) [0.000000s] ... FAILED
+{15} tempest.api.network.test_networks.NetworksTest.test_show_network [0.304884s] ... ok
+{16} tempest.api.network.test_networks.NetworksIpV6Test.test_show_subnet [0.263186s] ... ok
+{15} tempest.api.network.test_networks.NetworksTest.test_show_subnet [0.149221s] ... ok
+{13} tempest.api.network.test_ports.PortsIpV6TestJSON.test_create_port_in_allowed_allocation_pools [12.707751s] ... ok
+{21} tempest.api.compute.security_groups.test_security_group_rules.SecurityGroupRulesTestJSON.test_security_group_rules_list [3.638046s] ... ok
+{19} tempest.api.network.test_floating_ips.FloatingIPTestJSON.test_create_floating_ip_specifying_a_fixed_ip_address [3.593628s] ... ok
+{10} tempest.api.network.test_security_groups.SecGroupIPv6Test.test_create_show_delete_security_group_rule [7.611323s] ... ok
+{20} tempest.api.compute.security_groups.test_security_groups.SecurityGroupsTestJSON.test_security_groups_create_list_delete [5.979215s] ... ok
+{11} tempest.api.network.test_security_groups.SecGroupTest.test_create_show_delete_security_group_rule [7.733042s] ... ok
+{10} tempest.api.network.test_security_groups.SecGroupIPv6Test.test_list_security_groups [0.208015s] ... ok
+{11} tempest.api.network.test_security_groups.SecGroupTest.test_list_security_groups [0.273343s] ... ok
+{9} tempest.api.network.test_networks.BulkNetworkOpsIpV6Test.test_bulk_create_delete_subnet [3.377451s] ... ok
+{12} tempest.api.network.test_ports.PortsTestJSON.test_create_port_with_no_securitygroups [4.017134s] ... ok
+{8} tempest.api.network.test_networks.BulkNetworkOpsTest.test_bulk_create_delete_subnet [3.744794s] ... ok
+{13} tempest.api.network.test_ports.PortsIpV6TestJSON.test_create_port_with_no_securitygroups [3.142806s] ... ok
+{4} tempest.api.network.test_routers.RoutersIpV6Test.test_add_multiple_router_interfaces [20.236314s] ... ok
+{12} tempest.api.network.test_ports.PortsTestJSON.test_create_update_delete_port [2.034049s] ... ok
+{12} tempest.api.network.test_ports.PortsTestJSON.test_list_ports [0.206181s] ... ok
+{13} tempest.api.network.test_ports.PortsIpV6TestJSON.test_create_update_delete_port [1.930795s] ... ok
+{12} tempest.api.network.test_ports.PortsTestJSON.test_show_port [0.215882s] ... ok
+{13} tempest.api.network.test_ports.PortsIpV6TestJSON.test_list_ports [0.303737s] ... ok
+{13} tempest.api.network.test_ports.PortsIpV6TestJSON.test_show_port [0.210586s] ... ok
+{7} tempest.api.network.test_extensions.ExtensionsTestJSON.test_list_show_extensions [22.381921s] ... ok
+{19} tempest.api.network.test_floating_ips.FloatingIPTestJSON.test_create_list_show_update_delete_floating_ip [5.542744s] ... ok
+{39} setUpClass (tempest.api.compute.servers.test_create_server.ServersTestBootFromVolume) [0.000000s] ... FAILED
 
 Captured traceback:
 ~~~~~~~~~~~~~~~~~~~
@@ -258,13 +258,23 @@ Captured traceback:
       File "/opt/stack/tempest/tempest/common/waiters.py", line 379, in wait_for_volume_resource_status
     raise exceptions.VolumeResourceBuildErrorException(
 
-    tempest.exceptions.VolumeResourceBuildErrorException: volume 97e31139-b965-444e-a5cd-9d1495b0a2dc failed to build and is in ERROR status
+    tempest.exceptions.VolumeResourceBuildErrorException: volume 6774409e-450a-4cd0-95b4-69b3a01244a9 failed to build and is in ERROR status
 
-{7} tempest.api.network.test_extensions.ExtensionsTestJSON.test_list_show_extensions [22.391297s] ... ok
-{38} tempest.api.volume.test_versions.VersionsTest.test_list_versions [0.013231s] ... ok
-{19} tempest.scenario.test_dashboard_basic_ops.TestDashboardBasicOps.test_basic_scenario [24.329744s] ... ok
-{3} tempest.api.network.test_routers.RoutersIpV6Test.test_add_remove_router_interface_with_port_id [5.307842s] ... ok
-{38} setUpClass (tempest.api.volume.test_volumes_list.VolumesListTestJSON) [0.000000s] ... FAILED
+{3} tempest.api.network.test_routers.RoutersTest.test_add_multiple_router_interfaces [23.071972s] ... ok
+{6} tempest.scenario.test_dashboard_basic_ops.TestDashboardBasicOps.test_basic_scenario [24.796807s] ... ok
+{34} tempest.api.compute.servers.test_server_addresses.ServerAddressesTestJSON.test_list_server_addresses [0.222125s] ... ok
+{34} tempest.api.compute.servers.test_server_addresses.ServerAddressesTestJSON.test_list_server_addresses_by_network [0.142012s] ... ok
+{39} tempest.api.compute.test_versions.TestVersions.test_get_version_details [0.030522s] ... ok
+{39} tempest.api.compute.test_versions.TestVersions.test_list_api_versions [0.012265s] ... ok
+{39} tempest.api.image.v2.test_versions.VersionsTest.test_list_versions [0.005069s] ... ok
+{4} tempest.api.network.test_routers.RoutersIpV6Test.test_add_remove_router_interface_with_port_id [5.209360s] ... ok
+{39} tempest.api.volume.test_versions.VersionsTest.test_list_versions [0.010758s] ... ok
+{3} tempest.api.network.test_routers.RoutersTest.test_add_remove_router_interface_with_port_id [4.592628s] ... ok
+{38} tempest.api.compute.servers.test_create_server.ServersTestJSON.test_list_servers [0.199728s] ... ok
+{38} tempest.api.compute.servers.test_create_server.ServersTestJSON.test_verify_server_details [0.000881s] ... ok
+{37} tempest.api.compute.servers.test_create_server.ServersTestManualDisk.test_list_servers [0.249080s] ... ok
+{37} tempest.api.compute.servers.test_create_server.ServersTestManualDisk.test_verify_server_details [0.000672s] ... ok
+{39} setUpClass (tempest.api.volume.test_volumes_list.VolumesListTestJSON) [0.000000s] ... FAILED
 
 Captured traceback:
 ~~~~~~~~~~~~~~~~~~~
@@ -286,30 +296,20 @@ Captured traceback:
       File "/opt/stack/tempest/tempest/common/waiters.py", line 379, in wait_for_volume_resource_status
     raise exceptions.VolumeResourceBuildErrorException(
 
-    tempest.exceptions.VolumeResourceBuildErrorException: volume 9d34b171-088a-4f9b-a924-644c8e47efbd failed to build and is in ERROR status
+    tempest.exceptions.VolumeResourceBuildErrorException: volume f0ead64d-1c6b-4870-bf4a-6b47b223f244 failed to build and is in ERROR status
 
-{4} tempest.api.network.test_routers.RoutersTest.test_add_remove_router_interface_with_port_id [5.899168s] ... ok
-{36} tempest.api.compute.servers.test_server_addresses.ServerAddressesTestJSON.test_list_server_addresses [0.205438s] ... ok
-{36} tempest.api.compute.servers.test_server_addresses.ServerAddressesTestJSON.test_list_server_addresses_by_network [0.140992s] ... ok
-{39} tempest.api.compute.servers.test_create_server.ServersTestManualDisk.test_list_servers [0.197908s] ... ok
-{39} tempest.api.compute.servers.test_create_server.ServersTestManualDisk.test_verify_server_details [0.000664s] ... ok
-{3} tempest.api.network.test_routers.RoutersIpV6Test.test_add_remove_router_interface_with_subnet_id [3.800238s] ... ok
-{37} tempest.api.compute.servers.test_create_server.ServersTestJSON.test_list_servers [0.181528s] ... ok
-{37} tempest.api.compute.servers.test_create_server.ServersTestJSON.test_verify_server_details [0.001192s] ... ok
-{4} tempest.api.network.test_routers.RoutersTest.test_add_remove_router_interface_with_subnet_id [5.508889s] ... ok
-{3} tempest.api.network.test_routers.RoutersIpV6Test.test_create_show_list_update_delete_router [3.119603s] ... ok
-{3} setUpClass (tempest.api.object_storage.test_account_quotas.AccountQuotasTest) ... SKIPPED: AccountQuotasTest skipped as swift is not available
-{39} tempest.api.compute.test_versions.TestVersions.test_get_version_details [0.026183s] ... ok
-{39} tempest.api.compute.test_versions.TestVersions.test_list_api_versions [0.008633s] ... ok
-{4} tempest.api.network.test_routers.RoutersTest.test_create_show_list_update_delete_router [3.289383s] ... ok
-{4} setUpClass (tempest.api.object_storage.test_account_services.AccountTest) ... SKIPPED: AccountTest skipped as swift is not available
-{37} tempest.api.image.v2.test_versions.VersionsTest.test_list_versions [0.005563s] ... ok
-{0} tempest.api.compute.servers.test_attach_interfaces.AttachInterfacesUnderV243Test.test_add_remove_fixed_ip [36.806920s] ... ok
-{0} setUpClass (tempest.api.object_storage.test_container_quotas.ContainerQuotasTest) ... SKIPPED: ContainerQuotasTest skipped as swift is not available
-{8} tempest.scenario.test_server_basic_ops.TestServerBasicOps.test_server_basic_ops [32.045244s] ... ok
-{5} tempest.api.compute.servers.test_server_actions.ServerActionsTestJSON.test_reboot_server_hard [15.700160s] ... ok
-{5} setUpClass (tempest.scenario.test_server_multinode.TestServerMultinode) ... SKIPPED: Less than 2 compute nodes, skipping multinode tests.
-{2} tempest.scenario.test_network_basic_ops.TestNetworkBasicOps.test_network_basic_ops [65.298432s] ... ok
+{4} tempest.api.network.test_routers.RoutersIpV6Test.test_add_remove_router_interface_with_subnet_id [4.887330s] ... ok
+{3} tempest.api.network.test_routers.RoutersTest.test_add_remove_router_interface_with_subnet_id [5.820346s] ... ok
+{4} tempest.api.network.test_routers.RoutersIpV6Test.test_create_show_list_update_delete_router [3.310504s] ... ok
+{4} setUpClass (tempest.api.object_storage.test_account_quotas.AccountQuotasTest) ... SKIPPED: AccountQuotasTest skipped as swift is not available
+{3} tempest.api.network.test_routers.RoutersTest.test_create_show_list_update_delete_router [3.419969s] ... ok
+{3} setUpClass (tempest.api.object_storage.test_container_quotas.ContainerQuotasTest) ... SKIPPED: ContainerQuotasTest skipped as swift is not available
+{2} tempest.api.compute.servers.test_attach_interfaces.AttachInterfacesUnderV243Test.test_add_remove_fixed_ip [36.494722s] ... ok
+{2} setUpClass (tempest.api.object_storage.test_container_services.ContainerTest) ... SKIPPED: ContainerTest skipped as swift is not available
+{5} tempest.scenario.test_server_basic_ops.TestServerBasicOps.test_server_basic_ops [33.913792s] ... ok
+{14} tempest.api.compute.servers.test_server_actions.ServerActionsTestJSON.test_reboot_server_hard [15.622205s] ... ok
+{1} tempest.scenario.test_network_basic_ops.TestNetworkBasicOps.test_network_basic_ops [67.374184s] ... ok
+{1} setUpClass (tempest.scenario.test_server_multinode.TestServerMultinode) ... SKIPPED: Less than 2 compute nodes, skipping multinode tests.
 
 ==============================
 Failed 5 tests - output below:
@@ -335,43 +335,43 @@ Captured traceback:
       File "/opt/stack/tempest/tempest/common/waiters.py", line 379, in wait_for_volume_resource_status
     raise exceptions.VolumeResourceBuildErrorException(
 
-    tempest.exceptions.VolumeResourceBuildErrorException: volume f73878c5-a2ea-4e4e-96d5-fcb4f5be725c failed to build and is in ERROR status
+    tempest.exceptions.VolumeResourceBuildErrorException: volume 9b3879b0-52d0-4031-b62d-51b8571a897a failed to build and is in ERROR status
 
 
 Captured pythonlogging:
 ~~~~~~~~~~~~~~~~~~~~~~~
-    2026-12-31 14:53:32,678 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete): 202 POST http://172.21.16.48/volume/v3/volumes 1.959s
-2026-12-31 14:53:32,678 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
-        Body: {"volume": {"size": 1, "name": "tempest-VolumesGetTest-Volume-11166703", "metadata": {"Type": "Test"}}}
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:30 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-c79af9f1-b261-4849-ab91-44719bf102b2', 'content-length': '762', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-c79af9f1-b261-4849-ab91-44719bf102b2', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes'}
-        Body: b'{"volume": {"id": "f73878c5-a2ea-4e4e-96d5-fcb4f5be725c", "status": "creating", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:32.505034", "updated_at": null, "name": "tempest-VolumesGetTest-Volume-11166703", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": []}}'
-2026-12-31 14:53:33,570 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete): 200 GET http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c 0.882s
-2026-12-31 14:53:33,571 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    2026-12-31 16:10:08,892 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete): 202 POST http://172.21.16.48/volume/v3/volumes 1.913s
+2026-12-31 16:10:08,892 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+        Body: {"volume": {"size": 1, "name": "tempest-VolumesGetTest-Volume-1884168675", "metadata": {"Type": "Test"}}}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:06 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-b2a8dedc-a0e4-42ff-a361-1fca44af72cd', 'content-length': '764', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-b2a8dedc-a0e4-42ff-a361-1fca44af72cd', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes'}
+        Body: b'{"volume": {"id": "9b3879b0-52d0-4031-b62d-51b8571a897a", "status": "creating", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:08.726308", "updated_at": null, "name": "tempest-VolumesGetTest-Volume-1884168675", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": []}}'
+2026-12-31 16:10:09,674 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete): 200 GET http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a 0.769s
+2026-12-31 16:10:09,674 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:32 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-f0c6b4a5-b0c7-41ea-a926-7da0b1652c01', 'content-length': '851', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-f0c6b4a5-b0c7-41ea-a926-7da0b1652c01', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c'}
-        Body: b'{"volume": {"id": "f73878c5-a2ea-4e4e-96d5-fcb4f5be725c", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:33.000000", "updated_at": "2026-12-31T06:53:33.000000", "name": "tempest-VolumesGetTest-Volume-11166703", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "709df7a2d3324a10b52634cce062e427"}}'
-2026-12-31 14:53:35,282 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete): 200 GET http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c 0.703s
-2026-12-31 14:53:35,283 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:08 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-9102fa37-9865-4571-ab9f-056cc76ee527', 'content-length': '853', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-9102fa37-9865-4571-ab9f-056cc76ee527', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a'}
+        Body: b'{"volume": {"id": "9b3879b0-52d0-4031-b62d-51b8571a897a", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:09.000000", "updated_at": "2026-12-31T08:10:09.000000", "name": "tempest-VolumesGetTest-Volume-1884168675", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "302d7a93f23d4a27bd0759bbd1a6e99c"}}'
+2026-12-31 16:10:11,389 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete): 200 GET http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a 0.707s
+2026-12-31 16:10:11,390 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:34 GMT', 'server': 'Apache/2.4.58 (Ubuntu)'
-    , 'content-type': 'application/json', 'x-compute-request-id': 'req-e2ebe16d-bbbf-4435-916a-2b4eac0dc0d5', 'content-length': '851', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-e2ebe16d-bbbf-4435-916a-2b4eac0dc0d5', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c'}
-        Body: b'{"volume": {"id": "f73878c5-a2ea-4e4e-96d5-fcb4f5be725c", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:33.000000", "updated_at": "2026-12-31T06:53:33.000000", "name": "tempest-VolumesGetTest-Volume-11166703", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "709df7a2d3324a10b52634cce062e427"}}'
-2026-12-31 14:53:36,075 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 200 GET http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c 0.778s
-2026-12-31 14:53:36,075 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:10 GMT', 'server': 'Apache/2.4.58 (Ub
+    untu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-b1cb48d6-47b1-414e-82b0-f214134e10d1', 'content-length': '853', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-b1cb48d6-47b1-414e-82b0-f214134e10d1', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a'}
+        Body: b'{"volume": {"id": "9b3879b0-52d0-4031-b62d-51b8571a897a", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:09.000000", "updated_at": "2026-12-31T08:10:09.000000", "name": "tempest-VolumesGetTest-Volume-1884168675", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "302d7a93f23d4a27bd0759bbd1a6e99c"}}'
+2026-12-31 16:10:12,105 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 200 GET http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a 0.703s
+2026-12-31 16:10:12,106 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:35 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-6494c892-29b8-4ea6-9c28-7f362f1d6149', 'content-length': '851', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-6494c892-29b8-4ea6-9c28-7f362f1d6149', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c'}
-        Body: b'{"volume": {"id": "f73878c5-a2ea-4e4e-96d5-fcb4f5be725c", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:33.000000", "updated_at": "2026-12-31T06:53:33.000000", "name": "tempest-VolumesGetTest-Volume-11166703", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "709df7a2d3324a10b52634cce062e427"}}'
-2026-12-31 14:53:36,855 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 202 DELETE http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c 0.765s
-2026-12-31 14:53:36,855 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:11 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-b93fa9ac-8788-4528-a42a-b067999113ea', 'content-length': '853', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-b93fa9ac-8788-4528-a42a-b067999113ea', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a'}
+        Body: b'{"volume": {"id": "9b3879b0-52d0-4031-b62d-51b8571a897a", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:09.000000", "updated_at": "2026-12-31T08:10:09.000000", "name": "tempest-VolumesGetTest-Volume-1884168675", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "302d7a93f23d4a27bd0759bbd1a6e99c"}}'
+2026-12-31 16:10:13,026 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 202 DELETE http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a 0.906s
+2026-12-31 16:10:13,026 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:36 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '0', 'content-type': 'text/html; charset=UTF-8', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-ffc6299c-a79c-458d-af57-bb2641b66726', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:12 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '0', 'content-type': 'text/html; charset=UTF-8', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-7f4c1403-aeb5-4ba6-a7e1-8e910ccd477b', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a'}
         Body: b''
-2026-12-31 14:53:37,518 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 404 GET http://172.21.16.48/volum
-    e/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c 0.662s
-2026-12-31 14:53:37,518 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+2026-12-31 16:10:13,713 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 404 GET http://172.21.1
+    6.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a 0.686s
+2026-12-31 16:10:13,713 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:36 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'content-length': '109', 'content-type': 'application/json', 'x-compute-request-id': 'req-167808c1-cb54-40a8-bbd6-dc4749439c11', 'x-openstack-request-id': 'req-167808c1-cb54-40a8-bbd6-dc4749439c11', 'connection': 'close', 'status': '404', 'content-location': 'http://172.21.16.48/volume/v3/volumes/f73878c5-a2ea-4e4e-96d5-fcb4f5be725c'}
-        Body: b'{"itemNotFound": {"code": 404, "message": "Volume f73878c5-a2ea-4e4e-96d5-fcb4f5be725c could not be found."}}'
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:13 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'content-length': '109', 'content-type': 'application/json', 'x-compute-request-id': 'req-b9c605f9-0687-41f9-9bbd-1274bcbc4b9f', 'x-openstack-request-id': 'req-b9c605f9-0687-41f9-9bbd-1274bcbc4b9f', 'connection': 'close', 'status': '404', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9b3879b0-52d0-4031-b62d-51b8571a897a'}
+        Body: b'{"itemNotFound": {"code": 404, "message": "Volume 9b3879b0-52d0-4031-b62d-51b8571a897a could not be found."}}'
 
 
 tempest.api.volume.test_volumes_get.VolumesGetTest.test_volume_create_get_update_delete_from_image[id-54a01030-c7fc-447c-86ee-c1182beae638,image,smoke]
@@ -398,54 +398,54 @@ Captured traceback:
       File "/opt/stack/tempest/tempest/common/waiters.py", line 379, in wait_for_volume_resource_status
     raise exceptions.VolumeResourceBuildErrorException(
 
-    tempest.exceptions.VolumeResourceBuildErrorException: volume 9a2b87c1-c794-429b-88c2-31d3dd4f7740 failed to build and is in ERROR status
+    tempest.exceptions.VolumeResourceBuildErrorException: volume 0791bfb5-76e4-45d1-ba8e-05023e11f7c5 failed to build and is in ERROR status
 
 
 Captured pythonlogging:
 ~~~~~~~~~~~~~~~~~~~~~~~
-    2026-12-31 14:53:37,542 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/image/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b 0.015s
-2026-12-31 14:53:37,542 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    2026-12-31 16:10:13,738 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/image/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2 0.015s
+2026-12-31 16:10:13,738 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:37 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '976', 'content-type': 'application/json', 'x-openstack-request-id': 'req-b70ea831-93fa-4d53-9a44-25720a2f1c2a', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/image/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b'}
-        Body: b'{"hw_rng_model": "virtio", "owner_specified.openstack.md5": "", "owner_specified.openstack.object": "images/cirros-0.6.3-x86_64-disk", "owner_specified.openstack.sha256": "", "name": "cirros-0.6.3-x86_64-disk", "disk_format": "qcow2", "container_format": "bare", "visibility": "public", "size": 21692416, "virtual_size": 117440512, "status": "active", "checksum": "87617e24a5e30cb3b87fda8c0764838f", "protected": false, "min_ram": 0, "min_disk": 0, "owner": "1521f0f3f8e4473e8c052056e9109878", "os_hidden": false, "os_hash_algo": "sha512", "os_hash_value": "9a9bce0083a00939ec17c11febbfc767aa211aaa54f51e75c5a8b271a9b5637c77205a518b7a2007cb391d23cceb01e0e4e8d64832317151bc85b734b92a7be0", "id": "57c8405f-4932-4ff6-bf1e-1970b9dd2c8b", "created_at": "2026-12-31T06:50:50Z", "updated_at": "2026-12-31T06:50:51Z", "tags": [], "self": "/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b", "file": "/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b/file", "schema": "/v2/schemas/image"}'
-2026-12-31 14:53:37,559 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/image/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b 0.016s
-2026-12-31 14:53:37,559 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:13 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '976', 'content-type': 'application/json', 'x-openstack-request-id': 'req-f0f7ef17-bddc-4648-8b0a-389dc0ab6f69', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/image/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2'}
+        Body: b'{"hw_rng_model": "virtio", "owner_specified.openstack.md5": "", "owner_specified.openstack.object": "images/cirros-0.6.3-x86_64-disk", "owner_specified.openstack.sha256": "", "name": "cirros-0.6.3-x86_64-disk", "disk_format": "qcow2", "container_format": "bare", "visibility": "public", "size": 21692416, "virtual_size": 117440512, "status": "active", "checksum": "87617e24a5e30cb3b87fda8c0764838f", "protected": false, "min_ram": 0, "min_disk": 0, "owner": "be2b7ccfbc3144178a923237398b2923", "os_hidden": false, "os_hash_algo": "sha512", "os_hash_value": "9a9bce0083a00939ec17c11febbfc767aa211aaa54f51e75c5a8b271a9b5637c77205a518b7a2007cb391d23cceb01e0e4e8d64832317151bc85b734b92a7be0", "id": "28c92d8f-d412-4b8e-9b1c-4285c61f2fe2", "created_at": "2026-12-31T08:07:27Z", "updated_at": "2026-12-31T08:07:28Z", "tags": [], "self": "/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2", "file": "/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2/file", "schema": "/v2/schemas/image"}'
+2026-12-31 16:10:13,753 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/image/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2 0.015s
+2026-12-31 16:10:13,754 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:37 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '976', 'content-type': 'application/json', 'x-openstack-request-id': 'req-47c7b3ce-5ddb-436e-b80d-745430163e3c', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/image/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b'}
-        Body: b'{"hw_rng_model": "virtio", "owner_specified.openstack.md5": "", "owner_specified.openstack.object": "images/cirros-0.6.3-x86_64-disk", "owner_specified.openstack.sha256": "", "name": "cirros-0.6.3-x86_64-disk", "disk_format": "qcow2", "container_format": "bare", "visibility": "public", "size": 21692416, "virtual_size": 117440512, "status": "active", "checksum": "87617e24a5e30cb3b87fda8c0764838f", "protected": false, "min_ram": 0, "min_disk": 0, "owner": "1521f0f3f8e4473e8c052056e9109878", "os_hidden": false, "os_hash_algo": "sha512", "os_hash_value": "9a9bce0083a00939ec17c11febbfc767aa211aaa54f51e75c5a8b271a9b5637c77205a518b7a2007cb391d23cceb01e0e4e8d64832317151bc85b734b92a7be0", "id": "57c8405f-4932-4ff6-bf1e-1970b9dd2c8b", "created_at": "2026-12-31T06:50:50Z", "updated_at": "2026-12-31T06:50:51Z", "tags": [], "self": "/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b", "file": "/v2/images/57c8405f-4932-4ff6-bf1e-1970b9dd2c8b/file", "schema": "/v2/schemas/image"}'
-2026-12-31 14:53:38,194 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 202 POST http://172.21.16.48/volume/v3/volumes 0.634s
-2026-12-31 14:53:38,195 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
-        Body: {"volume": {"imageRef": "57c8405f-4932-4ff6-bf1e-1970b9dd2c8b", "size": 1, "name": 
-    "tempest-VolumesGetTest-Volume-1492983207", "metadata": {"Type": "Test"}}}
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:37 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-2b704f34-fa35-4076-98f8-904ae2a13e88', 'content-length': '764', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-2b704f34-fa35-4076-98f8-904ae2a13e88', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes'}
-        Body: b'{"volume": {"id": "9a2b87c1-c794-429b-88c2-31d3dd4f7740", "status": "creating", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:38.072806", "updated_at": null, "name": "tempest-VolumesGetTest-Volume-1492983207", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": []}}'
-2026-12-31 14:53:38,277 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740 0.074s
-2026-12-31 14:53:38,278 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:13 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '976', 'content-type': 'application/json', 'x-openstack-request-id': 'req-83d798da-e099-439d-a904-5ad5c626c80a', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/image/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2'}
+        Body: b'{"hw_rng_model": "virtio", "owner_specified.openstack.md5": "", "owner_specified.openstack.object": "images/cirros-0.6.3-x86_64-disk", "owner_specified.openstack.sha256": "", "name": "cirros-0.6.3-x86_64-disk", "disk_format": "qcow2", "container_format": "bare", "visibility": "public", "size": 21692416, "virtual_size": 117440512, "status": "active", "checksum": "87617e24a5e30cb3b87fda8c0764838f", "protected": false, "min_ram": 0, "min_disk": 0, "owner": "be2b7ccfbc3144178a923237398b2923", "os_hidden": false, "os_hash_algo": "sha512", "os_hash_value": "9a9bce0083a00939ec17c11febbfc767aa211aaa54f51e75c5a8b271a9b5637c77205a518b7a2007cb391d23cceb01e0e4e8d64832317151bc85b734b92a7be0", "id": "28c92d8f-d412-4b8e-9b1c-4285c61f2fe2", "created_at": "2026-12-31T08:07:27Z", "updated_at": "2026-12-31T08:07:28Z", "tags": [], "self": "/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2", "file": "/v2/images/28c92d8f-d412-4b8e-9b1c-4285c61f2fe2/file", "schema": "/v2/schemas/image"}'
+2026-12-31 16:10:14,472 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 202 POST http://172.21.16.48/volume/v3/volumes 0.717s
+2026-12-31 16:10:14,472 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+        Body: {"volume": {"imageRef": "28c92d8f-d412-4b8e-9b1c-4285c61f2fe2", "size": 1, "name": 
+    "tempest-VolumesGetTest-Volume-921094416", "metadata": {"Type": "Test"}}}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:13 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-070b8454-35bd-4f98-bedd-68396c004d25', 'content-length': '763', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-070b8454-35bd-4f98-bedd-68396c004d25', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes'}
+        Body: b'{"volume": {"id": "0791bfb5-76e4-45d1-ba8e-05023e11f7c5", "status": "creating", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:14.308735", "updated_at": null, "name": "tempest-VolumesGetTest-Volume-921094416", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": []}}'
+2026-12-31 16:10:14,552 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5 0.072s
+2026-12-31 16:10:14,552 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:38 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-fbe2075e-4209-456a-ba6e-35be84e4a6c7', 'content-length': '832', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-fbe2075e-4209-456a-ba6e-35be84e4a6c7', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740'}
-        Body: b'{"volume": {"id": "9a2b87c1-c794-429b-88c2-31d3dd4f7740", "status": "creating", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:38.000000", "updated_at": null, "name": "tempest-VolumesGetTest-Volume-1492983207", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "709df7a2d3324a10b52634cce062e427"}}'
-2026-12-31 14:53:39,948 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740 0.658s
-2026-12-31 14:53:39,948 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:14 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-93ffa042-4449-48cc-82c8-4d7317092453', 'content-length': '831', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-93ffa042-4449-48cc-82c8-4d7317092453', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5'}
+        Body: b'{"volume": {"id": "0791bfb5-76e4-45d1-ba8e-05023e11f7c5", "status": "creating", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:14.000000", "updated_at": null, "name": "tempest-VolumesGetTest-Volume-921094416", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "302d7a93f23d4a27bd0759bbd1a6e99c"}}'
+2026-12-31 16:10:16,237 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:test_volume_create_get_update_delete_from_image): 200 GET http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5 0.675s
+2026-12-31 16:10:16,237 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:39 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-1fbe3de3-59c6-43e2-b583-67e3608f5d50', 'content-length': '853', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-1fbe3de3-59c6-43e2-b583-67e3608f5d50', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740'}
-     
-       Body: b'{"volume": {"id": "9a2b87c1-c794-429b-88c2-31d3dd4f7740", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:38.000000", "updated_at": "2026-12-31T06:53:38.000000", "name": "tempest-VolumesGetTest-Volume-1492983207", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "709df7a2d3324a10b52634cce062e427"}}'
-2026-12-31 14:53:40,090 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 200 GET http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740 0.133s
-2026-12-31 14:53:40,091 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:15 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-cc66292b-ba46-4d8b-b04c-1312badbf022', 'content-length': '852', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-cc66292b-ba46-4d8b-b04c-1312badbf022', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5'}
+        
+    Body: b'{"volume": {"id": "0791bfb5-76e4-45d1-ba8e-05023e11f7c5", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:14.000000", "updated_at": "2026-12-31T08:10:15.000000", "name": "tempest-VolumesGetTest-Volume-921094416", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "302d7a93f23d4a27bd0759bbd1a6e99c"}}'
+2026-12-31 16:10:16,287 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 200 GET http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5 0.041s
+2026-12-31 16:10:16,287 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:39 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-bd328397-e3dd-49b1-8416-4c77f9cbe256', 'content-length': '853', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-bd328397-e3dd-49b1-8416-4c77f9cbe256', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740'}
-        Body: b'{"volume": {"id": "9a2b87c1-c794-429b-88c2-31d3dd4f7740", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T06:53:38.000000", "updated_at": "2026-12-31T06:53:38.000000", "name": "tempest-VolumesGetTest-Volume-1492983207", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740"}], "user_id": "f907603da0a24a25a8f5df621aec74a6", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "709df7a2d3324a10b52634cce062e427"}}'
-2026-12-31 14:53:40,202 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 202 DELETE http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740 0.090s
-2026-12-31 14:53:40,202 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:16 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-type': 'application/json', 'x-compute-request-id': 'req-9f49e5ad-4051-4cb8-a819-f88a71191c08', 'content-length': '852', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-9f49e5ad-4051-4cb8-a819-f88a71191c08', 'connection': 'close', 'status': '200', 'content-location': 'http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5'}
+        Body: b'{"volume": {"id": "0791bfb5-76e4-45d1-ba8e-05023e11f7c5", "status": "error", "size": 1, "availability_zone": "nova", "created_at": "2026-12-31T08:10:14.000000", "updated_at": "2026-12-31T08:10:15.000000", "name": "tempest-VolumesGetTest-Volume-921094416", "description": null, "volume_type": "__DEFAULT__", "snapshot_id": null, "source_volid": null, "metadata": {"Type": "Test"}, "links": [{"rel": "self", "href": "http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}, {"rel": "bookmark", "href": "http://172.21.16.48/volume/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5"}], "user_id": "8e1ffd96ed1a42dc96477a1dcc5a67b0", "bootable": "false", "encrypted": false, "replication_status": null, "consistencygroup_id": null, "multiattach": false, "attachments": [], "os-vol-tenant-attr:tenant_id": "302d7a93f23d4a27bd0759bbd1a6e99c"}}'
+2026-12-31 16:10:16,440 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 202 DELETE http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5 0.144s
+2026-12-31 16:10:16,440 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:40 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '0', 'content-type': 'text/html; charset=UTF-8', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-c4a7d7f9-6a8a-4149-9921-d11eceb8637b', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740'}
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:16 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'content-length': '0', 'content-type': 'text/html; charset=UTF-8', 'openstack-api-version': 'volume 3.0', 'vary': 'OpenStack-API-Version', 'x-openstack-request-id': 'req-55683535-37a3-49fc-9f75-89ef4d1db468', 'connection': 'close', 'status': '202', 'content-location': 'http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5'}
         Body: b''
-2026-12-31 14:53:40,236 216843 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 404 GET http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740 0.032s
-2026-12-31 14:53:40,236 216843 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
+2026-12-31 16:10:16,457 323368 INFO     [tempest.lib.common.rest_client] Request (VolumesGetTest:_run_cleanups): 404 GET http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5 0.016s
+2026-12-31 16:10:16,457 323368 DEBUG    [tempest.lib.common.rest_client] Request - Headers: {'Content-Type': 'application/json', 'Accept': 'application/json', 'X-Auth-Token': '<omitted>'}
         Body: None
-    Response - Headers: {'date': 'Thu, 31 Dec 2026 06:53:40 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'openstack-api-version': 'volume 3.0', 'vary':
-     'OpenStack-API-Version', 'content-length': '109', 'content-type': 'application/json', 'x-compute-request-id': 'req-b6f8f468-db8e-468a-a884-3ed1bb9dd954', 'x-openstack-request-id': 'req-b6f8f468-db8e-468a-a884-3ed1bb9dd954', 'connection': 'close', 'status': '404', 'content-location': 'http://172.21.16.48/volume/v3/volumes/9a2b87c1-c794-429b-88c2-31d3dd4f7740'}
-        Body: b'{"itemNotFound": {"code": 404, "message": "Volume 9a2b87c1-c794-429b-88c2-31d3dd4f7740 could not be found."}}'
+    Response - Headers: {'date': 'Thu, 31 Dec 2026 08:10:16 GMT', 'server': 'Apache/2.4.58 (Ubuntu)', 'openstack-api-version': 'volume 3.0', 'vary': 'Ope
+    nStack-API-Version', 'content-length': '109', 'content-type': 'application/json', 'x-compute-request-id': 'req-c4335a8a-899c-40df-96d7-a4da7d942fcf', 'x-openstack-request-id': 'req-c4335a8a-899c-40df-96d7-a4da7d942fcf', 'connection': 'close', 'status': '404', 'content-location': 'http://172.21.16.48/volume/v3/volumes/0791bfb5-76e4-45d1-ba8e-05023e11f7c5'}
+        Body: b'{"itemNotFound": {"code": 404, "message": "Volume 0791bfb5-76e4-45d1-ba8e-05023e11f7c5 could not be found."}}'
 
 
 setUpClass (tempest.api.volume.test_volumes_actions.VolumesActionsTest)
@@ -471,7 +471,7 @@ Captured traceback:
       File "/opt/stack/tempest/tempest/common/waiters.py", line 379, in wait_for_volume_resource_status
     raise exceptions.VolumeResourceBuildErrorException(
 
-    tempest.exceptions.VolumeResourceBuildErrorException: volume 09f46d9e-dc51-4fa4-bfef-481917a21fd3 failed to build and is in ERROR status
+    tempest.exceptions.VolumeResourceBuildErrorException: volume 14671dc9-ce22-44a9-bbbb-9da84030d6d7 failed to build and is in ERROR status
 
 
 setUpClass (tempest.api.compute.servers.test_create_server.ServersTestBootFromVolume)
@@ -510,7 +510,7 @@ Captured traceback:
       File "/opt/stack/tempest/tempest/common/waiters.py", line 379, in wait_for_volume_resource_status
     raise exceptions.VolumeResourceBuildErrorException(
 
-    tempest.exceptions.VolumeResourceBuildErrorException: volume 97e31139-b965-444e-a5cd-9d1495b0a2dc failed to build and is in ERROR status
+    tempest.exceptions.VolumeResourceBuildErrorException: volume 6774409e-450a-4cd0-95b4-69b3a01244a9 failed to build and is in ERROR status
 
 
 setUpClass (tempest.api.volume.test_volumes_list.VolumesListTestJSON)
@@ -536,64 +536,64 @@ Captured traceback:
       File "/opt/stack/tempest/tempest/common/waiters.py", line 379, in wait_for_volume_resource_status
     raise exceptions.VolumeResourceBuildErrorException(
 
-    tempest.exceptions.VolumeResourceBuildErrorException: volume 9d34b171-088a-4f9b-a924-644c8e47efbd failed to build and is in ERROR status
+    tempest.exceptions.VolumeResourceBuildErrorException: volume f0ead64d-1c6b-4870-bf4a-6b47b223f244 failed to build and is in ERROR status
 
 
 
 ======
 Totals
 ======
-Ran: 96 tests in 68.4403 sec.
+Ran: 96 tests in 71.6261 sec.
  - Passed: 85
  - Skipped: 6
  - Expected Fail: 0
  - Unexpected Success: 0
  - Failed: 5
-Sum of execute time for each test: 456.3758 sec.
+Sum of execute time for each test: 463.7751 sec.
 
 ==============
 Worker Balance
 ==============
- - Worker 0 (2 tests) => 0:00:39.534434
- - Worker 1 (2 tests) => 0:00:19.814307
- - Worker 2 (2 tests) => 0:01:08.404632
- - Worker 3 (5 tests) => 0:00:32.970881
- - Worker 4 (5 tests) => 0:00:35.811477
- - Worker 5 (2 tests) => 0:00:21.491236
- - Worker 6 (2 tests) => 0:00:09.519768
- - Worker 7 (1 tests) => 0:00:22.391297
- - Worker 8 (1 tests) => 0:00:32.045244
- - Worker 9 (3 tests) => 0:00:19.401796
- - Worker 10 (3 tests) => 0:00:19.147702
- - Worker 11 (3 tests) => 0:00:18.722953
- - Worker 12 (3 tests) => 0:00:18.341731
- - Worker 13 (5 tests) => 0:00:17.808186
- - Worker 14 (5 tests) => 0:00:16.751124
- - Worker 15 (6 tests) => 0:00:12.212487
- - Worker 16 (6 tests) => 0:00:11.791715
- - Worker 17 (1 tests) => 0:00:09.600412
- - Worker 18 (2 tests) => 0:00:08.056302
- - Worker 19 (1 tests) => 0:00:24.329744
- - Worker 20 (2 tests) => 0:00:02.745451
- - Worker 21 (1 tests) => 0:00:02.742893
- - Worker 22 (1 tests) => 0:00:02.667236
- - Worker 23 (3 tests) => 0:00:03.985301
- - Worker 24 (1 tests) => 0:00:06.411684
- - Worker 25 (2 tests) => 0:00:05.458821
- - Worker 26 (1 tests) => 0:00:01.004131
- - Worker 27 (1 tests) => 0:00:00.958781
- - Worker 28 (4 tests) => 0:00:00.968467
- - Worker 29 (1 tests) => 0:00:00.986457
- - Worker 30 (1 tests) => 0:00:00.505955
- - Worker 31 (1 tests) => 0:00:00.529421
- - Worker 32 (1 tests) => 0:00:00.519786
- - Worker 33 (2 tests) => 0:00:00.509662
- - Worker 34 (1 tests) => 0:00:00.296852
- - Worker 35 (1 tests) => 0:00:00.247751
- - Worker 36 (2 tests) => 0:00:00.357339
- - Worker 37 (3 tests) => 0:00:06.345921
- - Worker 38 (3 tests) => 0:00:04.342128
- - Worker 39 (4 tests) => 0:00:06.536111
+ - Worker 0 (2 tests) => 0:00:18.721019
+ - Worker 1 (2 tests) => 0:01:08.237033
+ - Worker 2 (2 tests) => 0:00:40.277604
+ - Worker 3 (5 tests) => 0:00:37.653464
+ - Worker 4 (5 tests) => 0:00:34.427814
+ - Worker 5 (2 tests) => 0:00:53.343436
+ - Worker 6 (1 tests) => 0:00:24.796807
+ - Worker 7 (1 tests) => 0:00:22.381921
+ - Worker 8 (3 tests) => 0:00:19.376764
+ - Worker 9 (3 tests) => 0:00:18.765577
+ - Worker 10 (3 tests) => 0:00:17.862289
+ - Worker 11 (3 tests) => 0:00:18.114145
+ - Worker 12 (5 tests) => 0:00:18.138872
+ - Worker 13 (5 tests) => 0:00:18.304577
+ - Worker 14 (1 tests) => 0:00:15.622205
+ - Worker 15 (6 tests) => 0:00:10.465914
+ - Worker 16 (6 tests) => 0:00:11.978443
+ - Worker 17 (1 tests) => 0:00:09.115969
+ - Worker 18 (2 tests) => 0:00:09.479923
+ - Worker 19 (2 tests) => 0:00:09.144031
+ - Worker 20 (1 tests) => 0:00:05.979215
+ - Worker 21 (2 tests) => 0:00:06.783866
+ - Worker 22 (3 tests) => 0:00:04.459604
+ - Worker 23 (1 tests) => 0:00:02.492776
+ - Worker 24 (2 tests) => 0:00:02.869724
+ - Worker 25 (1 tests) => 0:00:02.558025
+ - Worker 26 (1 tests) => 0:00:00.992483
+ - Worker 27 (1 tests) => 0:00:00.580167
+ - Worker 28 (4 tests) => 0:00:00.915065
+ - Worker 29 (1 tests) => 0:00:01.104577
+ - Worker 30 (1 tests) => 0:00:00.431792
+ - Worker 31 (1 tests) => 0:00:00.452665
+ - Worker 32 (1 tests) => 0:00:00.500924
+ - Worker 33 (2 tests) => 0:00:00.572650
+ - Worker 34 (2 tests) => 0:00:00.375354
+ - Worker 35 (1 tests) => 0:00:00.258760
+ - Worker 36 (1 tests) => 0:00:00.205665
+ - Worker 37 (2 tests) => 0:00:00.257818
+ - Worker 38 (2 tests) => 0:00:00.211208
+ - Worker 39 (6 tests) => 0:00:07.327978
 ERROR: InvocationError for command /opt/stack/tempest/.tox/tempest/bin/tempest run --regex '\[.*\bsmoke\b.*\]' (exited with code 1)
 ___________________________________ summary ____________________________________
 ERROR:   smoke: commands failed
