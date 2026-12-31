@@ -1,8 +1,6 @@
 ~/devstack/requirements ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/requirements
  * branch              master     -> FETCH_HEAD
-   b3fc3490..345c8eb2  master     -> origin/master
-Previous HEAD position was b3fc3490 update constraint for networking-generic-switch to new release 10.3.0
 HEAD is now at 345c8eb2 Merge "update constraint for keystonemiddleware to new release 14.0.0"
 Checkout requirements master success 345c8eb2 Merge "update constraint for keystonemiddleware to new release 14.0.0"
 
@@ -10,8 +8,6 @@ Checkout requirements master success 345c8eb2 Merge "update constraint for keyst
 ~/devstack/nova ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/nova
  * branch                  master     -> FETCH_HEAD
-   9c79ecae6f..f965b100c4  master     -> origin/master
-Previous HEAD position was 9c79ecae6f Document endpoint lookup options for unified limits
 HEAD is now at f965b100c4 cinder: Replace legacy auth options (2/3)
 Checkout nova master success f965b100c4 cinder: Replace legacy auth options (2/3)
 
@@ -19,8 +15,6 @@ Checkout nova master success f965b100c4 cinder: Replace legacy auth options (2/3
 ~/devstack/cinder ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/cinder
  * branch                master     -> FETCH_HEAD
-   3bee7f143..1a46a80cc  master     -> origin/master
-Previous HEAD position was 3bee7f143 Merge "Accept both "system uuid" and "system_uuid" connector keys"
 HEAD is now at 1a46a80cc Imported Translations from Zanata
 Checkout cinder master success 1a46a80cc Imported Translations from Zanata
 
@@ -28,8 +22,6 @@ Checkout cinder master success 1a46a80cc Imported Translations from Zanata
 ~/devstack/glance ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/glance
  * branch                master     -> FETCH_HEAD
-   a5e540f5f..6e7856140  master     -> origin/master
-Previous HEAD position was a5e540f5f Merge "migrate cinder_encryption* to os_encrypt* in db for Image Encryption"
 HEAD is now at 6e7856140 Merge "Serialize import locking test tasks"
 Checkout glance master success 6e7856140 Merge "Serialize import locking test tasks"
 
@@ -44,8 +36,6 @@ Checkout os-brick master success 64b98bb Merge "Add InfoScale connector"
 ~/devstack/keystone ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/keystone
  * branch                master     -> FETCH_HEAD
-   d8fca9649..bd7019c1d  master     -> origin/master
-Previous HEAD position was d8fca9649 Merge "Fix missing decoding"
 HEAD is now at bd7019c1d Merge "Add OpenTelemetry tracing middleware for Keystone"
 Checkout keystone master success bd7019c1d Merge "Add OpenTelemetry tracing middleware for Keystone"
 
@@ -53,8 +43,6 @@ Checkout keystone master success bd7019c1d Merge "Add OpenTelemetry tracing midd
 ~/devstack/neutron ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/neutron
  * branch                  master     -> FETCH_HEAD
-   93b49a8faa..4380ff5020  master     -> origin/master
-Previous HEAD position was 93b49a8faa Merge "segments: reuse the subnet list when updating host routes"
 HEAD is now at 4380ff5020 Merge "metering: Count iptables transactions on enter"
 Checkout neutron master success 4380ff5020 Merge "metering: Count iptables transactions on enter"
 
@@ -62,8 +50,6 @@ Checkout neutron master success 4380ff5020 Merge "metering: Count iptables trans
 ~/devstack/horizon ~/devstack ~/workspace/workspace/cinder_for_zte_usp_dirver/ciscripts_for_b100
 From https://opendev.org/openstack/horizon
  * branch                master     -> FETCH_HEAD
-   b27f441a0..aa4cedf64  master     -> origin/master
-Previous HEAD position was b27f441a0 Merge "Gate the identity create URLs on their policy rules"
 HEAD is now at aa4cedf64 Imported Translations from Zanata
 Checkout horizon master success aa4cedf64 Imported Translations from Zanata
 

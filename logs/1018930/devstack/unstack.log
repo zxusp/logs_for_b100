@@ -270,16 +270,16 @@ not-found
 + lib/nova:clean_iptables:203              :   sed 's/-c [0-9]* [0-9]* //g'
 + lib/nova:clean_iptables:203              :   grep nova
 + lib/nova:clean_iptables:203              :   grep '\-N'
++ lib/nova:clean_iptables:203              :   sed s/-N/-X/g
 + lib/nova:clean_iptables:203              :   awk '{print "sudo iptables",$0}'
 + lib/nova:clean_iptables:203              :   bash
-+ lib/nova:clean_iptables:203              :   sed s/-N/-X/g
 + lib/nova:clean_iptables:205              :   sudo iptables -S -v -t nat
-+ lib/nova:clean_iptables:205              :   sed 's/-c [0-9]* [0-9]* //g'
 + lib/nova:clean_iptables:205              :   grep nova
++ lib/nova:clean_iptables:205              :   sed 's/-c [0-9]* [0-9]* //g'
 + lib/nova:clean_iptables:205              :   grep '\-N'
-+ lib/nova:clean_iptables:205              :   sed s/-N/-X/g
 + lib/nova:clean_iptables:205              :   awk '{print "sudo iptables -t nat",$0}'
 + lib/nova:clean_iptables:205              :   bash
++ lib/nova:clean_iptables:205              :   sed s/-N/-X/g
 + lib/nova:cleanup_nova:216                :   local instances
 ++ lib/nova:cleanup_nova:217                :   sudo virsh list --all
 ++ lib/nova:cleanup_nova:217                :   grep instance-
@@ -669,8 +669,8 @@ not-found
 + functions-common:is_service_enabled:2076 :   return 1
 + lib/neutron:stop_other:727               :   is_service_enabled q-metering neutron-metering
 + functions-common:is_service_enabled:2047 :   local xtrace
-++ functions-common:is_service_enabled:2048 :   grep xtrace
 ++ functions-common:is_service_enabled:2048 :   set +o
+++ functions-common:is_service_enabled:2048 :   grep xtrace
 + functions-common:is_service_enabled:2048 :   xtrace='set -o xtrace'
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 1
@@ -683,8 +683,8 @@ not-found
 + functions-common:stop_process:1698       :   SERVICE_DIR=/opt/stack/status
 + functions-common:stop_process:1700       :   is_service_enabled q-agt
 + functions-common:is_service_enabled:2047 :   local xtrace
-++ functions-common:is_service_enabled:2048 :   grep xtrace
 ++ functions-common:is_service_enabled:2048 :   set +o
+++ functions-common:is_service_enabled:2048 :   grep xtrace
 + functions-common:is_service_enabled:2048 :   xtrace='set -o xtrace'
 + functions-common:is_service_enabled:2049 :   set +o xtrace
 + functions-common:is_service_enabled:2076 :   return 1
@@ -963,7 +963,6 @@ Failed to disable unit: Unit file devstack@etcd.service does not exist.
 + lib/etcd3:cleanup_etcd3:94               :   sudo systemctl daemon-reload
 + lib/etcd3:cleanup_etcd3:96               :   [[ True == \T\r\u\e ]]
 + lib/etcd3:cleanup_etcd3:97               :   sudo umount /opt/stack/data/etcd
-umount: /opt/stack/data/etcd: no mount point specified.
 + lib/etcd3:cleanup_etcd3:99               :   sudo rm -rf /opt/stack/data/etcd
 + ./unstack.sh:main:183                    :   is_service_enabled openstack-cli-server
 + functions-common:is_service_enabled:2047 :   local xtrace
